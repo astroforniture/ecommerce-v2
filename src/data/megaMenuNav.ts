@@ -79,6 +79,8 @@ export type MegaMenuSubItem = {
   preview: MegaMenuPreviewSource
   /** Miniatura opzionale in lista Mega Menu (es. hub Sicurezza). */
   coverImageUrl?: string
+  /** Testo breve nel pannello anteprima quando preview.kind === 'none'. */
+  previewDescription?: string
 }
 
 export type MegaMenuCategory = {
@@ -378,5 +380,39 @@ export const MEGA_MENU_CATEGORIES: MegaMenuCategory[] = [
       href: item.href,
       preview: { kind: 'none' },
     })),
+  },
+  {
+    id: 'personalizzato',
+    label: 'Personalizzato',
+    href: '/servizi/roll-up',
+    subs: [
+      {
+        id: 'pers-roll-up',
+        label: 'Roll-up',
+        href: '/servizi/roll-up',
+        coverImageUrl: '/images/asforniture-roll-up-banner.jpg',
+        previewDescription:
+          'Espositori e roll-up personalizzati: portatili, d’impatto e pronti per fiere, eventi e punti vendita.',
+        preview: { kind: 'none' },
+      },
+      {
+        id: 'pers-bigliettini',
+        label: 'Bigliettini da visita',
+        href: '/servizi/bigliettini-da-visita',
+        coverImageUrl: '/images/bigliettini-da-visita-banner.png',
+        previewDescription:
+          'Biglietti da visita su carta in formato orizzontale o verticale: la prima impressione della tua attività.',
+        preview: { kind: 'none' },
+      },
+      {
+        id: 'pers-volantini',
+        label: 'Volantini',
+        href: '/servizi/volantini',
+        coverImageUrl: '/images/volantini-banner.png',
+        previewDescription:
+          'Volantini, pieghevoli e stampa personalizzata per promozioni, eventi e immagine coordinata.',
+        preview: { kind: 'none' },
+      },
+    ],
   },
 ]

@@ -8,7 +8,10 @@ export type ServizioSlug =
   | 'noleggio-stampanti'
   | 'shopper-personalizzate'
   | 'biglietti-da-visita'
+  | 'bigliettini-da-visita'
   | 'vetrofanie'
+  | 'roll-up'
+  | 'volantini'
 
 export type ServizioPageContent = {
   slug: ServizioSlug
@@ -17,6 +20,23 @@ export type ServizioPageContent = {
   h1: string
   subtitle: string
   description?: string
+  /** Etichetta sopra l’H1 (default: Servizi Astro Forniture). */
+  eyebrow?: string
+  /** Banner/hero in testa alla pagina servizio. */
+  heroImageUrl?: string
+  heroImageAlt?: string
+  /** Numero WhatsApp da mostrare accanto alla CTA (solo UI). */
+  ctaPhoneDisplay?: string
+  /** Sezione aggiuntiva sotto la CTA (es. Roll-up classici). */
+  afterCtaSection?: {
+    title?: string
+    description: string
+    imageUrl: string
+    imageAlt: string
+    ctaLabel?: string
+    ctaHref?: string
+    ctaPhoneDisplay?: string
+  }
   guideTitle?: string
   guideText?: string
   featureTitle?: string
@@ -176,6 +196,69 @@ export const SERVIZI_PAGES: Record<ServizioSlug, ServizioPageContent> = {
       'Richiesta sopralluogo / preventivo vetrofanie',
       'Buongiorno,\nvorrei un sopralluogo o un preventivo per vetrofanie / decorazioni vetrine.\n\nAzienda / attività:\nIndirizzo:\nTipo di intervento (saldi, logo, orari, sabbiato):\n',
     ),
+  },
+  'roll-up': {
+    slug: 'roll-up',
+    navLabel: 'Roll-up',
+    path: `${SERVIZI_BASE}/roll-up`,
+    eyebrow: 'Personalizzato',
+    h1: 'Espositori e Roll-Up Retroilluminati',
+    subtitle: 'ASFORNITURE — comunicazione su misura, sempre con te.',
+    description:
+      'Gli avvolgibili Roll-up sono uno strumento di comunicazione indispensabile e una soluzione comoda ed efficace da portare sempre con te in ogni occasione per promuovere il tuo messaggio.',
+    heroImageUrl: '/images/asforniture-roll-up-banner.jpg',
+    heroImageAlt: 'ASFORNITURE — Espositori e Roll-Up Retroilluminati',
+    ctaLabel: 'Richiedi un preventivo personalizzato su WhatsApp',
+    ctaHref: companyWhatsappHref(
+      'Ciao, vorrei ricevere un preventivo personalizzato per un Roll-up Retroilluminato',
+    ),
+    ctaPhoneDisplay: '375 6139937',
+    afterCtaSection: {
+      title: 'Roll-up classici avvolgibili',
+      description:
+        'Apri, esponi, fatti notare. Con i roll-up personalizzati porti la tua attività ovunque: in fiera, durante un evento o nel tuo punto vendita. Facili da montare, compatti da trasportare e pronti da riutilizzare, danno spazio al tuo messaggio con una presenza professionale.',
+      imageUrl: '/images/roll-up-quattro-modelli.png',
+      imageAlt: 'Quattro modelli di Roll-up personalizzati',
+      ctaLabel: 'Richiedi un preventivo personalizzato su WhatsApp',
+      ctaHref: companyWhatsappHref(
+        'Ciao, vorrei ricevere un preventivo personalizzato per Roll-up classici avvolgibili',
+      ),
+      ctaPhoneDisplay: '375 6139937',
+    },
+  },
+  'bigliettini-da-visita': {
+    slug: 'bigliettini-da-visita',
+    navLabel: 'Bigliettini da visita',
+    path: `${SERVIZI_BASE}/bigliettini-da-visita`,
+    eyebrow: 'Personalizzato',
+    h1: 'Bigliettini da visita',
+    subtitle: 'ASFORNITURE — la prima impressione, su misura.',
+    description:
+      "Il biglietto da visita è il primo strumento per lasciare un'ottima impressione e far conoscere la tua attività. Con i biglietti da visita su carta puoi scegliere una stampa classica con orientamento orizzontale oppure distinguerti con un layout verticale, selezionando tra quattro diversi formati di stampa in base al tuo stile.",
+    heroImageUrl: '/images/bigliettini-da-visita-banner.png',
+    heroImageAlt: 'Selezione di bigliettini da visita personalizzati',
+    ctaLabel: 'Richiedi un preventivo personalizzato su WhatsApp',
+    ctaHref: companyWhatsappHref(
+      'Ciao, vorrei ricevere un preventivo personalizzato per dei Bigliettini da visita',
+    ),
+    ctaPhoneDisplay: '375 6139937',
+  },
+  volantini: {
+    slug: 'volantini',
+    navLabel: 'Volantini',
+    path: `${SERVIZI_BASE}/volantini`,
+    eyebrow: 'Personalizzato',
+    h1: 'Volantini',
+    subtitle: 'ASFORNITURE — stampa personalizzata che fa parlare di te.',
+    description:
+      'Dai forma alla tua identità, in ogni dettaglio. Dai biglietti da visita ai pieghevoli, dai volantini alle cartelle e alla carta intestata: con Astro Forniture trovi tante soluzioni di stampa personalizzate per costruire un’immagine coordinata, raccontare la tua attività e dare visibilità a promozioni ed eventi.',
+    heroImageUrl: '/images/volantini-banner.png',
+    heroImageAlt: 'Selezione di volantini e materiali di stampa personalizzati',
+    ctaLabel: 'Richiedi un preventivo personalizzato su WhatsApp',
+    ctaHref: companyWhatsappHref(
+      'Ciao, vorrei ricevere un preventivo personalizzato per dei Volantini',
+    ),
+    ctaPhoneDisplay: '375 6139937',
   },
 }
 

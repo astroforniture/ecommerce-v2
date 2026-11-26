@@ -356,12 +356,23 @@ function MegaMenuPreviewPane({
   if (sub.preview.kind === 'none') {
     return (
       <div className="flex min-h-[14rem] flex-col justify-center gap-3 px-6 py-8">
+        {sub.coverImageUrl ? (
+          <div className="mb-1 overflow-hidden rounded-xl border border-slate-200">
+            <img
+              src={sub.coverImageUrl}
+              alt=""
+              className="h-28 w-full object-cover object-center sm:h-36"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        ) : null}
         <h3 id={headingId} className="text-base font-semibold text-slate-900">
           {sub.label}
         </h3>
         <p className="max-w-md text-sm text-slate-600">
-          Scopri il servizio dedicato di Astro Forniture: preventivi rapidi e assistenza
-          personalizzata.
+          {sub.previewDescription?.trim() ||
+            'Scopri il servizio dedicato di Astro Forniture: preventivi rapidi e assistenza personalizzata.'}
         </p>
         <Link
           to={sub.href}
