@@ -1,4 +1,4 @@
-import type { OfficeProduct } from '../types/officeProduct'
+import type { OfficeProduct, QuantityPriceTier } from '../types/officeProduct'
 import { gimaOfficeProductIdFromImageUrl } from '../lib/gimaImageStem'
 import { LINEA_ASTRO_MEDICAL_CATEGORY } from './iHealthAstroMedicalProducts'
 
@@ -24,6 +24,8 @@ type SurgRow = {
   imageUrl: string
   description: string
   subcategory?: string
+  galleryUrls?: readonly string[]
+  quantityPriceTiers?: readonly QuantityPriceTier[]
   /** Quando più articoli condividono lo stesso JPG GIMA (es. teli 26495-97). */
   officeIdOverride?: string
 }
@@ -41,22 +43,37 @@ const SURG_CATALOG: readonly SurgRow[] = [
     name: 'BACINELLA RENIFORME INOX 162x77x31 mm — GIMA 26580',
     brand: 'Gima',
     priceImponible: 3.5,
-    imageUrl: gimaMedium('26580.jpg'),
+    imageUrl: '/images/gima/26580.jpg',
     subcategory: 'Strumentario chirurgico',
+    quantityPriceTiers: [
+      { minQuantity: 1, unitPrice: 3.5 },
+      { minQuantity: 30, unitPrice: 3.15 },
+      { minQuantity: 50, unitPrice: 2.98 },
+      { minQuantity: 100, unitPrice: 2.8 },
+    ],
     description:
       'Bacinella reniforme in acciaio inox, dimensioni 162×77×31 mm (circa 190 ml). ' +
-      'Per medicazione e uso chirurgico; lavabile e riutilizzabile. Prezzo unitario imponibile IVA esclusa.',
+      'Per medicazione e uso chirurgico; lavabile e riutilizzabile. Codice GIMA 26580. ' +
+      'Prezzo 3,50 € al pezzo, imponibile IVA esclusa. ' +
+      'Sconto quantità: 10% da 30 a 49 pezzi (3,15 €), 15% da 50 a 99 pezzi (2,98 €), 20% da 100 pezzi (2,80 €).',
   },
   {
     slug: 'gima-26581',
     name: 'BACINELLA RENIFORME INOX 207x98x39 mm — GIMA 26581',
     brand: 'Gima',
     priceImponible: 6,
-    imageUrl: gimaMedium('26581.jpg'),
+    imageUrl: '/images/gima/26581.jpg',
     subcategory: 'Strumentario chirurgico',
+    quantityPriceTiers: [
+      { minQuantity: 1, unitPrice: 6 },
+      { minQuantity: 30, unitPrice: 5.4 },
+      { minQuantity: 50, unitPrice: 5.1 },
+      { minQuantity: 100, unitPrice: 4.8 },
+    ],
     description:
-      'Bacinella reniforme in acciaio inox, dimensioni 207×98×39 mm (circa 400 ml). ' +
-      'Prezzo unitario imponibile IVA esclusa.',
+      'Bacinella reniforme in acciaio inox, dimensioni 207×98×39 mm (circa 400 ml). Codice GIMA 26581. ' +
+      'Prezzo 6,00 € al pezzo, imponibile IVA esclusa. ' +
+      'Sconto quantità: 10% da 30 a 49 pezzi (5,40 €), 15% da 50 a 99 pezzi (5,10 €), 20% da 100 pezzi (4,80 €).',
   },
   {
     slug: 'telo-90x150',
@@ -290,6 +307,7 @@ function surgicalRowForSlug(slug: string): SurgRow {
 
 function surgicalGimaIdForSlug(slug: string): string {
   const row = surgicalRowForSlug(slug)
+  if (row.slug.startsWith('gima-')) return row.officeIdOverride ?? row.slug
   return (
     row.officeIdOverride ??
     gimaOfficeProductIdFromImageUrl(row.imageUrl) ??
@@ -367,10 +385,14 @@ export function surgicalInstrumentsRelatedIdsForProductId(productId: string): st
 
 export function buildSurgicalInstrumentsAstroMedicalOfficeProducts(): OfficeProduct[] {
   return SURG_CATALOG.map((row) => {
-    const id =
-      row.officeIdOverride ??
-      gimaOfficeProductIdFromImageUrl(row.imageUrl) ??
-      `${P}${row.slug}`
+    const id = row.slug.startsWith('gima-')
+      ? (row.officeIdOverride ?? row.slug)
+      : (row.officeIdOverride ??
+        gimaOfficeProductIdFromImageUrl(row.imageUrl) ??
+        `${P}${row.slug}`)
+    const gallery = (row.galleryUrls ?? [])
+      .map((url) => url.trim())
+      .filter((url) => url && url !== row.imageUrl)
     return {
       id,
       name: row.name,
@@ -380,8 +402,15 @@ export function buildSurgicalInstrumentsAstroMedicalOfficeProducts(): OfficeProd
       subcategory: row.subcategory ?? 'Strumentario chirurgico',
       mainFeatures: {},
       imageUrl: row.imageUrl,
+      imageGalleryUrls: gallery.length ? [...gallery] : undefined,
       price: row.priceImponible,
       description: row.description,
+      ...(row.quantityPriceTiers?.length
+        ? {
+            quantityPriceTiers: row.quantityPriceTiers.map((t) => ({ ...t })),
+            showQuantityDiscountTable: true,
+          }
+        : {}),
     }
   })
 }

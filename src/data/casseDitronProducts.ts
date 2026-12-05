@@ -8,7 +8,7 @@ export const MACCHINE_SUB_CASSE_DITRON_LABEL = 'Casse Ditron'
 
 export const CASSE_DITRON_COVER_IMAGE_URL = '/macchine-per-ufficio/image_184622.png'
 
-const CASSE_DITRON_IMAGE_BASE = '/macchine-per-ufficio/casse-ditron'
+const CASSE_DITRON_IMAGE_BASE = '/images/macchine-per-ufficio/casse-ditron'
 
 export function macchineUfficioCasseDitronListingPath(): string {
   return macchineUfficioSubcategoryPath(MACCHINE_SUB_CASSE_DITRON_SLUG)

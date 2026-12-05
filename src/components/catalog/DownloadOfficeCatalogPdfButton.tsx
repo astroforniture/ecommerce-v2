@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Download, Loader2 } from 'lucide-react'
 import {
   downloadOfficeCatalogPdf,
+  type CatalogPdfMissingImage,
   type OfficeCatalogPdfProgress,
 } from '../../lib/officeCatalogPdf'
 
@@ -18,14 +19,30 @@ export function DownloadOfficeCatalogPdfButton({
   const [busy, setBusy] = useState(false)
   const [progress, setProgress] = useState<OfficeCatalogPdfProgress | null>(null)
   const [error, setError] = useState<string | null>(null)
+  const [missingImages, setMissingImages] = useState<CatalogPdfMissingImage[]>([])
 
   async function handleClick() {
     if (busy) return
     setBusy(true)
     setError(null)
+    setMissingImages([])
     setProgress({ phase: 'loading', current: 0, total: 0 })
     try {
-      await downloadOfficeCatalogPdf(setProgress)
+      const result = await downloadOfficeCatalogPdf(setProgress)
+      setMissingImages(result.missingImages)
+      console.info(
+        `[catalog-pdf] Totale pagine ${result.pageCount} (pari=${result.pageCount % 2 === 0})`,
+        result.pageSequence,
+      )
+      console.info(
+        `[catalog-pdf] Immagini funzionanti: ${result.imagesLoaded}/${result.count} — ancora da associare: ${result.imagesMissing}`,
+      )
+      if (result.missingImages.length) {
+        console.warn(
+          `[catalog-pdf] Articoli senza immagine (${result.missingImages.length}):`,
+          result.missingImages.map((m) => `${m.sku || '?'} — ${m.name}`),
+        )
+      }
     } catch (err) {
       const message = err instanceof Error ? err.message : String(err)
       setError(message)
@@ -60,10 +77,15 @@ export function DownloadOfficeCatalogPdfButton({
           {label}
         </button>
         <p className="mt-2 text-xs text-slate-500">
-          Catalogo ufficio/cancelleria (esclusa linea Astro Medical / GIMA). Puo richiedere
-          qualche minuto.
+          Catalogo ufficio/cancelleria (esclusi Astro Medical / GIMA e Modulistica). Puo
+          richiedere qualche minuto.
         </p>
         {error ? <p className="mt-1 text-xs text-red-600">{error}</p> : null}
+        {missingImages.length > 0 ? (
+          <p className="mt-1 text-xs text-amber-700">
+            {missingImages.length} articoli senza immagine (dettaglio in console).
+          </p>
+        ) : null}
       </div>
     )
   }
@@ -74,7 +96,7 @@ export function DownloadOfficeCatalogPdfButton({
         type="button"
         onClick={() => void handleClick()}
         disabled={busy}
-        title="Scarica catalogo PDF (ufficio, senza GIMA/medical)"
+        title="Scarica catalogo PDF (ufficio, senza GIMA/medical/Modulistica)"
         className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-slate-700 transition hover:border-slate-300 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-60 sm:text-xs"
       >
         {busy ? (
@@ -88,6 +110,11 @@ export function DownloadOfficeCatalogPdfButton({
       {error ? (
         <p className="absolute left-0 top-full z-10 mt-1 max-w-[220px] rounded-md bg-red-50 px-2 py-1 text-[10px] text-red-700 shadow">
           {error}
+        </p>
+      ) : null}
+      {!error && missingImages.length > 0 ? (
+        <p className="absolute left-0 top-full z-10 mt-1 max-w-[260px] rounded-md bg-amber-50 px-2 py-1 text-[10px] text-amber-800 shadow">
+          PDF ok · {missingImages.length} senza immagine (vedi console)
         </p>
       ) : null}
     </div>

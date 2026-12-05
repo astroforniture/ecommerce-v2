@@ -168,7 +168,8 @@ const DIAG_CATALOG: readonly DiagRow[] = [
     name: 'Sistema misurazione emoglobina',
     brand: 'Gima',
     priceImponible: 194,
-    imageUrl: gimaMedium('32000.jpg'),
+    imageUrl: gimaMedium('31801.jpg'),
+    officeIdOverride: `${P}emoglobina-sistema`,
     description:
       'Dispositivo per determinazione emoglobina in campo o ambulatorio; modalità campione e accessori secondo scheda tecnica. ' +
       'Prezzo unitario imponibile IVA esclusa.',
@@ -399,13 +400,13 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
   },
   {
     slug: 'analizzatore-24600',
-    name: 'Analizzatore 24600 (lettura cassette)',
+    name: 'ANALIZZATORE IMMUNOLOGICO DI FLUORESCENZA',
     brand: 'Gima',
-    priceImponible: 2460,
+    priceImponible: 1000,
     imageUrl: gimaMedium('24600.jpg'),
     description:
-      'Analizzatore codice 24600 per cassette dedicate (PCR, procalcitonina, D-dimero, Influenza A/B, RSV, vitamina D, ecc.). ' +
-      'Listino imponibile IVA esclusa; configurazione commerciale da confermare con Gima.',
+      'Analizzatore immunologico di fluorescenza (cod. GIMA 24600) per cassette dedicate (PCR, procalcitonina, D-dimero, Influenza A/B, RSV, vitamina D, ecc.). ' +
+      'Prezzo unitario imponibile IVA esclusa.',
   },
   {
     slug: 'cassette-24600-pcr',
@@ -830,20 +831,21 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
       'Laccio emostatico Jetpull 2° senza lattice. Prezzo unitario imponibile IVA esclusa.',
   },
   {
-    slug: 'gima-20695',
+    slug: 'gima-20700',
     name: 'GISAFE MASCHERINA TIPO IIR - azzurra',
     brand: 'Gima',
-    priceImponible: 0.99,
-    imageUrl: gimaMedium('20695.jpg'),
+    priceImponible: 3,
+    imageUrl: gimaMedium('20700.jpg'),
+    officeIdOverride: 'gima-20700',
     subcategory: 'DPI vie respiratorie',
     description:
-      'Mascherina chirurgica tipo IIR Gisafe, colore azzurro, confezione flowpack. Prezzo unitario imponibile IVA esclusa.',
+      'Mascherina chirurgica tipo IIR Gisafe, colore azzurro. Prezzo unitario imponibile IVA esclusa.',
   },
   {
     slug: 'gima-20697',
     name: 'GISAFE MASCHERINA TIPO IIR - rosa',
     brand: 'Gima',
-    priceImponible: 4,
+    priceImponible: 5,
     imageUrl: gimaMedium('20697.jpg'),
     subcategory: 'DPI vie respiratorie',
     description:
@@ -853,7 +855,7 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'gima-20699',
     name: 'GISAFE MASCHERINA TIPO IIR - verde chiaro - scatola',
     brand: 'Gima',
-    priceImponible: 3.4,
+    priceImponible: 3.5,
     imageUrl: gimaMedium('20699.jpg'),
     subcategory: 'DPI vie respiratorie',
     description:
@@ -863,7 +865,7 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'gima-20701',
     name: 'GISAFE MASCHERINA TIPO IIR - nera - scatola',
     brand: 'Gima',
-    priceImponible: 5.25,
+    priceImponible: 4.5,
     imageUrl: gimaMedium('20701.jpg'),
     subcategory: 'DPI vie respiratorie',
     description:
@@ -873,7 +875,7 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'gima-20703',
     name: 'MASCHERINA CHIRURGICA 4 VELI - verde con lacci',
     brand: 'Gima',
-    priceImponible: 71.5,
+    priceImponible: 70,
     imageUrl: gimaMedium('20703.jpg'),
     subcategory: 'DPI vie respiratorie',
     description:
@@ -883,37 +885,27 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'gima-20715',
     name: '3M AURA 1862+ MASCHERINA FFP2 IIR',
     brand: '3M',
-    priceImponible: 86,
+    priceImponible: 90,
     imageUrl: gimaMedium('20715.jpg'),
     subcategory: 'DPI vie respiratorie',
     description:
-      'Mascherina pieghevole 3M Aura 1862+ FFP2 con prestazioni IIR secondo scheda produttore. Prezzo unitario imponibile IVA esclusa.',
-  },
-  {
-    slug: 'gima-20732',
-    name: 'MASCHERINA FFP2 - bianca - Multi-lingua 1',
-    brand: 'Gima',
-    priceImponible: 4.9,
-    imageUrl: gimaMedium('20732.jpg'),
-    subcategory: 'DPI vie respiratorie',
-    description:
-      'Mascherina FFP2 bianca, versione multilingua 1. Prezzo unitario imponibile IVA esclusa.',
+      'Mascherina pieghevole 3M Aura 1862+ FFP2 IIR, conf. 20 pz. Prezzo unitario imponibile IVA esclusa.',
   },
   {
     slug: 'gima-20733',
-    name: 'MASCHERINA FFP2 - bianca - Multi-lingua 2',
+    name: 'MASCHERINA FFP2 - bianca - Multi-lingua 1',
     brand: 'Gima',
-    priceImponible: 4.55,
+    priceImponible: 4,
     imageUrl: gimaMedium('20733.jpg'),
     subcategory: 'DPI vie respiratorie',
     description:
-      'Mascherina FFP2 bianca, versione multilingua 2. Prezzo unitario imponibile IVA esclusa.',
+      'Mascherina FFP2 bianca, versione multi-lingua 1. Prezzo unitario imponibile IVA esclusa.',
   },
   {
     slug: 'gima-25636',
     name: 'MASKOP con visiera avvolgente - elastici',
     brand: 'Gima',
-    priceImponible: 33,
+    priceImponible: 32,
     imageUrl: gimaMedium('25636.jpg'),
     subcategory: 'DPI vie respiratorie',
     description:
@@ -923,7 +915,7 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'gima-25637',
     name: 'MASKOP con visiera avvolgente - lacci',
     brand: 'Gima',
-    priceImponible: 33,
+    priceImponible: 32,
     imageUrl: gimaMedium('25637.jpg'),
     subcategory: 'DPI vie respiratorie',
     description:
@@ -933,7 +925,7 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'gima-25257',
     name: 'OCCHIALI X5-PRO - blu',
     brand: 'Gima',
-    priceImponible: 4.2,
+    priceImponible: 4,
     imageUrl: gimaMedium('25257.jpg'),
     subcategory: 'Protezione oculare',
     description:
@@ -943,7 +935,7 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'gima-25258',
     name: 'OCCHIALI X5-PRO - neri',
     brand: 'Gima',
-    priceImponible: 110,
+    priceImponible: 70,
     imageUrl: gimaMedium('25258.jpg'),
     subcategory: 'Protezione oculare',
     description:
@@ -953,7 +945,7 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'gima-25260',
     name: 'OCCHIALI 505UP',
     brand: 'Gima',
-    priceImponible: 8,
+    priceImponible: 8.4,
     imageUrl: gimaMedium('25260.jpg'),
     subcategory: 'Protezione oculare',
     description:
@@ -963,7 +955,7 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'gima-25660',
     name: 'OCCHIALI POLYSAFE MEDICAL',
     brand: 'Gima',
-    priceImponible: 5.1,
+    priceImponible: 5,
     imageUrl: gimaMedium('25660.jpg'),
     subcategory: 'Protezione oculare',
     description:
@@ -980,20 +972,10 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
       'Forbici per bende con clip, lunghezza 14 cm. Prezzo unitario imponibile IVA esclusa.',
   },
   {
-    slug: 'gima-25879',
-    name: 'TRAVELJOHN WC PORTATILE IN CARTA',
-    brand: 'Gima',
-    priceImponible: 10.8,
-    imageUrl: gimaMedium('25879.jpg'),
-    subcategory: 'Ausili e sanitaria',
-    description:
-      'WC portatile TravelJohn in carta; uso da campo o emergenza secondo istruzioni. Prezzo unitario imponibile IVA esclusa.',
-  },
-  {
     slug: 'gima-25880',
     name: 'TRAVELJOHN WC PORTATILE',
     brand: 'Gima',
-    priceImponible: 11.25,
+    priceImponible: 10,
     imageUrl: gimaMedium('25880.jpg'),
     subcategory: 'Ausili e sanitaria',
     description:
@@ -1086,7 +1068,7 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'gima-41700',
     name: 'TIRALATTE MANUALE',
     brand: 'Gima',
-    priceImponible: 19.3,
+    priceImponible: 15,
     imageUrl: gimaMedium('41700.jpg'),
     subcategory: 'Maternità e specialistica',
     description:
@@ -1096,7 +1078,7 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'gima-41701',
     name: 'TIRALATTE ELETTRICO',
     brand: 'Gima',
-    priceImponible: 61.6,
+    priceImponible: 45,
     imageUrl: gimaMedium('41701.jpg'),
     subcategory: 'Maternità e specialistica',
     description:
@@ -1124,29 +1106,29 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
   },
   {
     slug: 'gima-25774',
-    name: 'CONTENITORE RIFIUTI 30 litri',
+    name: 'CONTENITORE RIFIUTI 30 litri - coperchio singolo',
     brand: 'Gima',
-    priceImponible: 9.6,
+    priceImponible: 10,
     imageUrl: gimaMedium('25774.jpg'),
     subcategory: 'Smaltimento rifiuti speciali',
     description:
-      'Contenitore per rifiuti speciali 30 litri; conformità e smaltimento secondo normativa locale. Prezzo unitario imponibile IVA esclusa.',
+      'Contenitore per rifiuti speciali 30 litri con coperchio singolo. Prezzo unitario imponibile IVA esclusa.',
   },
   {
     slug: 'gima-25778',
-    name: 'CONTENITORE RIFIUTI 60 litri',
+    name: 'CONTENITORE RIFIUTI 60 litri - coperchio singolo',
     brand: 'Gima',
-    priceImponible: 14,
+    priceImponible: 15,
     imageUrl: gimaMedium('25778.jpg'),
     subcategory: 'Smaltimento rifiuti speciali',
     description:
-      'Contenitore per rifiuti speciali 60 litri; capienza e chiusura come da scheda Gima. Prezzo unitario imponibile IVA esclusa.',
+      'Contenitore per rifiuti speciali 60 litri con coperchio singolo. Prezzo unitario imponibile IVA esclusa.',
   },
   {
     slug: 'gima-25780',
     name: 'CONTENITORE TAGLIENTI POCKET',
     brand: 'Gima',
-    priceImponible: 295,
+    priceImponible: 319,
     imageUrl: gimaMedium('25780.jpg'),
     subcategory: 'Smaltimento rifiuti speciali',
     description:
@@ -1156,7 +1138,7 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'gima-25784',
     name: 'CONTENITORE TAGLIENTI LINEA CS - 4 litri',
     brand: 'Gima',
-    priceImponible: 125,
+    priceImponible: 129,
     imageUrl: gimaMedium('25784.jpg'),
     subcategory: 'Smaltimento rifiuti speciali',
     description:
@@ -1283,7 +1265,7 @@ const MEDICAZIONE_GIMA_IDS = [
 const LACCIO_GIMA_IDS = [diagnosticGimaIdForSlug('gima-25721'), diagnosticGimaIdForSlug('gima-25722'), diagnosticGimaIdForSlug('gima-25723')] as const
 
 const GISAFE_IIR_IDS = [
-  diagnosticGimaIdForSlug('gima-20695'),
+  diagnosticGimaIdForSlug('gima-20700'),
   diagnosticGimaIdForSlug('gima-20697'),
   diagnosticGimaIdForSlug('gima-20699'),
   diagnosticGimaIdForSlug('gima-20701'),
@@ -1293,7 +1275,6 @@ const GISAFE_IIR_IDS = [
 const DPI_VIE_RESPIRATORIE_IDS = [
   diagnosticGimaIdForSlug('gima-20703'),
   diagnosticGimaIdForSlug('gima-20715'),
-  diagnosticGimaIdForSlug('gima-20732'),
   diagnosticGimaIdForSlug('gima-20733'),
   diagnosticGimaIdForSlug('gima-25636'),
   diagnosticGimaIdForSlug('gima-25637'),
@@ -1306,7 +1287,7 @@ const OCCHIALI_GIMA_IDS = [
   diagnosticGimaIdForSlug('gima-25660'),
 ] as const
 
-const TRAVELJOHN_GIMA_IDS = [diagnosticGimaIdForSlug('gima-25879'), diagnosticGimaIdForSlug('gima-25880')] as const
+const TRAVELJOHN_GIMA_IDS = [diagnosticGimaIdForSlug('gima-25880')] as const
 
 const CONTENITORE_URINA_GIMA_IDS = [
   diagnosticGimaIdForSlug('gima-25958'),

@@ -22,6 +22,7 @@ type IvRow = {
   imageUrl: string
   description: string
   subcategory?: string
+  galleryUrls?: readonly string[]
 }
 
 const P = IV_CANNULA_OFFICE_ID_PREFIX
@@ -36,12 +37,12 @@ const IV_CANNULA_CATALOG: readonly IvRow[] = [
     slug: 'gima-23662',
     name: 'CATETERE IV INTROCAN SAFETY B-BRAUN 18G 45 mm — sterile — GIMA 23662',
     brand: 'B.Braun',
-    priceImponible: 193,
-    imageUrl: gimaMedium('23662.jpg'),
+    priceImponible: 170,
+    imageUrl: '/images/gima/23662.jpg',
     subcategory: 'Aghi, cateteri e cannule',
     description:
-      'Catetere venoso periferico INTROCAN SAFETY B-Braun 18G (1,3×45 mm), sterile, con dispositivo di sicurezza. ' +
-      'Radiopaco; confezione secondo listino Gima. Prezzo unitario imponibile IVA esclusa.',
+      'Catetere venoso periferico INTROCAN SAFETY B-Braun 18G (1,3×45 mm), sterile, con dispositivo di sicurezza, radiopaco. ' +
+      'Confezione da 50 pezzi. Codice GIMA 23662. Prezzo 170,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-23663',
@@ -69,83 +70,92 @@ const IV_CANNULA_CATALOG: readonly IvRow[] = [
     slug: 'gima-23705',
     name: 'AGHI BD QUINCKE 18G — 1,2×90 mm — rosa — GIMA 23705',
     brand: 'BD',
-    priceImponible: 39.9,
-    imageUrl: gimaMedium('23705.jpg'),
+    priceImponible: 35,
+    imageUrl: '/images/gima/23705_b.jpg',
+    galleryUrls: ['/images/gima/23705_a.jpg'],
     subcategory: 'Aghi, cateteri e cannule',
     description:
-      'Ago spinale Quincke BD 18G (1,2×90 mm), colore rosa; per procedure che richiedono ago a punta lancetta. ' +
-      'Prezzo unitario imponibile IVA esclusa.',
+      'Aghi spinali BD Quincke 18G (1,2×90 mm), codice colore rosa, punta lancetta. ' +
+      'Confezione da 25 pezzi. Codice GIMA 23705. Prezzo 35,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-23707',
     name: 'AGHI BD QUINCKE 20G — 0,9×90 mm — giallo — GIMA 23707',
     brand: 'BD',
-    priceImponible: 39.9,
-    imageUrl: gimaMedium('23707.jpg'),
+    priceImponible: 35,
+    imageUrl: '/images/gima/23707_b.jpg',
+    galleryUrls: ['/images/gima/23707_a.jpg'],
     subcategory: 'Aghi, cateteri e cannule',
     description:
-      'Ago spinale Quincke BD 20G (0,9×90 mm), colore giallo. Prezzo unitario imponibile IVA esclusa.',
+      'Aghi spinali BD Quincke 20G (0,9×90 mm), codice colore giallo. ' +
+      'Confezione da 25 pezzi. Codice GIMA 23707. Prezzo 35,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-23709',
     name: 'AGHI BD QUINCKE 22G — 0,7×90 mm — nero — GIMA 23709',
     brand: 'BD',
-    priceImponible: 39.9,
-    imageUrl: gimaMedium('23709.jpg'),
+    priceImponible: 35,
+    imageUrl: '/images/gima/23709_a.jpg',
+    galleryUrls: ['/images/gima/23709_b.jpg'],
     subcategory: 'Aghi, cateteri e cannule',
     description:
-      'Ago spinale Quincke BD 22G (0,7×90 mm), colore nero. Prezzo unitario imponibile IVA esclusa.',
+      'Aghi spinali BD Quincke 22G (0,7×90 mm), codice colore nero. ' +
+      'Confezione da 25 pezzi. Codice GIMA 23709. Prezzo 35,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-23712',
     name: 'AGO CANNULA BD VENFLON PRO SAFETY 18G 32 mm — sterile — GIMA 23712',
     brand: 'BD',
-    priceImponible: 66.5,
-    imageUrl: gimaMedium('23712.jpg'),
+    priceImponible: 60,
+    imageUrl: '/images/gima/23712.jpg',
     subcategory: 'Aghi, cateteri e cannule',
     description:
       'Cannula venosa BD Venflon Pro Safety 18G (1,3×32 mm), sterile, con meccanismo di sicurezza integrato. ' +
-      'Prezzo unitario imponibile IVA esclusa.',
+      'Confezione da 50 pezzi. Codice GIMA 23712. Prezzo 60,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-23713',
     name: 'AGO CANNULA BD VENFLON PRO SAFETY 20G 32 mm — sterile — GIMA 23713',
     brand: 'BD',
-    priceImponible: 66.5,
-    imageUrl: gimaMedium('23713.jpg'),
+    priceImponible: 60,
+    imageUrl: '/images/gima/23713.jpg',
     subcategory: 'Aghi, cateteri e cannule',
     description:
-      'Cannula venosa BD Venflon Pro Safety 20G (1,1×32 mm), sterile. Prezzo unitario imponibile IVA esclusa.',
+      'Cannula venosa BD Venflon Pro Safety 20G (1,1×32 mm), sterile, con meccanismo di sicurezza integrato. ' +
+      'Confezione da 50 pezzi. Codice GIMA 23713. Prezzo 60,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-23714',
     name: 'AGO CANNULA BD VENFLON PRO SAFETY 22G 25 mm — sterile — GIMA 23714',
     brand: 'BD',
-    priceImponible: 66.5,
-    imageUrl: gimaMedium('23714.jpg'),
+    priceImponible: 60,
+    imageUrl: '/images/gima/23714.jpg',
     subcategory: 'Aghi, cateteri e cannule',
     description:
-      'Cannula venosa BD Venflon Pro Safety 22G (0,9×25 mm), sterile. Prezzo unitario imponibile IVA esclusa.',
+      'Cannula venosa BD Venflon Pro Safety 22G (0,9×25 mm), sterile, con meccanismo di sicurezza integrato. ' +
+      'Confezione da 50 pezzi. Codice GIMA 23714. Prezzo 60,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-23716',
     name: 'AGO CANNULA BD VENFLON 20G 32 mm — sterile — GIMA 23716',
     brand: 'BD',
-    priceImponible: 33.2,
-    imageUrl: gimaMedium('23716.jpg'),
+    priceImponible: 35,
+    imageUrl: '/images/gima/23716.jpg',
     subcategory: 'Aghi, cateteri e cannule',
     description:
-      'Cannula venosa BD Venflon 20G (1,1×32 mm), sterile, linea standard. Prezzo unitario imponibile IVA esclusa.',
+      'Cannula venosa BD Venflon 20G (1,1×32 mm), sterile, linea standard. ' +
+      'Confezione da 50 pezzi. Codice GIMA 23716. Prezzo 35,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-23717',
     name: 'AGO CANNULA BD VENFLON 22G 25 mm — sterile — GIMA 23717',
     brand: 'BD',
-    priceImponible: 33.2,
-    imageUrl: gimaMedium('23717.jpg'),
+    priceImponible: 35,
+    imageUrl: '/images/gima/23717.jpg',
     subcategory: 'Aghi, cateteri e cannule',
     description:
-      'Cannula venosa BD Venflon 22G (0,9×25 mm), sterile. Prezzo unitario imponibile IVA esclusa.',
+      'Cannula venosa BD Venflon 22G (0,9×25 mm), sterile, linea standard. ' +
+      'Confezione da 50 pezzi. Codice GIMA 23717. Prezzo 35,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-23733',
@@ -178,6 +188,7 @@ function ivRowForSlug(slug: string): IvRow {
 
 function ivGimaIdForSlug(slug: string): string {
   const row = ivRowForSlug(slug)
+  if (row.slug.startsWith('gima-')) return row.slug
   return gimaOfficeProductIdFromImageUrl(row.imageUrl) ?? `${P}${slug}`
 }
 
@@ -248,7 +259,12 @@ export function ivCannulaRelatedIdsForProductId(productId: string): string[] {
 
 export function buildIvCannulaAstroMedicalOfficeProducts(): OfficeProduct[] {
   return IV_CANNULA_CATALOG.map((row) => {
-    const id = gimaOfficeProductIdFromImageUrl(row.imageUrl) ?? `${P}${row.slug}`
+    const id = row.slug.startsWith('gima-')
+      ? row.slug
+      : gimaOfficeProductIdFromImageUrl(row.imageUrl) ?? `${P}${row.slug}`
+    const gallery = (row.galleryUrls ?? [])
+      .map((url) => url.trim())
+      .filter((url) => url && url !== row.imageUrl)
     return {
       id,
       name: row.name,
@@ -258,6 +274,7 @@ export function buildIvCannulaAstroMedicalOfficeProducts(): OfficeProduct[] {
       subcategory: row.subcategory ?? 'Aghi, cateteri e cannule',
       mainFeatures: {},
       imageUrl: row.imageUrl,
+      imageGalleryUrls: gallery.length ? [...gallery] : undefined,
       price: row.priceImponible,
       description: row.description,
     }

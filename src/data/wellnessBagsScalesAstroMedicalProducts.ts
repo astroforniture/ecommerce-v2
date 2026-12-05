@@ -162,7 +162,7 @@ const WELLNESS_CATALOG: readonly WellRow[] = [
     slug: 'gima-28593',
     name: 'THERMY GEL CALDO-FREDDO 14×18 cm — GIMA 28593',
     brand: 'Gima',
-    priceImponible: 33.4,
+    priceImponible: 40,
     imageUrl: gimaMedium('28593.jpg'),
     subcategory: THERMO_SUB,
     description:
@@ -173,7 +173,7 @@ const WELLNESS_CATALOG: readonly WellRow[] = [
     slug: 'gima-28594',
     name: 'THERMY GEL CALDO-FREDDO 11×26 cm — GIMA 28594',
     brand: 'Gima',
-    priceImponible: 34.5,
+    priceImponible: 46,
     imageUrl: gimaMedium('28594.jpg'),
     subcategory: THERMO_SUB,
     description:
@@ -182,9 +182,9 @@ const WELLNESS_CATALOG: readonly WellRow[] = [
   },
   {
     slug: 'gima-28596',
-    name: 'FODERA THERMY GEL con chiusura velcro 25,5×12,5 cm — GIMA 28596',
+    name: 'FODERA PER THERMY GEL con chiusura in velcro',
     brand: 'Gima',
-    priceImponible: 12.5,
+    priceImponible: 75,
     imageUrl: gimaMedium('28596.jpg'),
     subcategory: THERMO_SUB,
     description:
@@ -193,9 +193,9 @@ const WELLNESS_CATALOG: readonly WellRow[] = [
   },
   {
     slug: 'gima-28605',
-    name: 'BORSA GHIACCIO Ø 28 cm — apertura 6 cm — GIMA 28605',
+    name: 'BORSA GHIACCIO Ø 28 cm — apertura 6 cm',
     brand: 'Gima',
-    priceImponible: 8.8,
+    priceImponible: 8,
     imageUrl: gimaMedium('28605.jpg'),
     subcategory: THERMO_SUB,
     description:
@@ -206,7 +206,7 @@ const WELLNESS_CATALOG: readonly WellRow[] = [
     slug: 'gima-28670',
     name: 'TERMOFORO senza copertura — GIMA 28670',
     brand: 'Gima',
-    priceImponible: 38,
+    priceImponible: 30,
     imageUrl: gimaMedium('28670.jpg'),
     subcategory: THERMO_SUB,
     description:
@@ -217,7 +217,7 @@ const WELLNESS_CATALOG: readonly WellRow[] = [
     slug: 'gima-28671',
     name: 'TERMOFORO con copertura — GIMA 28671',
     brand: 'Gima',
-    priceImponible: 48,
+    priceImponible: 40,
     imageUrl: gimaMedium('28671.jpg'),
     subcategory: THERMO_SUB,
     description:
@@ -228,7 +228,7 @@ const WELLNESS_CATALOG: readonly WellRow[] = [
     slug: 'gima-28674',
     name: 'TERMOFORO COLLO E SPALLE — GIMA 28674',
     brand: 'Gima',
-    priceImponible: 43,
+    priceImponible: 40,
     imageUrl: gimaMedium('28674.jpg'),
     subcategory: THERMO_SUB,
     description:
@@ -239,7 +239,7 @@ const WELLNESS_CATALOG: readonly WellRow[] = [
     slug: 'gima-28675',
     name: 'CINTURA RISCALDANTE — GIMA 28675',
     brand: 'Gima',
-    priceImponible: 52,
+    priceImponible: 32,
     imageUrl: gimaMedium('28675.jpg'),
     subcategory: THERMO_SUB,
     description:
@@ -249,7 +249,7 @@ const WELLNESS_CATALOG: readonly WellRow[] = [
     slug: 'gima-28664',
     name: 'PLAID RISCALDABILE — GIMA 28664',
     brand: 'Gima',
-    priceImponible: 68,
+    priceImponible: 55,
     imageUrl: gimaMedium('28664.jpg'),
     subcategory: THERMO_SUB,
     description:
@@ -260,7 +260,7 @@ const WELLNESS_CATALOG: readonly WellRow[] = [
     slug: 'gima-28668',
     name: 'SCALDAPIEDI con massaggio — GIMA 28668',
     brand: 'Gima',
-    priceImponible: 89,
+    priceImponible: 45,
     imageUrl: gimaMedium('28668.jpg'),
     subcategory: THERMO_SUB,
     description:
@@ -315,7 +315,7 @@ const WELLNESS_CATALOG: readonly WellRow[] = [
     slug: 'gima-28614',
     name: 'POMPA per ciambella gomma — GIMA 28614',
     brand: 'Gima',
-    priceImponible: 16,
+    priceImponible: 4.9,
     imageUrl: gimaMedium('28614.jpg'),
     subcategory: AIDS_SUB,
     description:

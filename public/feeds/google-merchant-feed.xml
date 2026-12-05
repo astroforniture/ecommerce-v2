@@ -5750,6 +5750,20 @@
       <g:mpn>ae6ffaa5-62f9-4f4d-a49c-fc36d82b1b32</g:mpn>
     </item>
     <item>
+      <g:id>AF-DIAG-emoglobina-sistema</g:id>
+      <g:title>Sistema misurazione emoglobina</g:title>
+      <g:description>Dispositivo per determinazione emoglobina in campo o ambulatorio; modalità campione e accessori secondo scheda tecnica. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:link>https://www.asforniture.it/prodotti/sistema-misurazione-emoglobina--AF-DIAG-emoglobina-sistema</g:link>
+      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/31801.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>236.68 EUR</g:price>
+      <g:brand>Gima</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>491</g:google_product_category>
+      <g:product_type>Linea Specializzata Astro Medical &gt; Diagnostica professionale</g:product_type>
+      <g:mpn>AF-DIAG-emoglobina-sistema</g:mpn>
+    </item>
+    <item>
       <g:id>AF-DIAG-mission-pt-inr</g:id>
       <g:title>Sistema Mission PT/INR (coagulazione)</g:title>
       <g:description>Sistema professionale Mission per monitoraggio PT/INR in ambiente clinico o ambulatoriale. Utilizzare strisce dedicate e accessori compatibili; calibrazione e manutenzione secondo manuale produttore. Prezzo unitario imponibile IVA esclusa.</g:description>
@@ -8710,27 +8724,13 @@
       <g:mpn>gima-20500</g:mpn>
     </item>
     <item>
-      <g:id>gima-20695</g:id>
-      <g:title>GISAFE MASCHERINA TIPO IIR - azzurra</g:title>
-      <g:description>Mascherina chirurgica tipo IIR Gisafe, colore azzurro, confezione flowpack. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/gisafe-mascherina-tipo-iir-azzurra--gima-20695</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/20695.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1.21 EUR</g:price>
-      <g:brand>Gima</g:brand>
-      <g:condition>new</g:condition>
-      <g:google_product_category>2047</g:google_product_category>
-      <g:product_type>Linea Specializzata Astro Medical &gt; DPI vie respiratorie</g:product_type>
-      <g:mpn>gima-20695</g:mpn>
-    </item>
-    <item>
       <g:id>gima-20697</g:id>
       <g:title>GISAFE MASCHERINA TIPO IIR - rosa</g:title>
       <g:description>Mascherina tipo IIR Gisafe, rosa, in scatola. Prezzo unitario imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/gisafe-mascherina-tipo-iir-rosa--gima-20697</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/20697.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>4.88 EUR</g:price>
+      <g:price>6.10 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>2047</g:google_product_category>
@@ -8744,12 +8744,26 @@
       <g:link>https://www.asforniture.it/prodotti/gisafe-mascherina-tipo-iir-verde-chiaro-scatola--gima-20699</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/20699.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>4.15 EUR</g:price>
+      <g:price>4.27 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>2047</g:google_product_category>
       <g:product_type>Linea Specializzata Astro Medical &gt; DPI vie respiratorie</g:product_type>
       <g:mpn>gima-20699</g:mpn>
+    </item>
+    <item>
+      <g:id>gima-20700</g:id>
+      <g:title>GISAFE MASCHERINA TIPO IIR - azzurra</g:title>
+      <g:description>Mascherina chirurgica tipo IIR Gisafe, colore azzurro. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:link>https://www.asforniture.it/prodotti/gisafe-mascherina-tipo-iir-azzurra--gima-20700</g:link>
+      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/20700.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>3.66 EUR</g:price>
+      <g:brand>Gima</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>2047</g:google_product_category>
+      <g:product_type>Linea Specializzata Astro Medical &gt; DPI vie respiratorie</g:product_type>
+      <g:mpn>gima-20700</g:mpn>
     </item>
     <item>
       <g:id>gima-20701</g:id>
@@ -8758,7 +8772,7 @@
       <g:link>https://www.asforniture.it/prodotti/gisafe-mascherina-tipo-iir-nera-scatola--gima-20701</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/20701.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>6.41 EUR</g:price>
+      <g:price>5.49 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>2047</g:google_product_category>
@@ -8772,7 +8786,7 @@
       <g:link>https://www.asforniture.it/prodotti/mascherina-chirurgica-4-veli-verde-con-lacci--gima-20703</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/20703.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>87.23 EUR</g:price>
+      <g:price>85.40 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>2047</g:google_product_category>
@@ -8782,11 +8796,11 @@
     <item>
       <g:id>gima-20715</g:id>
       <g:title>3M AURA 1862+ MASCHERINA FFP2 IIR</g:title>
-      <g:description>Mascherina pieghevole 3M Aura 1862+ FFP2 con prestazioni IIR secondo scheda produttore. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Mascherina pieghevole 3M Aura 1862+ FFP2 IIR, conf. 20 pz. Prezzo unitario imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/3m-aura-1862-mascherina-ffp2-iir--gima-20715</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/20715.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>104.92 EUR</g:price>
+      <g:price>109.80 EUR</g:price>
       <g:brand>3M</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>2047</g:google_product_category>
@@ -8794,27 +8808,13 @@
       <g:mpn>gima-20715</g:mpn>
     </item>
     <item>
-      <g:id>gima-20732</g:id>
-      <g:title>MASCHERINA FFP2 - bianca - Multi-lingua 1</g:title>
-      <g:description>Mascherina FFP2 bianca, versione multilingua 1. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/mascherina-ffp2-bianca-multi-lingua-1--gima-20732</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/20732.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>5.98 EUR</g:price>
-      <g:brand>Gima</g:brand>
-      <g:condition>new</g:condition>
-      <g:google_product_category>2047</g:google_product_category>
-      <g:product_type>Linea Specializzata Astro Medical &gt; DPI vie respiratorie</g:product_type>
-      <g:mpn>gima-20732</g:mpn>
-    </item>
-    <item>
       <g:id>gima-20733</g:id>
-      <g:title>MASCHERINA FFP2 - bianca - Multi-lingua 2</g:title>
-      <g:description>Mascherina FFP2 bianca, versione multilingua 2. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/mascherina-ffp2-bianca-multi-lingua-2--gima-20733</g:link>
+      <g:title>MASCHERINA FFP2 - bianca - Multi-lingua 1</g:title>
+      <g:description>Mascherina FFP2 bianca, versione multi-lingua 1. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:link>https://www.asforniture.it/prodotti/mascherina-ffp2-bianca-multi-lingua-1--gima-20733</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/20733.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5.55 EUR</g:price>
+      <g:price>4.88 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>2047</g:google_product_category>
@@ -9270,27 +9270,13 @@
       <g:mpn>gima-23499</g:mpn>
     </item>
     <item>
-      <g:id>gima-23500</g:id>
-      <g:title>Misuratore Pressione iHealth BP5 (braccio)</g:title>
-      <g:description>Misuratore pressione da braccio iHealth BP5 con connettività secondo scheda tecnica. Per tracciamento pressione e polso in modo semplice; cuffia e alimentazione come da kit produttore. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/misuratore-pressione-ihealth-bp5-braccio--gima-23500</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23500.jpeg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>100.04 EUR</g:price>
-      <g:brand>iHealth</g:brand>
-      <g:condition>new</g:condition>
-      <g:google_product_category>491</g:google_product_category>
-      <g:product_type>Linea Specializzata Astro Medical &gt; Elettromedicali</g:product_type>
-      <g:mpn>gima-23500</g:mpn>
-    </item>
-    <item>
       <g:id>gima-23501</g:id>
       <g:title>Misuratore Pressione iHealth SENSE BP7 (polso)</g:title>
       <g:description>Misuratore pressione da polso iHealth SENSE BP7, formato tascabile. Indicato per controlli rapidi; seguire le istruzioni di posizionamento per letture affidabili. Prezzo unitario imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/misuratore-pressione-ihealth-sense-bp7-polso--gima-23501</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23501.jpeg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>17.57 EUR</g:price>
+      <g:price>16.47 EUR</g:price>
       <g:brand>iHealth</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -9318,40 +9304,12 @@
       <g:link>https://www.asforniture.it/prodotti/bilancia-analisi-ihealth-fit-hs2s-wireless--gima-23503</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23503.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>73.81 EUR</g:price>
+      <g:price>61.00 EUR</g:price>
       <g:brand>iHealth</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
       <g:product_type>Linea Specializzata Astro Medical &gt; Elettromedicali</g:product_type>
       <g:mpn>gima-23503</g:mpn>
-    </item>
-    <item>
-      <g:id>gima-23510-14</g:id>
-      <g:title>Glucometro iHealth BG5 (senza strisce)</g:title>
-      <g:description>Glucometro iHealth BG5 per rilevazione della glicemia (senza strisce in dotazione). Richiede strisce dedicate iHealth vendute separatamente; trasmissione dati e funzioni come da documentazione ufficiale. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/glucometro-ihealth-bg5-senza-strisce--gima-23510-14</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23510-14.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>51.12 EUR</g:price>
-      <g:brand>iHealth</g:brand>
-      <g:condition>new</g:condition>
-      <g:google_product_category>491</g:google_product_category>
-      <g:product_type>Linea Specializzata Astro Medical &gt; Elettromedicali</g:product_type>
-      <g:mpn>gima-23510-14</g:mpn>
-    </item>
-    <item>
-      <g:id>gima-23511</g:id>
-      <g:title>Strisce Glicemia iHealth (Conf. Small)</g:title>
-      <g:description>Strisce reattive per glicemia iHealth, confezione small. Da utilizzare esclusivamente con i glucometri compatibili indicati dal produttore; conservazione e modalità d’uso come da istruzioni in confezione. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/strisce-glicemia-ihealth-conf-small--gima-23511</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23511.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>17.08 EUR</g:price>
-      <g:brand>iHealth</g:brand>
-      <g:condition>new</g:condition>
-      <g:google_product_category>491</g:google_product_category>
-      <g:product_type>Linea Specializzata Astro Medical &gt; Elettromedicali</g:product_type>
-      <g:mpn>gima-23511</g:mpn>
     </item>
     <item>
       <g:id>gima-23512</g:id>
@@ -9366,6 +9324,20 @@
       <g:google_product_category>491</g:google_product_category>
       <g:product_type>Linea Specializzata Astro Medical &gt; Elettromedicali</g:product_type>
       <g:mpn>gima-23512</g:mpn>
+    </item>
+    <item>
+      <g:id>gima-23514</g:id>
+      <g:title>Glucometro iHealth BG5 (senza strisce)</g:title>
+      <g:description>Glucometro iHealth BG5 per rilevazione della glicemia (senza strisce in dotazione). Richiede strisce dedicate iHealth vendute separatamente; trasmissione dati e funzioni come da documentazione ufficiale. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:link>https://www.asforniture.it/prodotti/glucometro-ihealth-bg5-senza-strisce--gima-23514</g:link>
+      <g:image_link>https://www.asforniture.it/images/gima-catalogo-generale-copertina.png</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>51.12 EUR</g:price>
+      <g:brand>iHealth</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>491</g:google_product_category>
+      <g:product_type>Linea Specializzata Astro Medical &gt; Elettromedicali</g:product_type>
+      <g:mpn>gima-23514</g:mpn>
     </item>
     <item>
       <g:id>gima-23525</g:id>
@@ -9384,11 +9356,11 @@
     <item>
       <g:id>gima-23662</g:id>
       <g:title>CATETERE IV INTROCAN SAFETY B-BRAUN 18G 45 mm — sterile — GIMA 23662</g:title>
-      <g:description>Catetere venoso periferico INTROCAN SAFETY B-Braun 18G (1,3×45 mm), sterile, con dispositivo di sicurezza. Radiopaco; confezione secondo listino Gima. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Catetere venoso periferico INTROCAN SAFETY B-Braun 18G (1,3×45 mm), sterile, con dispositivo di sicurezza, radiopaco. Confezione da 50 pezzi. Codice GIMA 23662. Prezzo 170,00 € a confezione, imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/catetere-iv-introcan-safety-b-braun-18g-45-mm-sterile-gima-23662--gima-23662</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23662.jpg</g:image_link>
+      <g:image_link>https://www.asforniture.it/images/gima/23662.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>235.46 EUR</g:price>
+      <g:price>207.40 EUR</g:price>
       <g:brand>B.Braun</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -9426,53 +9398,56 @@
     <item>
       <g:id>gima-23705</g:id>
       <g:title>AGHI BD QUINCKE 18G — 1,2×90 mm — rosa — GIMA 23705</g:title>
-      <g:description>Ago spinale Quincke BD 18G (1,2×90 mm), colore rosa; per procedure che richiedono ago a punta lancetta. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Aghi spinali BD Quincke 18G (1,2×90 mm), codice colore rosa, punta lancetta. Confezione da 25 pezzi. Codice GIMA 23705. Prezzo 35,00 € a confezione, imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/aghi-bd-quincke-18g-1-2-90-mm-rosa-gima-23705--gima-23705</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23705.jpg</g:image_link>
+      <g:image_link>https://www.asforniture.it/images/gima/23705_b.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>48.68 EUR</g:price>
+      <g:price>42.70 EUR</g:price>
       <g:brand>BD</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
       <g:product_type>Linea Specializzata Astro Medical &gt; Aghi, cateteri e cannule</g:product_type>
       <g:mpn>gima-23705</g:mpn>
+      <g:additional_image_link>https://www.asforniture.it/images/gima/23705_a.jpg</g:additional_image_link>
     </item>
     <item>
       <g:id>gima-23707</g:id>
       <g:title>AGHI BD QUINCKE 20G — 0,9×90 mm — giallo — GIMA 23707</g:title>
-      <g:description>Ago spinale Quincke BD 20G (0,9×90 mm), colore giallo. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Aghi spinali BD Quincke 20G (0,9×90 mm), codice colore giallo. Confezione da 25 pezzi. Codice GIMA 23707. Prezzo 35,00 € a confezione, imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/aghi-bd-quincke-20g-0-9-90-mm-giallo-gima-23707--gima-23707</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23707.jpg</g:image_link>
+      <g:image_link>https://www.asforniture.it/images/gima/23707_b.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>48.68 EUR</g:price>
+      <g:price>42.70 EUR</g:price>
       <g:brand>BD</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
       <g:product_type>Linea Specializzata Astro Medical &gt; Aghi, cateteri e cannule</g:product_type>
       <g:mpn>gima-23707</g:mpn>
+      <g:additional_image_link>https://www.asforniture.it/images/gima/23707_a.jpg</g:additional_image_link>
     </item>
     <item>
       <g:id>gima-23709</g:id>
       <g:title>AGHI BD QUINCKE 22G — 0,7×90 mm — nero — GIMA 23709</g:title>
-      <g:description>Ago spinale Quincke BD 22G (0,7×90 mm), colore nero. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Aghi spinali BD Quincke 22G (0,7×90 mm), codice colore nero. Confezione da 25 pezzi. Codice GIMA 23709. Prezzo 35,00 € a confezione, imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/aghi-bd-quincke-22g-0-7-90-mm-nero-gima-23709--gima-23709</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23709.jpg</g:image_link>
+      <g:image_link>https://www.asforniture.it/images/gima/23709_a.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>48.68 EUR</g:price>
+      <g:price>42.70 EUR</g:price>
       <g:brand>BD</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
       <g:product_type>Linea Specializzata Astro Medical &gt; Aghi, cateteri e cannule</g:product_type>
       <g:mpn>gima-23709</g:mpn>
+      <g:additional_image_link>https://www.asforniture.it/images/gima/23709_b.jpg</g:additional_image_link>
     </item>
     <item>
       <g:id>gima-23712</g:id>
       <g:title>AGO CANNULA BD VENFLON PRO SAFETY 18G 32 mm — sterile — GIMA 23712</g:title>
-      <g:description>Cannula venosa BD Venflon Pro Safety 18G (1,3×32 mm), sterile, con meccanismo di sicurezza integrato. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Cannula venosa BD Venflon Pro Safety 18G (1,3×32 mm), sterile, con meccanismo di sicurezza integrato. Confezione da 50 pezzi. Codice GIMA 23712. Prezzo 60,00 € a confezione, imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/ago-cannula-bd-venflon-pro-safety-18g-32-mm-sterile-gima-23712--gima-23712</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23712.jpg</g:image_link>
+      <g:image_link>https://www.asforniture.it/images/gima/23712.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>81.13 EUR</g:price>
+      <g:price>73.20 EUR</g:price>
       <g:brand>BD</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -9482,11 +9457,11 @@
     <item>
       <g:id>gima-23713</g:id>
       <g:title>AGO CANNULA BD VENFLON PRO SAFETY 20G 32 mm — sterile — GIMA 23713</g:title>
-      <g:description>Cannula venosa BD Venflon Pro Safety 20G (1,1×32 mm), sterile. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Cannula venosa BD Venflon Pro Safety 20G (1,1×32 mm), sterile, con meccanismo di sicurezza integrato. Confezione da 50 pezzi. Codice GIMA 23713. Prezzo 60,00 € a confezione, imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/ago-cannula-bd-venflon-pro-safety-20g-32-mm-sterile-gima-23713--gima-23713</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23713.jpg</g:image_link>
+      <g:image_link>https://www.asforniture.it/images/gima/23713.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>81.13 EUR</g:price>
+      <g:price>73.20 EUR</g:price>
       <g:brand>BD</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -9496,11 +9471,11 @@
     <item>
       <g:id>gima-23714</g:id>
       <g:title>AGO CANNULA BD VENFLON PRO SAFETY 22G 25 mm — sterile — GIMA 23714</g:title>
-      <g:description>Cannula venosa BD Venflon Pro Safety 22G (0,9×25 mm), sterile. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Cannula venosa BD Venflon Pro Safety 22G (0,9×25 mm), sterile, con meccanismo di sicurezza integrato. Confezione da 50 pezzi. Codice GIMA 23714. Prezzo 60,00 € a confezione, imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/ago-cannula-bd-venflon-pro-safety-22g-25-mm-sterile-gima-23714--gima-23714</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23714.jpg</g:image_link>
+      <g:image_link>https://www.asforniture.it/images/gima/23714.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>81.13 EUR</g:price>
+      <g:price>73.20 EUR</g:price>
       <g:brand>BD</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -9510,11 +9485,11 @@
     <item>
       <g:id>gima-23715</g:id>
       <g:title>AGO CANNULA BD VENFLON 18G 45 mm</g:title>
-      <g:description>AGO CANNULA BD VENFLON 18G 45 mm Linea: Farmacia e cura › Consumabili. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Ago cannula BD Venflon 18G 45 mm. Confezione 50 pz. Codice GIMA 23715. Prezzo 35,00 € imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/ago-cannula-bd-venflon-18g-45-mm--gima-23715</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23715.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5.49 EUR</g:price>
+      <g:price>42.70 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -9524,11 +9499,11 @@
     <item>
       <g:id>gima-23716</g:id>
       <g:title>AGO CANNULA BD VENFLON 20G 32 mm — sterile — GIMA 23716</g:title>
-      <g:description>Cannula venosa BD Venflon 20G (1,1×32 mm), sterile, linea standard. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Cannula venosa BD Venflon 20G (1,1×32 mm), sterile, linea standard. Confezione da 50 pezzi. Codice GIMA 23716. Prezzo 35,00 € a confezione, imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/ago-cannula-bd-venflon-20g-32-mm-sterile-gima-23716--gima-23716</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23716.jpg</g:image_link>
+      <g:image_link>https://www.asforniture.it/images/gima/23716.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>40.50 EUR</g:price>
+      <g:price>42.70 EUR</g:price>
       <g:brand>BD</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -9538,11 +9513,11 @@
     <item>
       <g:id>gima-23717</g:id>
       <g:title>AGO CANNULA BD VENFLON 22G 25 mm — sterile — GIMA 23717</g:title>
-      <g:description>Cannula venosa BD Venflon 22G (0,9×25 mm), sterile. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Cannula venosa BD Venflon 22G (0,9×25 mm), sterile, linea standard. Confezione da 50 pezzi. Codice GIMA 23717. Prezzo 35,00 € a confezione, imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/ago-cannula-bd-venflon-22g-25-mm-sterile-gima-23717--gima-23717</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23717.jpg</g:image_link>
+      <g:image_link>https://www.asforniture.it/images/gima/23717.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>40.50 EUR</g:price>
+      <g:price>42.70 EUR</g:price>
       <g:brand>BD</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -9580,11 +9555,11 @@
     <item>
       <g:id>gima-23803</g:id>
       <g:title>SIRINGA INSULINA AGO INSERITO 27G</g:title>
-      <g:description>SIRINGA INSULINA AGO INSERITO 27G Linea: Farmacia e cura › Consumabili. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Siringa insulina con ago inserito 27G. Codice GIMA 23803. Prezzo 9,00 € imponibile IVA esclusa. Sconto quantità: 10% da 10 pz, 20% da 50 pz.</g:description>
       <g:link>https://www.asforniture.it/prodotti/siringa-insulina-ago-inserito-27g--gima-23803</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/23803.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>12.08 EUR</g:price>
+      <g:price>10.98 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -9775,12 +9750,12 @@
     </item>
     <item>
       <g:id>gima-24600</g:id>
-      <g:title>Analizzatore 24600 (lettura cassette)</g:title>
-      <g:description>Analizzatore codice 24600 per cassette dedicate (PCR, procalcitonina, D-dimero, Influenza A/B, RSV, vitamina D, ecc.). Listino imponibile IVA esclusa; configurazione commerciale da confermare con Gima.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/analizzatore-24600-lettura-cassette--gima-24600</g:link>
+      <g:title>ANALIZZATORE IMMUNOLOGICO DI FLUORESCENZA</g:title>
+      <g:description>Analizzatore immunologico di fluorescenza (cod. GIMA 24600) per cassette dedicate (PCR, procalcitonina, D-dimero, Influenza A/B, RSV, vitamina D, ecc.). Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:link>https://www.asforniture.it/prodotti/analizzatore-immunologico-di-fluorescenza--gima-24600</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/24600.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3001.20 EUR</g:price>
+      <g:price>1220.00 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -10074,7 +10049,7 @@
       <g:link>https://www.asforniture.it/prodotti/occhiali-x5-pro-blu--gima-25257</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/25257.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5.12 EUR</g:price>
+      <g:price>4.88 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -10088,7 +10063,7 @@
       <g:link>https://www.asforniture.it/prodotti/occhiali-x5-pro-neri--gima-25258</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/25258.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>134.20 EUR</g:price>
+      <g:price>85.40 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -10102,7 +10077,7 @@
       <g:link>https://www.asforniture.it/prodotti/occhiali-505up--gima-25260</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/25260.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>9.76 EUR</g:price>
+      <g:price>10.25 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -10348,20 +10323,6 @@
       <g:mpn>gima-25350</g:mpn>
     </item>
     <item>
-      <g:id>gima-25550</g:id>
-      <g:title>TERMOMETRO NO CONTACT AEON A200</g:title>
-      <g:description>TERMOMETRO NO CONTACT AEON A200 Linea: Elettromedicali › Elettromedicali. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/termometro-no-contact-aeon-a200--gima-25550</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/25550.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>56.00 EUR</g:price>
-      <g:brand>Gima</g:brand>
-      <g:condition>new</g:condition>
-      <g:google_product_category>491</g:google_product_category>
-      <g:product_type>Linea Specializzata Astro Medical &gt; Elettromedicali</g:product_type>
-      <g:mpn>gima-25550</g:mpn>
-    </item>
-    <item>
       <g:id>gima-25552</g:id>
       <g:title>TERMOMETRO DIGITALE GIMA AMPIO SCHERMO - scatola</g:title>
       <g:description>Termometro digitale Gima con display ampio, confezione scatola. Uso domestico o ambulatoriale leggero; seguire istruzioni del produttore. Prezzo unitario imponibile IVA esclusa.</g:description>
@@ -10466,7 +10427,7 @@
       <g:link>https://www.asforniture.it/prodotti/maskop-con-visiera-avvolgente-elastici--gima-25636</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/25636.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>40.26 EUR</g:price>
+      <g:price>39.04 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>2047</g:google_product_category>
@@ -10480,7 +10441,7 @@
       <g:link>https://www.asforniture.it/prodotti/maskop-con-visiera-avvolgente-lacci--gima-25637</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/25637.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>40.26 EUR</g:price>
+      <g:price>39.04 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>2047</g:google_product_category>
@@ -10494,7 +10455,7 @@
       <g:link>https://www.asforniture.it/prodotti/occhiali-polysafe-medical--gima-25660</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/25660.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>6.22 EUR</g:price>
+      <g:price>6.10 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -10545,12 +10506,12 @@
     </item>
     <item>
       <g:id>gima-25774</g:id>
-      <g:title>CONTENITORE RIFIUTI 30 litri</g:title>
-      <g:description>Contenitore per rifiuti speciali 30 litri; conformità e smaltimento secondo normativa locale. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/contenitore-rifiuti-30-litri--gima-25774</g:link>
+      <g:title>CONTENITORE RIFIUTI 30 litri - coperchio singolo</g:title>
+      <g:description>Contenitore per rifiuti speciali 30 litri con coperchio singolo. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:link>https://www.asforniture.it/prodotti/contenitore-rifiuti-30-litri-coperchio-singolo--gima-25774</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/25774.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>11.71 EUR</g:price>
+      <g:price>12.20 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -10559,12 +10520,12 @@
     </item>
     <item>
       <g:id>gima-25778</g:id>
-      <g:title>CONTENITORE RIFIUTI 60 litri</g:title>
-      <g:description>Contenitore per rifiuti speciali 60 litri; capienza e chiusura come da scheda Gima. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/contenitore-rifiuti-60-litri--gima-25778</g:link>
+      <g:title>CONTENITORE RIFIUTI 60 litri - coperchio singolo</g:title>
+      <g:description>Contenitore per rifiuti speciali 60 litri con coperchio singolo. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:link>https://www.asforniture.it/prodotti/contenitore-rifiuti-60-litri-coperchio-singolo--gima-25778</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/25778.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>17.08 EUR</g:price>
+      <g:price>18.30 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -10578,7 +10539,7 @@
       <g:link>https://www.asforniture.it/prodotti/contenitore-taglienti-pocket--gima-25780</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/25780.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>359.90 EUR</g:price>
+      <g:price>389.18 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -10592,7 +10553,7 @@
       <g:link>https://www.asforniture.it/prodotti/contenitore-taglienti-linea-cs-4-litri--gima-25784</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/25784.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>152.50 EUR</g:price>
+      <g:price>157.38 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -10628,27 +10589,13 @@
       <g:mpn>gima-25859</g:mpn>
     </item>
     <item>
-      <g:id>gima-25879</g:id>
-      <g:title>TRAVELJOHN WC PORTATILE IN CARTA</g:title>
-      <g:description>WC portatile TravelJohn in carta; uso da campo o emergenza secondo istruzioni. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/traveljohn-wc-portatile-in-carta--gima-25879</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/25879.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>13.18 EUR</g:price>
-      <g:brand>Gima</g:brand>
-      <g:condition>new</g:condition>
-      <g:google_product_category>961</g:google_product_category>
-      <g:product_type>Linea Specializzata Astro Medical &gt; Ausili e sanitaria</g:product_type>
-      <g:mpn>gima-25879</g:mpn>
-    </item>
-    <item>
       <g:id>gima-25880</g:id>
       <g:title>TRAVELJOHN WC PORTATILE</g:title>
       <g:description>WC portatile TravelJohn. Prezzo unitario imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/traveljohn-wc-portatile--gima-25880</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/25880.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>13.73 EUR</g:price>
+      <g:price>12.20 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -10754,18 +10701,19 @@
       <g:mpn>gima-26136</g:mpn>
     </item>
     <item>
-      <g:id>gima-26319</g:id>
+      <g:id>gima-26311</g:id>
       <g:title>ZOCCOLI BIANCHI - senza fori</g:title>
-      <g:description>ZOCCOLI BIANCHI - senza fori Linea: Organizzazione e ausili › Abbigliamento. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/zoccoli-bianchi-senza-fori--gima-26319</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/26319.jpg</g:image_link>
+      <g:description>Zoccoli bianchi senza fori. Codice GIMA 26311. Prezzo 24,00 € imponibile IVA esclusa. Sconto quantità: 10% da 10 pz, 15% da 30 pz, 20% da 60 pz.</g:description>
+      <g:link>https://www.asforniture.it/prodotti/zoccoli-bianchi-senza-fori--gima-26311</g:link>
+      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/26311-22_a.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>41.48 EUR</g:price>
+      <g:price>29.28 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
       <g:product_type>Linea Specializzata Astro Medical &gt; Organizzazione e ausili</g:product_type>
-      <g:mpn>gima-26319</g:mpn>
+      <g:mpn>gima-26311</g:mpn>
+      <g:additional_image_link>https://www.gimaitaly.com/images/prodotti/medium/26311-22_b.jpg</g:additional_image_link>
     </item>
     <item>
       <g:id>gima-26495-90x150</g:id>
@@ -10798,9 +10746,9 @@
     <item>
       <g:id>gima-26580</g:id>
       <g:title>BACINELLA RENIFORME INOX 162x77x31 mm — GIMA 26580</g:title>
-      <g:description>Bacinella reniforme in acciaio inox, dimensioni 162×77×31 mm (circa 190 ml). Per medicazione e uso chirurgico; lavabile e riutilizzabile. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Bacinella reniforme in acciaio inox, dimensioni 162×77×31 mm (circa 190 ml). Per medicazione e uso chirurgico; lavabile e riutilizzabile. Codice GIMA 26580. Prezzo 3,50 € al pezzo, imponibile IVA esclusa. Sconto quantità: 10% da 30 a 49 pezzi (3,15 €), 15% da 50 a 99 pezzi (2,98 €), 20% da 100 pezzi (2,80 €).</g:description>
       <g:link>https://www.asforniture.it/prodotti/bacinella-reniforme-inox-162x77x31-mm-gima-26580--gima-26580</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/26580.jpg</g:image_link>
+      <g:image_link>https://www.asforniture.it/images/gima/26580.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>4.27 EUR</g:price>
       <g:brand>Gima</g:brand>
@@ -10812,9 +10760,9 @@
     <item>
       <g:id>gima-26581</g:id>
       <g:title>BACINELLA RENIFORME INOX 207x98x39 mm — GIMA 26581</g:title>
-      <g:description>Bacinella reniforme in acciaio inox, dimensioni 207×98×39 mm (circa 400 ml). Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Bacinella reniforme in acciaio inox, dimensioni 207×98×39 mm (circa 400 ml). Codice GIMA 26581. Prezzo 6,00 € al pezzo, imponibile IVA esclusa. Sconto quantità: 10% da 30 a 49 pezzi (5,40 €), 15% da 50 a 99 pezzi (5,10 €), 20% da 100 pezzi (4,80 €).</g:description>
       <g:link>https://www.asforniture.it/prodotti/bacinella-reniforme-inox-207x98x39-mm-gima-26581--gima-26581</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/26581.jpg</g:image_link>
+      <g:image_link>https://www.asforniture.it/images/gima/26581.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>7.32 EUR</g:price>
       <g:brand>Gima</g:brand>
@@ -10824,18 +10772,18 @@
       <g:mpn>gima-26581</g:mpn>
     </item>
     <item>
-      <g:id>gima-26703</g:id>
+      <g:id>gima-26698</g:id>
       <g:title>BISTURI RETTO - 13 cm</g:title>
-      <g:description>BISTURI RETTO - 13 cm Linea: Strumentario e chirurgia › Strumentario. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/bisturi-retto-13-cm--gima-26703</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/26703.jpg</g:image_link>
+      <g:description>Bisturi retto 13 cm. Codice GIMA 26698. Prezzo 8,50 € al pezzo, imponibile IVA esclusa. Sconto quantità: 10% da 50 a 99 pezzi (7,65 €), 15% da 100 a 199 pezzi (7,23 €), 20% da 200 a 499 pezzi (6,80 €), 30% da 500 pezzi (5,95 €). GIMA non pubblica un JPEG per lo SKU 26698: in catalogo resta la foto dello strumento (file 26703).</g:description>
+      <g:link>https://www.asforniture.it/prodotti/bisturi-retto-13-cm--gima-26698</g:link>
+      <g:image_link>https://www.asforniture.it/images/gima/26703.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>10.37 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
       <g:product_type>Linea Specializzata Astro Medical &gt; Strumentario e chirurgia</g:product_type>
-      <g:mpn>gima-26703</g:mpn>
+      <g:mpn>gima-26698</g:mpn>
     </item>
     <item>
       <g:id>gima-26760</g:id>
@@ -11612,7 +11560,7 @@
       <g:title>BILANCIA BODY FAT OMRON BF511</g:title>
       <g:description>BILANCIA BODY FAT OMRON BF511 Linea: Elettromedicali › Elettromedicali. Prezzo unitario imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/bilancia-body-fat-omron-bf511--gima-27293</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/27293.jpg</g:image_link>
+      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/27293_a.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>119.56 EUR</g:price>
       <g:brand>Gima</g:brand>
@@ -11878,7 +11826,7 @@
       <g:title>LENZUOLINO MONOVELO GOFFRATO 95m x 50cm</g:title>
       <g:description>Lenzuolino monovelo goffrato 95m x 50 cm. Codice GIMA 27410. Prezzo 6,70 € al rotolo, imponibile IVA esclusa. Acquisto minimo 6 rotoli, solo quantità multiple di 6. Sconto quantità: 5% da 5 confezioni da 6 (30 rotoli), 10% da 10 confezioni (60 rotoli). Linea: Farmacia e cura › Lenzuolini medici / Monouso.</g:description>
       <g:link>https://www.asforniture.it/prodotti/lenzuolino-monovelo-goffrato-95m-x-50cm--gima-27410</g:link>
-      <g:image_link>https://www.asforniture.it/images/placeholder.jpg</g:image_link>
+      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/27412.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>8.17 EUR</g:price>
       <g:brand>Gima</g:brand>
@@ -11892,7 +11840,7 @@
       <g:title>LENZUOLINO 2 VELI - 47,5m x 59 cm</g:title>
       <g:description>Lenzuolino 2 veli 47,5m x 59 cm. Codice GIMA 27411. Prezzo 5,45 € al rotolo, imponibile IVA esclusa. Acquisto minimo 6 rotoli, solo quantità multiple di 6. Sconto quantità: 5% da 5 confezioni da 6 (30 rotoli), 10% da 10 confezioni (60 rotoli). Linea: Farmacia e cura › Lenzuolini medici / Monouso.</g:description>
       <g:link>https://www.asforniture.it/prodotti/lenzuolino-2-veli-47-5m-x-59-cm--gima-27411</g:link>
-      <g:image_link>https://www.asforniture.it/images/placeholder.jpg</g:image_link>
+      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/27412.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>6.65 EUR</g:price>
       <g:brand>Gima</g:brand>
@@ -12133,7 +12081,7 @@
       <g:link>https://www.asforniture.it/prodotti/aerosol-myneb-a-pistone-gima-28073--gima-28073</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/28073.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>65.88 EUR</g:price>
+      <g:price>58.56 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -12189,7 +12137,7 @@
       <g:link>https://www.asforniture.it/prodotti/thermy-gel-caldo-freddo-14-18-cm-gima-28593--gima-28593</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/28593.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>40.75 EUR</g:price>
+      <g:price>48.80 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -12203,7 +12151,7 @@
       <g:link>https://www.asforniture.it/prodotti/thermy-gel-caldo-freddo-11-26-cm-gima-28594--gima-28594</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/28594.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>42.09 EUR</g:price>
+      <g:price>56.12 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -12212,12 +12160,12 @@
     </item>
     <item>
       <g:id>gima-28596</g:id>
-      <g:title>FODERA THERMY GEL con chiusura velcro 25,5×12,5 cm — GIMA 28596</g:title>
+      <g:title>FODERA PER THERMY GEL con chiusura in velcro</g:title>
       <g:description>Fodera con velcro per panetti Thermy Gel; evita contatto diretto sulla pelle. Compatibile con GIMA 28593 e 28594. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/fodera-thermy-gel-con-chiusura-velcro-25-5-12-5-cm-gima-28596--gima-28596</g:link>
+      <g:link>https://www.asforniture.it/prodotti/fodera-per-thermy-gel-con-chiusura-in-velcro--gima-28596</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/28596.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>15.25 EUR</g:price>
+      <g:price>91.50 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -12226,12 +12174,12 @@
     </item>
     <item>
       <g:id>gima-28605</g:id>
-      <g:title>BORSA GHIACCIO Ø 28 cm — apertura 6 cm — GIMA 28605</g:title>
+      <g:title>BORSA GHIACCIO Ø 28 cm — apertura 6 cm</g:title>
       <g:description>Borsa per ghiaccio, diametro 28 cm, apertura 6 cm; per crioterapia e primo soccorso. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/borsa-ghiaccio-28-cm-apertura-6-cm-gima-28605--gima-28605</g:link>
+      <g:link>https://www.asforniture.it/prodotti/borsa-ghiaccio-28-cm-apertura-6-cm--gima-28605</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/28605.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>10.74 EUR</g:price>
+      <g:price>9.76 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -12287,7 +12235,7 @@
       <g:link>https://www.asforniture.it/prodotti/pompa-per-ciambella-gomma-gima-28614--gima-28614</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/28614.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>19.52 EUR</g:price>
+      <g:price>5.98 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -12301,7 +12249,7 @@
       <g:link>https://www.asforniture.it/prodotti/plaid-riscaldabile-gima-28664--gima-28664</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/28664.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>82.96 EUR</g:price>
+      <g:price>67.10 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -12315,7 +12263,7 @@
       <g:link>https://www.asforniture.it/prodotti/scaldapiedi-con-massaggio-gima-28668--gima-28668</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/28668.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>108.58 EUR</g:price>
+      <g:price>54.90 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -12329,7 +12277,7 @@
       <g:link>https://www.asforniture.it/prodotti/termoforo-senza-copertura-gima-28670--gima-28670</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/28670.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>46.36 EUR</g:price>
+      <g:price>36.60 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -12343,7 +12291,7 @@
       <g:link>https://www.asforniture.it/prodotti/termoforo-con-copertura-gima-28671--gima-28671</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/28671.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>58.56 EUR</g:price>
+      <g:price>48.80 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -12357,7 +12305,7 @@
       <g:link>https://www.asforniture.it/prodotti/termoforo-collo-e-spalle-gima-28674--gima-28674</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/28674.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>52.46 EUR</g:price>
+      <g:price>48.80 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -12371,7 +12319,7 @@
       <g:link>https://www.asforniture.it/prodotti/cintura-riscaldante-gima-28675--gima-28675</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/28675.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>63.44 EUR</g:price>
+      <g:price>39.04 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -12594,16 +12542,16 @@
     </item>
     <item>
       <g:id>gima-32000</g:id>
-      <g:title>Sistema misurazione emoglobina</g:title>
-      <g:description>Dispositivo per determinazione emoglobina in campo o ambulatorio; modalità campione e accessori secondo scheda tecnica. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/sistema-misurazione-emoglobina--gima-32000</g:link>
+      <g:title>CAMERA A RAGGI-X PORTATILE REMEX KA6 con collimatore</g:title>
+      <g:description>Camera a raggi-X portatile Remex KA6 con collimatore (cod. GIMA 32000). Generatore radiografico mobile per acquisizioni in ambulatorio, pronto soccorso o setting remoti: potenza e collimazione per limitare il campo irradiato. Destinato esclusivamente a operatori abilitati in radiologia. Installazione, schermature e dosimetria secondo normativa vigente e scheda produttore. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:link>https://www.asforniture.it/prodotti/camera-a-raggi-x-portatile-remex-ka6-con-collimatore--gima-32000</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/32000.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>236.68 EUR</g:price>
+      <g:price>13420.00 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
-      <g:product_type>Linea Specializzata Astro Medical &gt; Diagnostica professionale</g:product_type>
+      <g:product_type>Linea Specializzata Astro Medical &gt; Elettromedicali</g:product_type>
       <g:mpn>gima-32000</g:mpn>
     </item>
     <item>
@@ -12775,20 +12723,6 @@
       <g:mpn>gima-32725</g:mpn>
       <g:additional_image_link>https://www.gimaitaly.com/images/prodotti/medium/32725_b.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.gimaitaly.com/images/prodotti/medium/32725_c.jpg</g:additional_image_link>
-    </item>
-    <item>
-      <g:id>gima-32915</g:id>
-      <g:title>MISURATORE DI PRESSIONE GIMA BLUETOOTH</g:title>
-      <g:description>MISURATORE DI PRESSIONE GIMA BLUETOOTH Linea: Elettromedicali › Elettromedicali. Prezzo unitario imponibile IVA esclusa.</g:description>
-      <g:link>https://www.asforniture.it/prodotti/misuratore-di-pressione-gima-bluetooth--gima-32915</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/32915.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>108.58 EUR</g:price>
-      <g:brand>Gima</g:brand>
-      <g:condition>new</g:condition>
-      <g:google_product_category>491</g:google_product_category>
-      <g:product_type>Linea Specializzata Astro Medical &gt; Elettromedicali</g:product_type>
-      <g:mpn>gima-32915</g:mpn>
     </item>
     <item>
       <g:id>gima-32921</g:id>
@@ -13097,11 +13031,11 @@
     <item>
       <g:id>gima-33319</g:id>
       <g:title>CAVO ECG VETERINARIA 5 derivazioni per 33305/6</g:title>
-      <g:description>Cavo ECG veterinaria 5 derivazioni, compatibile con elettrocardiografo GIMA 33305/33306. Codice GIMA 33319. Prezzo fisso, imponibile IVA esclusa. Linea: Elettromedicali.</g:description>
+      <g:description>Cavo ECG veterinaria 5 derivazioni, compatibile con elettrocardiografo GIMA 33305/33306. Codice GIMA 33319. Prezzo 120,00 € imponibile IVA esclusa. Linea: Elettromedicali.</g:description>
       <g:link>https://www.asforniture.it/prodotti/cavo-ecg-veterinaria-5-derivazioni-per-33305-6--gima-33319</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/33319.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>158.60 EUR</g:price>
+      <g:price>146.40 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -13125,11 +13059,11 @@
     <item>
       <g:id>gima-33364</g:id>
       <g:title>SET 4 ELETTRODI PERIFERICI (PINZE)</g:title>
-      <g:description>SET 4 ELETTRODI PERIFERICI (PINZE) Linea: Elettromedicali › Elettromedicali. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Set 4 elettrodi periferici (pinze). Codice GIMA 33364. Prezzo 20,00 € imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/set-4-elettrodi-periferici-pinze--gima-33364</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/33364.jpeg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>78.08 EUR</g:price>
+      <g:price>24.40 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -13678,11 +13612,11 @@
     <item>
       <g:id>gima-36565</g:id>
       <g:title>POVI-IODINE 100 ANTISETTICO - 500 ml</g:title>
-      <g:description>POVI-IODINE 100 ANTISETTICO - 500 ml Linea: Farmacia e cura › Disinfezione. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Povi-Iodine 100 antisettico 500 ml. Codice GIMA 36565. Prezzo 12,00 € imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/povi-iodine-100-antisettico-500-ml--gima-36565</g:link>
-      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/36565.jpg</g:image_link>
+      <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/36565_a.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>26.84 EUR</g:price>
+      <g:price>14.64 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -13692,11 +13626,11 @@
     <item>
       <g:id>gima-36620</g:id>
       <g:title>DISINFETTANTE SPRAY - 400 ml</g:title>
-      <g:description>DISINFETTANTE SPRAY - 400 ml Linea: Farmacia e cura › Disinfezione. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Disinfettante spray 400 ml. Codice GIMA 36620. Prezzo 9,00 € imponibile IVA esclusa. Sconto quantità: 10% da 12 pz, 20% da 48 pz, 25% da 120 pz.</g:description>
       <g:link>https://www.asforniture.it/prodotti/disinfettante-spray-400-ml--gima-36620</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/36620.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>20.13 EUR</g:price>
+      <g:price>10.98 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -13706,11 +13640,11 @@
     <item>
       <g:id>gima-36630</g:id>
       <g:title>MEDICAL SOAP sapone disinfettante - 1L</g:title>
-      <g:description>MEDICAL SOAP sapone disinfettante - 1L Linea: Farmacia e cura › Disinfezione. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Medical Soap sapone disinfettante 1L. Codice GIMA 36630. Prezzo 7,00 € imponibile IVA esclusa. Sconto quantità: 10% da 12 pz, 20% da 48 pz.</g:description>
       <g:link>https://www.asforniture.it/prodotti/medical-soap-sapone-disinfettante-1l--gima-36630</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/36630.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>24.16 EUR</g:price>
+      <g:price>8.54 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -13720,11 +13654,11 @@
     <item>
       <g:id>gima-36633</g:id>
       <g:title>SALVIETTINE DISINFETTANTI ALLA CLOREXIDINA</g:title>
-      <g:description>SALVIETTINE DISINFETTANTI ALLA CLOREXIDINA Linea: Farmacia e cura › Disinfezione. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Salviettine disinfettanti alla clorexidina. Codice GIMA 36633. Prezzo 6,50 € imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/salviettine-disinfettanti-alla-clorexidina--gima-36633</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/36633.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>15.74 EUR</g:price>
+      <g:price>7.93 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -13734,11 +13668,11 @@
     <item>
       <g:id>gima-36635</g:id>
       <g:title>GERMOXID LIQUIDO DISINFETTANTE CUTE (250 ml)</g:title>
-      <g:description>GERMOXID LIQUIDO DISINFETTANTE CUTE (250 ml) Linea: Farmacia e cura › Disinfezione. Prezzo unitario imponibile IVA esclusa.</g:description>
+      <g:description>Germoxid liquido disinfettante cute 250 ml. Codice GIMA 36635. Prezzo 26,00 € imponibile IVA esclusa.</g:description>
       <g:link>https://www.asforniture.it/prodotti/germoxid-liquido-disinfettante-cute-250-ml--gima-36635</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/36635.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>17.32 EUR</g:price>
+      <g:price>31.72 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -14046,7 +13980,7 @@
       <g:link>https://www.asforniture.it/prodotti/tiralatte-manuale--gima-41700</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/41700.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>23.55 EUR</g:price>
+      <g:price>18.30 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>
@@ -14060,7 +13994,7 @@
       <g:link>https://www.asforniture.it/prodotti/tiralatte-elettrico--gima-41701</g:link>
       <g:image_link>https://www.gimaitaly.com/images/prodotti/medium/41701.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>75.15 EUR</g:price>
+      <g:price>54.90 EUR</g:price>
       <g:brand>Gima</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>491</g:google_product_category>

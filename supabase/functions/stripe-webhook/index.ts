@@ -106,33 +106,90 @@ async function setCartSessionStatusByCheckoutSession(
   return { updated: data?.length ?? 0 }
 }
 
-/** Backup: notifica admin se l'ordine e gia in DB (dopo checkout client). */
-async function notifyAdminNewOrderFromPaymentIntent(paymentIntentId: string) {
-  const supabase = getServiceSupabase()
-  const apiKey = Deno.env.get('RESEND_API_KEY')?.trim()
-  if (!supabase || !apiKey || !paymentIntentId) return { sent: false }
+/** Destinatari riepilogo ordine pagato (payment_intent.succeeded). */
+const PAID_ORDER_NOTIFY_TO = [
+  'borellamattia06@gmail.com',
+  'borella.mario@gmail.com',
+] as const
 
-  // Piccolo ritardo: l'ordine viene inserito dal client subito dopo il PaymentIntent.
-  await new Promise((r) => setTimeout(r, 2500))
+async function loadOrderItemsLines(
+  // deno-lint-ignore no-explicit-any
+  supabase: any,
+  orderId: string,
+  itemsJson: unknown,
+): Promise<OrderLine[]> {
+  const fromJson = parseOrderItems(itemsJson)
+  if (fromJson.length) return fromJson
 
   const { data, error } = await supabase
-    .from('orders')
-    .select('*')
-    .eq('stripe_payment_intent_id', paymentIntentId)
-    .order('created_at', { ascending: false })
-    .limit(1)
-    .maybeSingle()
+    .from('order_items')
+    .select('product_name, name, quantity, price, unit_imponibile, unit_price, total, variant, sku')
+    .eq('order_id', orderId)
 
   if (error) {
-    console.warn('[stripe-webhook] order lookup:', error.message)
+    console.warn('[stripe-webhook] order_items lookup:', error.message)
+    return []
+  }
+
+  return ((data ?? []) as Record<string, unknown>[])
+    .map((o) => {
+      const name = asString(o.product_name ?? o.name)
+      if (!name) return null
+      return {
+        name,
+        quantity: Math.max(1, Math.floor(asNumber(o.quantity))),
+        unitImponibile: asNumber(o.unit_imponibile ?? o.unit_price ?? o.price),
+        variant: asString(o.variant) || undefined,
+      } satisfies OrderLine
+    })
+    .filter((x: OrderLine | null): x is OrderLine => Boolean(x))
+}
+
+/**
+ * Dopo Pagato: email riepilogo via Resend (RESEND_API_KEY / RESEND_FROM)
+ * a borellamattia06@gmail.com e borella.mario@gmail.com.
+ */
+async function notifyAdminNewOrderFromPaymentIntent(
+  paymentIntentId: string,
+  options?: { orderId?: string; paymentMethod?: string },
+) {
+  const supabase = getServiceSupabase()
+  const apiKey = Deno.env.get('RESEND_API_KEY')?.trim()
+  if (!supabase || !apiKey || !paymentIntentId) {
+    console.warn('[stripe-webhook] notify skipped: missing supabase/RESEND_API_KEY/PI')
     return { sent: false }
   }
-  if (!data) {
+
+  // Breve ritardo se l'ordine è ancora in scrittura lato client.
+  await new Promise((r) => setTimeout(r, options?.orderId ? 400 : 1800))
+
+  let row: Record<string, unknown> | null = null
+  if (options?.orderId) {
+    const byId = await supabase.from('orders').select('*').eq('id', options.orderId).maybeSingle()
+    if (byId.error) console.warn('[stripe-webhook] order by id:', byId.error.message)
+    row = (byId.data as Record<string, unknown> | null) ?? null
+  }
+
+  if (!row) {
+    const { data, error } = await supabase
+      .from('orders')
+      .select('*')
+      .eq('stripe_payment_intent_id', paymentIntentId)
+      .order('created_at', { ascending: false })
+      .limit(1)
+      .maybeSingle()
+    if (error) {
+      console.warn('[stripe-webhook] order lookup:', error.message)
+      return { sent: false }
+    }
+    row = (data as Record<string, unknown> | null) ?? null
+  }
+
+  if (!row) {
     console.log('[stripe-webhook] nessun ordine ancora per PI', paymentIntentId)
     return { sent: false }
   }
 
-  const row = data as Record<string, unknown>
   if (row.admin_notified_at) {
     console.log('[stripe-webhook] admin gia notificato per ordine', row.id)
     return { sent: false, skipped: true }
@@ -155,19 +212,37 @@ async function notifyAdminNewOrderFromPaymentIntent(paymentIntentId: string) {
     .filter(Boolean)
     .join(', ')
 
+  const items = await loadOrderItemsLines(supabase, orderId, row.items_json)
+  const paymentMethod =
+    options?.paymentMethod ||
+    asString(row.payment_method) ||
+    'Stripe'
+
   const built = buildAdminNewOrderEmail({
     orderRef,
+    orderId,
+    orderCreatedAt: asString(row.created_at) || new Date().toISOString(),
+    orderStatus: asString(row.status) || 'Pagato',
     customerName: asString(row.customer_name) || asString(row.billing_name) || undefined,
     email: asString(row.billing_email) || asString(row.customer_email) || undefined,
     phone: asString(row.billing_phone) || undefined,
+    companyName:
+      asString(row.billing_company_name) ||
+      asString(row.e_invoice_company_name) ||
+      undefined,
+    vatNumber: asString(row.billing_vat) || asString(row.e_invoice_vat) || undefined,
+    taxCode: asString(row.billing_tax_code) || asString(row.e_invoice_tax_code) || undefined,
+    sdiCode: asString(row.billing_sdi) || undefined,
+    pec: asString(row.pec) || asString(row.e_invoice_sdi_or_pec) || undefined,
     billingAddress: billingAddress || undefined,
     shippingAddress: shippingAddress || undefined,
-    items: parseOrderItems(row.items_json),
+    items,
     taxableTotal: asNumber(row.taxable_total ?? row.subtotal),
     vatAmount: asNumber(row.vat_amount ?? row.vat_total),
     shippingFee: asNumber(row.shipping_cost ?? row.shipping_fee),
     totalWithVat: asNumber(row.total_amount ?? row.total),
-    paymentMethod: asString(row.payment_method) || 'Stripe',
+    paymentMethod,
+    stripePaymentIntentId: asString(row.stripe_payment_intent_id) || paymentIntentId,
     orderNotes: asString(row.order_notes) || undefined,
     deliveryMethod: asString(row.delivery_method) || undefined,
   })
@@ -176,14 +251,14 @@ async function notifyAdminNewOrderFromPaymentIntent(paymentIntentId: string) {
   const resend = new Resend(apiKey)
   const sendResult = await resend.emails.send({
     from,
-    to: EMAIL_SUPPORT,
+    to: [...PAID_ORDER_NOTIFY_TO],
     subject: built.subject,
     html: built.html,
     replyTo: EMAIL_SUPPORT,
   })
 
   if (sendResult.error) {
-    console.error('[stripe-webhook] admin email Resend error:', sendResult.error)
+    console.error('[stripe-webhook] paid-order email Resend error:', sendResult.error)
     return { sent: false }
   }
 
@@ -193,11 +268,15 @@ async function notifyAdminNewOrderFromPaymentIntent(paymentIntentId: string) {
     .update({ admin_notified_at: notifiedAt })
     .eq('id', orderId)
   if (mark.error) {
-    // Colonna assente: non bloccare.
     console.warn('[stripe-webhook] admin_notified_at update:', mark.error.message)
   }
 
-  console.log('[stripe-webhook] admin new-order email sent', orderRef, sendResult.data?.id)
+  console.log(
+    '[stripe-webhook] paid-order email sent',
+    orderRef,
+    PAID_ORDER_NOTIFY_TO.join(','),
+    sendResult.data?.id,
+  )
   return { sent: true, orderRef }
 }
 
@@ -251,25 +330,24 @@ Deno.serve(async (req) => {
         console.log('[stripe-webhook]', event.type, pi.id, result)
 
         const supabase = getServiceSupabase()
+        let ensuredOrderId: string | undefined
+        const paymentMethod = paymentMethodLabelFromIntent(pi)
         if (supabase) {
           try {
             // Aggiorna pending → Pagato; NON cancella order_items già salvati pre-redirect.
             const ensured = await ensureOrderPaidFromPaymentIntent(supabase, pi)
-            console.log(
-              '[stripe-webhook] ensure order',
-              pi.id,
-              ensured,
-              paymentMethodLabelFromIntent(pi),
-            )
+            ensuredOrderId = ensured?.orderId
+            console.log('[stripe-webhook] ensure order', pi.id, ensured, paymentMethod)
           } catch (ensureErr) {
             console.error('[stripe-webhook] ensureOrderPaidFromPaymentIntent failed:', ensureErr)
           }
         }
 
-        // Fire-and-forget backup admin notification (non bloccare la risposta Stripe).
-        void notifyAdminNewOrderFromPaymentIntent(pi.id).catch((err) =>
-          console.error('[stripe-webhook] admin notify failed:', err),
-        )
+        // Email riepilogo a borellamattia06@ / borella.mario@ (Resend) — non blocca Stripe.
+        void notifyAdminNewOrderFromPaymentIntent(pi.id, {
+          orderId: ensuredOrderId,
+          paymentMethod,
+        }).catch((err) => console.error('[stripe-webhook] admin notify failed:', err))
         break
       }
       case 'payment_intent.canceled': {
@@ -300,6 +378,8 @@ Deno.serve(async (req) => {
         if (piId) {
           const supabase = getServiceSupabase()
           const stripeSecretKey = Deno.env.get('STRIPE_SECRET_KEY')?.trim()
+          let ensuredOrderId: string | undefined
+          let paymentMethod = 'Stripe'
           if (supabase && stripeSecretKey) {
             try {
               const stripeClient = new Stripe(stripeSecretKey, {
@@ -307,14 +387,17 @@ Deno.serve(async (req) => {
                 httpClient: Stripe.createFetchHttpClient(),
               })
               const pi = await stripeClient.paymentIntents.retrieve(piId)
-              await ensureOrderPaidFromPaymentIntent(supabase, pi)
+              paymentMethod = paymentMethodLabelFromIntent(pi)
+              const ensured = await ensureOrderPaidFromPaymentIntent(supabase, pi)
+              ensuredOrderId = ensured?.orderId
             } catch (ensureErr) {
               console.error('[stripe-webhook] checkout.session ensure order failed:', ensureErr)
             }
           }
-          void notifyAdminNewOrderFromPaymentIntent(piId).catch((err) =>
-            console.error('[stripe-webhook] admin notify failed:', err),
-          )
+          void notifyAdminNewOrderFromPaymentIntent(piId, {
+            orderId: ensuredOrderId,
+            paymentMethod,
+          }).catch((err) => console.error('[stripe-webhook] admin notify failed:', err))
         }
         break
       }

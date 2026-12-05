@@ -16,8 +16,8 @@ export const CANCELLERIA_SUB_SHOPPER_PLASTICA = 'Shopper in Plastica'
 
 /** Cover tile Cancelleria → Shopper (carta + plastica affiancate, 1:1). */
 export const SHOPPER_HUB_COVER_IMAGE_URL = '/images/shopper-category.png'
-export const SHOPPER_CARTA_COVER_IMAGE_URL = '/shopper-carta-cover.jpg'
-export const SHOPPER_PLASTICA_COVER_IMAGE_URL = '/shopper-plastica-cover.jpg'
+export const SHOPPER_CARTA_COVER_IMAGE_URL = '/images/shopper-carta-cover.jpg'
+export const SHOPPER_PLASTICA_COVER_IMAGE_URL = '/images/shopper-plastica-cover.jpg'
 
 export const SHOPPER_CARTA_DESCRIPTION =
   'Buste e shopper in carta ideali per negozi, boutique e confezioni regalo.'

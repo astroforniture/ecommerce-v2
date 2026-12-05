@@ -27,9 +27,9 @@ export function buildLineaAstroMedicalAllOfficeProducts(): OfficeProduct[] {
   for (const p of buildWellnessBagsScalesAstroMedicalOfficeProducts()) byId.set(String(p.id), p)
   for (const p of buildProfessionalInstrumentationAstroMedicalOfficeProducts()) byId.set(String(p.id), p)
   return applyAstroMedicalSubcategoriesToCatalog(
-    Array.from(byId.values()).sort((a, b) =>
-      a.name.localeCompare(b.name, 'it', { sensitivity: 'base' }),
-    ),
+    Array.from(byId.values())
+      .map((p) => applyLegacyAstroMedicalProductOverrides(p))
+      .sort((a, b) => a.name.localeCompare(b.name, 'it', { sensitivity: 'base' })),
   )
 }
 

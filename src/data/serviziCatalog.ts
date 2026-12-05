@@ -56,9 +56,6 @@ const SERVIZI_BASE = '/servizi'
 export const SERVIZI_NAV_ITEMS: ReadonlyArray<{ label: string; href: string }> = [
   { label: 'Timbri Personalizzati', href: `${SERVIZI_BASE}/timbri-personalizzati` },
   { label: 'Noleggio Stampanti', href: `${SERVIZI_BASE}/noleggio-stampanti` },
-  { label: 'Shopper Personalizzate', href: `${SERVIZI_BASE}/shopper-personalizzate` },
-  { label: 'Biglietti da Visita', href: `${SERVIZI_BASE}/biglietti-da-visita` },
-  { label: 'Vetrofanie', href: `${SERVIZI_BASE}/vetrofanie` },
 ]
 
 export const SERVIZI_PAGES: Record<ServizioSlug, ServizioPageContent> = {

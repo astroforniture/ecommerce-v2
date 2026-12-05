@@ -250,11 +250,20 @@ export function buildAbandonedCartEmail(input: {
 
 export type AdminNewOrderEmailInput = {
   orderRef: string
+  /** UUID / id riga orders */
+  orderId?: string
+  /** ISO datetime ordine */
+  orderCreatedAt?: string
   firstName?: string
   lastName?: string
   customerName?: string
   email?: string
   phone?: string
+  companyName?: string
+  vatNumber?: string
+  taxCode?: string
+  sdiCode?: string
+  pec?: string
   billingAddress?: string
   shippingAddress?: string
   items: OrderLine[]
@@ -263,16 +272,29 @@ export type AdminNewOrderEmailInput = {
   shippingFee: number
   totalWithVat: number
   paymentMethod?: string
+  stripePaymentIntentId?: string
   orderNotes?: string
   deliveryMethod?: string
+  orderStatus?: string
 }
 
-/** Notifica interna nuovo ordine → info@astro-forniture.it */
+function formatDateTimeIt(iso?: string): string {
+  if (!iso?.trim()) return '—'
+  const d = new Date(iso)
+  if (Number.isNaN(d.getTime())) return escapeHtml(iso)
+  return new Intl.DateTimeFormat('it-IT', {
+    dateStyle: 'short',
+    timeStyle: 'medium',
+    timeZone: 'Europe/Rome',
+  }).format(d)
+}
+
+/** Notifica interna ordine pagato → admin (Resend). */
 export function buildAdminNewOrderEmail(
   input: AdminNewOrderEmailInput,
 ): { subject: string; html: string } {
   const orderRef = input.orderRef.trim() || 'N/D'
-  const subject = `Nuovo Ordine Ricevuto # ${orderRef}`
+  const subject = `Ordine Pagato # ${orderRef}`
   const fullName =
     [input.firstName?.trim(), input.lastName?.trim()].filter(Boolean).join(' ') ||
     input.customerName?.trim() ||
@@ -297,19 +319,52 @@ export function buildAdminNewOrderEmail(
       </p>`
     : ''
 
+  const companyRows = [
+    input.companyName?.trim()
+      ? `<tr><td style="padding:4px 0;color:#64748b;">Ragione sociale</td><td style="padding:4px 0;">${escapeHtml(input.companyName.trim())}</td></tr>`
+      : '',
+    input.vatNumber?.trim()
+      ? `<tr><td style="padding:4px 0;color:#64748b;">P.IVA</td><td style="padding:4px 0;">${escapeHtml(input.vatNumber.trim())}</td></tr>`
+      : '',
+    input.taxCode?.trim()
+      ? `<tr><td style="padding:4px 0;color:#64748b;">Codice fiscale</td><td style="padding:4px 0;">${escapeHtml(input.taxCode.trim())}</td></tr>`
+      : '',
+    input.sdiCode?.trim()
+      ? `<tr><td style="padding:4px 0;color:#64748b;">SDI</td><td style="padding:4px 0;">${escapeHtml(input.sdiCode.trim())}</td></tr>`
+      : '',
+    input.pec?.trim()
+      ? `<tr><td style="padding:4px 0;color:#64748b;">PEC</td><td style="padding:4px 0;">${escapeHtml(input.pec.trim())}</td></tr>`
+      : '',
+  ].join('')
+
   const html = layout(
     subject,
     `
-    <h1 style="margin:0 0 12px;font-size:22px;line-height:1.3;color:#0f172a;">Nuovo ordine ricevuto</h1>
+    <h1 style="margin:0 0 12px;font-size:22px;line-height:1.3;color:#0f172a;">Ordine pagato</h1>
     <p style="margin:0 0 16px;font-size:15px;line-height:1.6;color:#334155;">
-      È stato completato un nuovo ordine <strong>${escapeHtml(orderRef)}</strong> su ${escapeHtml(EMAIL_BRAND_NAME)}.
+      Pagamento confermato per l'ordine <strong>${escapeHtml(orderRef)}</strong>
+      ${input.orderStatus ? ` (stato: <strong>${escapeHtml(input.orderStatus)}</strong>)` : ''}
+      su ${escapeHtml(EMAIL_BRAND_NAME)}.
     </p>
+
+    <h2 style="margin:20px 0 8px;font-size:15px;color:#0f172a;">Riferimenti ordine</h2>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;color:#334155;">
+      <tr><td style="padding:4px 0;width:160px;color:#64748b;">ID ordine</td><td style="padding:4px 0;">${escapeHtml(input.orderId?.trim() || orderRef)}</td></tr>
+      <tr><td style="padding:4px 0;color:#64748b;">Riferimento</td><td style="padding:4px 0;">${escapeHtml(orderRef)}</td></tr>
+      <tr><td style="padding:4px 0;color:#64748b;">Data e ora</td><td style="padding:4px 0;">${formatDateTimeIt(input.orderCreatedAt)}</td></tr>
+      ${
+        input.stripePaymentIntentId?.trim()
+          ? `<tr><td style="padding:4px 0;color:#64748b;">Stripe PaymentIntent</td><td style="padding:4px 0;font-family:ui-monospace,monospace;font-size:12px;">${escapeHtml(input.stripePaymentIntentId.trim())}</td></tr>`
+          : ''
+      }
+    </table>
 
     <h2 style="margin:20px 0 8px;font-size:15px;color:#0f172a;">Dati cliente</h2>
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;color:#334155;">
-      <tr><td style="padding:4px 0;width:140px;color:#64748b;">Nome / Cognome</td><td style="padding:4px 0;">${escapeHtml(fullName)}</td></tr>
+      <tr><td style="padding:4px 0;width:160px;color:#64748b;">Nome / Cognome</td><td style="padding:4px 0;">${escapeHtml(fullName)}</td></tr>
       <tr><td style="padding:4px 0;color:#64748b;">Email</td><td style="padding:4px 0;">${escapeHtml(input.email?.trim() || '—')}</td></tr>
       <tr><td style="padding:4px 0;color:#64748b;">Telefono</td><td style="padding:4px 0;">${escapeHtml(input.phone?.trim() || '—')}</td></tr>
+      ${companyRows}
     </table>
 
     <h2 style="margin:20px 0 8px;font-size:15px;color:#0f172a;">Indirizzi</h2>
@@ -320,7 +375,7 @@ export function buildAdminNewOrderEmail(
       <strong>Spedizione:</strong><br />${escapeHtml(input.shippingAddress?.trim() || 'Non indicato')}
     </p>
 
-    <h2 style="margin:20px 0 8px;font-size:15px;color:#0f172a;">Articoli ordinati</h2>
+    <h2 style="margin:20px 0 8px;font-size:15px;color:#0f172a;">Articoli acquistati</h2>
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
       <tr>
         <th align="left" style="padding:8px 0;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#94a3b8;border-bottom:1px solid #e2e8f0;">Prodotto</th>
@@ -336,11 +391,11 @@ export function buildAdminNewOrderEmail(
       <tr><td style="padding:4px 0;font-size:14px;color:#64748b;">Imponibile</td><td style="padding:4px 0;font-size:14px;color:#0f172a;text-align:right;">${formatEuroIt(input.taxableTotal)}</td></tr>
       <tr><td style="padding:4px 0;font-size:14px;color:#64748b;">IVA</td><td style="padding:4px 0;font-size:14px;color:#0f172a;text-align:right;">${formatEuroIt(input.vatAmount)}</td></tr>
       <tr><td style="padding:4px 0;font-size:14px;color:#64748b;">Spese di spedizione</td><td style="padding:4px 0;font-size:14px;color:#0f172a;text-align:right;">${formatEuroIt(input.shippingFee)}</td></tr>
-      <tr><td style="padding:10px 0 0;font-size:16px;font-weight:700;color:#0f172a;">Totale complessivo</td><td style="padding:10px 0 0;font-size:16px;font-weight:700;color:#0f172a;text-align:right;">${formatEuroIt(input.totalWithVat)}</td></tr>
+      <tr><td style="padding:10px 0 0;font-size:16px;font-weight:700;color:#0f172a;">Totale pagato</td><td style="padding:10px 0 0;font-size:16px;font-weight:700;color:#0f172a;text-align:right;">${formatEuroIt(input.totalWithVat)}</td></tr>
     </table>
 
     <p style="margin:16px 0 0;font-size:14px;color:#334155;">
-      <strong>Pagamento:</strong> ${escapeHtml(input.paymentMethod?.trim() || 'Stripe / Carta')}
+      <strong>Metodo di pagamento:</strong> ${escapeHtml(input.paymentMethod?.trim() || 'Stripe')}
     </p>
     ${
       input.deliveryMethod

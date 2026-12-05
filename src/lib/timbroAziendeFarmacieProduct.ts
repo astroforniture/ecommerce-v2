@@ -26,7 +26,7 @@ import { buildSurgicalInstrumentsAstroMedicalOfficeProducts } from '../data/surg
 export const TIMBRO_AZIENDE_FARMACIE_ID = 'AF-TIMBRO-AZIENDE'
 export const TIMBRO_AZIENDE_FARMACIE_SKU = 'AF-TIMBRO-AZIENDE'
 export const CANCELLERIA_SUB_TIMBRI = 'Timbri'
-export const TIMBRI_HUB_COVER_IMAGE_URL = '/timbri.jpg'
+export const TIMBRI_HUB_COVER_IMAGE_URL = '/images/timbri.jpg'
 
 export function cancelleriaTimbriListingPath(): string {
   return '/office-products?category=Cancelleria&cancelleriaView=timbri'

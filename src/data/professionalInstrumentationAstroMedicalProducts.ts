@@ -440,7 +440,7 @@ const PRO_INSTR_CATALOG: readonly ProRow[] = [
     slug: 'gima-28073',
     name: 'AEROSOL MYNEB — a pistone — GIMA 28073',
     brand: 'Gima',
-    priceImponible: 54,
+    priceImponible: 48,
     imageUrl: gimaMedium('28073.jpg'),
     subcategory: RESP_SUB,
     description:
