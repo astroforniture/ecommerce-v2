@@ -1,4 +1,4 @@
-import type { OfficeProduct } from '../types/officeProduct'
+import type { OfficeProduct, QuantityPriceTier } from '../types/officeProduct'
 import { gimaOfficeProductIdFromImageUrl } from '../lib/gimaImageStem'
 import { LINEA_ASTRO_MEDICAL_CATEGORY } from './iHealthAstroMedicalProducts'
 
@@ -30,6 +30,11 @@ type DiagRow = {
    * (stesso `imageUrl` → stesso stem) e serve uno slug univoco per cache e PDP.
    */
   officeIdOverride?: string
+  galleryUrls?: readonly string[]
+  quantityPriceTiers?: readonly QuantityPriceTier[]
+  packLabel?: string
+  gimaSku?: string
+  downloadId?: string
 }
 
 const P = PROFESSIONAL_DIAGNOSTIC_OFFICE_ID_PREFIX
@@ -239,76 +244,152 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'gimacare-monitor-24128',
     name: 'GimaCare — Monitor multiparametrico (ref. 24128)',
     brand: 'Gima',
-    priceImponible: 98,
-    imageUrl: gimaMedium('24128.jpg'),
+    priceImponible: 90,
+    officeIdOverride: 'gima-24128',
+    gimaSku: '24128',
+    downloadId: '180348',
+    imageUrl: '/images/gima/big-24128_d.jpg',
+    galleryUrls: [
+      '/images/gima/big-24128_a.jpg',
+      '/images/gima/big-24128_b.jpg',
+      '/images/gima/big-24128_c.jpg',
+      '/images/gima/big-24128_e.jpg',
+    ],
+    quantityPriceTiers: [
+      { minQuantity: 1, unitPrice: 90 },
+      { minQuantity: 50, unitPrice: 85.5 },
+      { minQuantity: 100, unitPrice: 81 },
+    ],
     description:
-      'Monitor multiparametrico GimaCare per lettura strisce dedicate (glucosio, chetoni, lattato, colesterolo, acido urico, emoglobina) ' +
-      'e soluzioni di controllo omologate. Prezzo unitario imponibile IVA esclusa.',
+      'Monitor multiparametrico GimaCare per lettura strisce dedicate (glucosio, chetoni, lattato, colesterolo, acido urico, emoglobina). ' +
+      'Codice GIMA 24128. Prezzo 90,00 € al pezzo, imponibile IVA esclusa. ' +
+      'Sconto quantità: 5% da 50 a 99 pezzi (85,50 €), 10% da 100 pezzi (81,00 €).',
   },
   {
     slug: 'gimacare-striscia-glucosio',
     name: 'GimaCare — Strisce glucosio (monitor 24128)',
     brand: 'Gima',
-    priceImponible: 22.5,
-    imageUrl: gimaMedium('24132.jpg'),
+    priceImponible: 20,
+    officeIdOverride: 'gima-24132',
+    gimaSku: '24132',
+    downloadId: '180348',
+    packLabel: '50 pz',
+    imageUrl: '/images/gima/big-24132.jpg',
+    galleryUrls: ['/images/gima/big-24132_a.jpg'],
+    quantityPriceTiers: [
+      { minQuantity: 1, unitPrice: 20 },
+      { minQuantity: 20, unitPrice: 18 },
+      { minQuantity: 50, unitPrice: 16 },
+    ],
     description:
-      'Strisce reattive glucosio per monitor GimaCare 24128; uso professionale. Prezzo unitario imponibile IVA esclusa.',
+      'Strisce reattive glucosio per monitor GimaCare 24128, uso professionale. Confezione da 50 pezzi. Codice GIMA 24132. ' +
+      'Prezzo 20,00 € a confezione, imponibile IVA esclusa. ' +
+      'Sconto quantità: 10% da 20 a 49 confezioni (18,00 €), 20% da 50 confezioni (16,00 €).',
   },
   {
     slug: 'gimacare-striscia-chetone',
     name: 'GimaCare — Strisce chetoni (monitor 24128)',
     brand: 'Gima',
-    priceImponible: 24,
-    imageUrl: gimaMedium('24133.jpg'),
-    description: 'Strisce chetoni compatibili monitor GimaCare 24128. Prezzo unitario imponibile IVA esclusa.',
+    priceImponible: 30,
+    officeIdOverride: 'gima-24133',
+    gimaSku: '24133',
+    downloadId: '180348',
+    packLabel: '25 pz',
+    imageUrl: '/images/gima/big-24133.jpg',
+    galleryUrls: ['/images/gima/big-24133_a.jpg'],
+    quantityPriceTiers: [
+      { minQuantity: 1, unitPrice: 30 },
+      { minQuantity: 20, unitPrice: 27 },
+      { minQuantity: 50, unitPrice: 24 },
+    ],
+    description:
+      'Strisce chetoni per monitor GimaCare 24128. Confezione da 25 pezzi. Codice GIMA 24133. ' +
+      'Prezzo 30,00 € a confezione, imponibile IVA esclusa. ' +
+      'Sconto quantità: 10% da 20 a 49 confezioni (27,00 €), 20% da 50 confezioni (24,00 €).',
   },
   {
     slug: 'gimacare-striscia-lattato',
     name: 'GimaCare — Strisce lattato (monitor 24128)',
     brand: 'Gima',
-    priceImponible: 28,
-    imageUrl: gimaMedium('24134.jpg'),
-    description: 'Strisce lattato per monitor GimaCare 24128. Prezzo unitario imponibile IVA esclusa.',
+    priceImponible: 60,
+    officeIdOverride: 'gima-24134',
+    gimaSku: '24134',
+    downloadId: '180348',
+    packLabel: '25 pz',
+    imageUrl: '/images/gima/big-24134.jpg',
+    galleryUrls: ['/images/gima/big-24134_a.jpg'],
+    quantityPriceTiers: [
+      { minQuantity: 1, unitPrice: 60 },
+      { minQuantity: 20, unitPrice: 54 },
+      { minQuantity: 50, unitPrice: 48 },
+    ],
+    description:
+      'Strisce lattato per monitor GimaCare 24128. Confezione da 25 pezzi. Codice GIMA 24134. ' +
+      'Prezzo 60,00 € a confezione, imponibile IVA esclusa. ' +
+      'Sconto quantità: 10% da 20 a 49 confezioni (54,00 €), 20% da 50 confezioni (48,00 €).',
   },
   {
     slug: 'gimacare-striscia-colesterolo',
     name: 'GimaCare — Strisce colesterolo (monitor 24128)',
     brand: 'Gima',
-    priceImponible: 31,
-    imageUrl: gimaMedium('24135.jpg'),
-    description: 'Strisce colesterolo per monitor GimaCare 24128. Prezzo unitario imponibile IVA esclusa.',
+    priceImponible: 60,
+    officeIdOverride: 'gima-24135',
+    gimaSku: '24135',
+    downloadId: '180348',
+    packLabel: '25 pz',
+    imageUrl: '/images/gima/big-24135.jpg',
+    galleryUrls: ['/images/gima/big-24135_a.jpg'],
+    quantityPriceTiers: [
+      { minQuantity: 1, unitPrice: 60 },
+      { minQuantity: 20, unitPrice: 54 },
+      { minQuantity: 50, unitPrice: 48 },
+    ],
+    description:
+      'Strisce colesterolo per monitor GimaCare 24128. Confezione da 25 pezzi. Codice GIMA 24135. ' +
+      'Prezzo 60,00 € a confezione, imponibile IVA esclusa. ' +
+      'Sconto quantità: 10% da 20 a 49 confezioni (54,00 €), 20% da 50 confezioni (48,00 €).',
   },
   {
     slug: 'gimacare-striscia-acido-urico',
     name: 'GimaCare — Strisce acido urico (monitor 24128)',
     brand: 'Gima',
-    priceImponible: 26,
-    imageUrl: gimaMedium('24136.jpg'),
-    description: 'Strisce acido urico per monitor GimaCare 24128. Prezzo unitario imponibile IVA esclusa.',
+    priceImponible: 20,
+    officeIdOverride: 'gima-24136',
+    gimaSku: '24136',
+    downloadId: '180348',
+    packLabel: '25 pz',
+    imageUrl: '/images/gima/big-24136.jpg',
+    galleryUrls: ['/images/gima/big-24136_a.jpg'],
+    quantityPriceTiers: [
+      { minQuantity: 1, unitPrice: 20 },
+      { minQuantity: 20, unitPrice: 18 },
+      { minQuantity: 50, unitPrice: 16 },
+    ],
+    description:
+      'Strisce acido urico per monitor GimaCare 24128. Confezione da 25 pezzi. Codice GIMA 24136. ' +
+      'Prezzo 20,00 € a confezione, imponibile IVA esclusa. ' +
+      'Sconto quantità: 10% da 20 a 49 confezioni (18,00 €), 20% da 50 confezioni (16,00 €).',
   },
   {
     slug: 'gimacare-striscia-emoglobina',
     name: 'GimaCare — Strisce emoglobina (monitor 24128)',
     brand: 'Gima',
-    priceImponible: 29,
-    imageUrl: gimaMedium('24137.jpg'),
-    description: 'Strisce emoglobina per monitor GimaCare 24128. Prezzo unitario imponibile IVA esclusa.',
-  },
-  {
-    slug: 'gimacare-soluzione-controllo-l1',
-    name: 'GimaCare — Soluzione di controllo livello 1',
-    brand: 'Gima',
-    priceImponible: 18,
-    imageUrl: gimaMedium('24147.jpg'),
-    description: 'Soluzione di controllo livello 1 per linea GimaCare / monitor 24128. Prezzo unitario imponibile IVA esclusa.',
-  },
-  {
-    slug: 'gimacare-soluzione-controllo-l2',
-    name: 'GimaCare — Soluzione di controllo livello 2',
-    brand: 'Gima',
-    priceImponible: 18,
-    imageUrl: gimaMedium('24148.jpg'),
-    description: 'Soluzione di controllo livello 2 per linea GimaCare / monitor 24128. Prezzo unitario imponibile IVA esclusa.',
+    priceImponible: 20,
+    officeIdOverride: 'gima-24137',
+    gimaSku: '24137',
+    downloadId: '180348',
+    packLabel: '25 pz',
+    imageUrl: '/images/gima/big-24137.jpg',
+    galleryUrls: ['/images/gima/big-24137_a.jpg'],
+    quantityPriceTiers: [
+      { minQuantity: 1, unitPrice: 20 },
+      { minQuantity: 20, unitPrice: 18 },
+      { minQuantity: 50, unitPrice: 16 },
+    ],
+    description:
+      'Strisce emoglobina per monitor GimaCare 24128. Confezione da 25 pezzi. Codice GIMA 24137. ' +
+      'Prezzo 20,00 € a confezione, imponibile IVA esclusa. ' +
+      'Sconto quantità: 10% da 20 a 49 confezioni (18,00 €), 20% da 50 confezioni (16,00 €).',
   },
   {
     slug: 'h-pylori-self',
@@ -1202,7 +1283,7 @@ const CASSETTE_IDS = [
   CASSETTE_DD,
 ] as const
 
-/** Monitor GimaCare 24128 ↔ strisce e soluzioni. */
+/** Monitor GimaCare 24128 ↔ strisce dedicate. */
 const GIMACARE_MON = diagnosticGimaIdForSlug('gimacare-monitor-24128')
 const GIMACARE_STRIP_IDS = [
   diagnosticGimaIdForSlug('gimacare-striscia-glucosio'),
@@ -1211,10 +1292,6 @@ const GIMACARE_STRIP_IDS = [
   diagnosticGimaIdForSlug('gimacare-striscia-colesterolo'),
   diagnosticGimaIdForSlug('gimacare-striscia-acido-urico'),
   diagnosticGimaIdForSlug('gimacare-striscia-emoglobina'),
-] as const
-const GIMACARE_SOL_IDS = [
-  diagnosticGimaIdForSlug('gimacare-soluzione-controllo-l1'),
-  diagnosticGimaIdForSlug('gimacare-soluzione-controllo-l2'),
 ] as const
 
 /** Analizzatore 24600 ↔ cassette dedicate. */
@@ -1342,13 +1419,10 @@ export function professionalDiagnosticRelatedIdsForProductId(productId: string):
 
   const related: Record<string, readonly string[]> = { ...base }
 
-  related[GIMACARE_MON] = [...GIMACARE_STRIP_IDS, ...GIMACARE_SOL_IDS]
+  related[GIMACARE_MON] = [...GIMACARE_STRIP_IDS]
   for (const sid of GIMACARE_STRIP_IDS) {
-    const otherStrips = GIMACARE_STRIP_IDS.filter((x) => x !== sid).slice(0, 3)
-    related[sid] = [GIMACARE_MON, ...otherStrips, GIMACARE_SOL_IDS[0]]
-  }
-  for (const sol of GIMACARE_SOL_IDS) {
-    related[sol] = [GIMACARE_MON, ...GIMACARE_STRIP_IDS.slice(0, 3)]
+    const otherStrips = GIMACARE_STRIP_IDS.filter((x) => x !== sid).slice(0, 4)
+    related[sid] = [GIMACARE_MON, ...otherStrips]
   }
 
   related[ANAL_24600] = [...C24600_IDS]
@@ -1444,16 +1518,42 @@ export function buildProfessionalDiagnosticAstroMedicalOfficeProducts(): OfficeP
       row.officeIdOverride ??
       gimaOfficeProductIdFromImageUrl(row.imageUrl) ??
       `${P}${row.slug}`
+    const gallery = (row.galleryUrls ?? [])
+      .map((url) => url.trim())
+      .filter((url) => url && url !== row.imageUrl)
     return {
-    id,
-    name: row.name,
-    brand: row.brand,
-    producerCode: id,
-    category: LINEA_ASTRO_MEDICAL_CATEGORY,
-    subcategory: row.subcategory ?? 'Diagnostica professionale',
-    mainFeatures: {},
-    imageUrl: row.imageUrl,
-    price: row.priceImponible,
-    description: row.description,
-  }})
+      id,
+      name: row.name,
+      brand: row.brand,
+      producerCode: id,
+      category: LINEA_ASTRO_MEDICAL_CATEGORY,
+      subcategory: row.subcategory ?? 'Diagnostica professionale',
+      mainFeatures: {
+        ...(row.gimaSku ? { 'Codice GIMA': row.gimaSku } : {}),
+        ...(row.packLabel ? { Confezione: row.packLabel } : {}),
+      },
+      imageUrl: row.imageUrl,
+      imageGalleryUrls: gallery.length ? [...gallery] : undefined,
+      price: row.priceImponible,
+      description: row.description,
+      ...(row.gimaSku
+        ? {
+            brochureUrl: `https://www.gimaitaly.com/Catalogo/PrintDataSheet?sku=${row.gimaSku}`,
+            brochureLinkLabel: 'Scheda Tecnica',
+          }
+        : {}),
+      ...(row.gimaSku && row.downloadId
+        ? {
+            catalogPagePdfUrl: `https://www.gimaitaly.com/Download/${row.downloadId}/${row.gimaSku}`,
+            catalogPagePdfLabel: 'Manuale / Documento PDF',
+          }
+        : {}),
+      ...(row.quantityPriceTiers?.length
+        ? {
+            quantityPriceTiers: row.quantityPriceTiers.map((tier) => ({ ...tier })),
+            showQuantityDiscountTable: true,
+          }
+        : {}),
+    }
+  })
 }
