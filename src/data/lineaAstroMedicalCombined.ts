@@ -54,7 +54,29 @@ export function mergeLineaAstroMedicalCatalog(remoteNormalized: OfficeProduct[])
   }
   for (const p of fromRemote) {
     const remote = applyLegacyAstroMedicalProductOverrides(p)
-    if (staticSyntheticNames.has(remote.name.trim().toLowerCase())) {
+    const nameKey = remote.name.trim().toLowerCase()
+    if (
+      nameKey.includes('gima 22297') ||
+      nameKey.includes('gima 22299') ||
+      nameKey.includes('gima 22304') ||
+      nameKey.includes('gima 22305')
+    ) {
+      continue
+    }
+    const skuKey = String(remote.producerCode ?? remote.id ?? '').trim().toLowerCase()
+    if (
+      skuKey === 'gima-22297' ||
+      skuKey === 'gima-22299' ||
+      skuKey === 'gima-22304' ||
+      skuKey === 'gima-22305' ||
+      skuKey === '22297' ||
+      skuKey === '22299' ||
+      skuKey === '22304' ||
+      skuKey === '22305'
+    ) {
+      continue
+    }
+    if (staticSyntheticNames.has(nameKey)) {
       continue
     }
     const id = String(remote.id)

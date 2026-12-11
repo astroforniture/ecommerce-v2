@@ -22,6 +22,10 @@ type SutureRow = {
   imageUrl: string
   description: string
   subcategory: string
+  galleryUrls?: readonly string[]
+  packLabel?: string
+  gimaSku?: string
+  downloadId?: string
 }
 
 const P = ETHICON_SUTURES_OFFICE_ID_PREFIX
@@ -40,32 +44,30 @@ const ETHICON_CATALOG: readonly SutureRow[] = [
     slug: 'gima-22294',
     name: 'SUTURA MONOFILAMENTO ETHICON ETHILON — 4/0 ago 13 mm — GIMA 22294',
     brand: 'Ethicon',
-    priceImponible: 500,
-    imageUrl: gimaMedium('22294.jpg'),
+    priceImponible: 385,
+    gimaSku: '22294',
+    packLabel: '36 pz',
+    imageUrl: '/images/gima/big-22294.jpg',
+    galleryUrls: ['/images/gima/big-22294_a.jpg', '/images/gima/big-22294_b.jpg'],
     subcategory: SUTURE_SUB,
     description:
-      'Sutura monofilamento non assorbibile ETHILON Ethicon, calibro 4/0, ago 13 mm (P-3), lunghezza filo 45 cm; confezione da 36 pezzi. ' +
-      'Prezzo unitario imponibile IVA esclusa.',
+      'Sutura monofilamento non assorbibile ETHILON Ethicon, calibro 4/0, ago 13 mm (P-3), lunghezza filo 45 cm, confezione da 36 pezzi. ' +
+      'Codice GIMA 22294. Prezzo 385,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-22296',
     name: 'SUTURA MONOFILAMENTO ETHICON ETHILON — 3/0 ago 19 mm — GIMA 22296',
     brand: 'Ethicon',
-    priceImponible: 355,
-    imageUrl: gimaMedium('22296.jpg'),
+    priceImponible: 290,
+    gimaSku: '22296',
+    downloadId: '158800',
+    packLabel: '36 pz',
+    imageUrl: '/images/gima/big-22296.jpg',
+    galleryUrls: ['/images/gima/big-22296_a.jpg'],
     subcategory: SUTURE_SUB,
     description:
-      'Sutura ETHILON Ethicon 3/0, ago 19 mm (FS-2), monofilamento nero; per approssimazione dei tessuti molli. Prezzo unitario imponibile IVA esclusa.',
-  },
-  {
-    slug: 'gima-22297',
-    name: 'SUTURA MONOFILAMENTO ETHICON ETHILON — 4/0 ago 19 mm — GIMA 22297',
-    brand: 'Ethicon',
-    priceImponible: 157,
-    imageUrl: gimaMedium('22297.jpg'),
-    subcategory: SUTURE_SUB,
-    description:
-      'Sutura ETHILON Ethicon 4/0, ago 19 mm (FS-2). Prezzo unitario imponibile IVA esclusa.',
+      'Sutura ETHILON Ethicon 3/0, ago 19 mm (FS-2), monofilamento nero, per approssimazione dei tessuti molli. ' +
+      'Confezione da 36 pezzi. Codice GIMA 22296. Prezzo 290,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-22298',
@@ -78,74 +80,58 @@ const ETHICON_CATALOG: readonly SutureRow[] = [
       'Sutura ETHILON Ethicon 4/0, ago 16 mm (FS-3). Prezzo unitario imponibile IVA esclusa.',
   },
   {
-    slug: 'gima-22299',
-    name: 'SUTURA MONOFILAMENTO ETHICON ETHILON — 8/0 ago 6,5 mm — GIMA 22299',
-    brand: 'Ethicon',
-    priceImponible: 310,
-    imageUrl: gimaMedium('22299.jpg'),
-    subcategory: SUTURE_SUB,
-    description:
-      'Sutura ETHILON Ethicon 8/0, ago 6,5 mm; indicata anche in ambito oftalmico e microchirurgico. Prezzo unitario imponibile IVA esclusa.',
-  },
-  {
     slug: 'gima-22300',
     name: 'SUTURA MONOFILAMENTO ETHICON ETHILON — 6/0 ago 16 mm — GIMA 22300',
     brand: 'Ethicon',
-    priceImponible: 175,
-    imageUrl: gimaMedium('22300.jpg'),
+    priceImponible: 170,
+    gimaSku: '22300',
+    downloadId: '158800',
+    packLabel: '36 pz',
+    imageUrl: '/images/gima/big-22300.jpg',
     subcategory: SUTURE_SUB,
     description:
-      'Sutura ETHILON Ethicon 6/0, ago 16 mm (FS-3). Prezzo unitario imponibile IVA esclusa.',
+      'Sutura ETHILON Ethicon 6/0, ago 16 mm (FS-3). Confezione da 36 pezzi. Codice GIMA 22300. ' +
+      'Prezzo 170,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-22301',
     name: 'SUTURA MONOFILAMENTO ETHICON ETHILON — 5/0 ago 19 mm — GIMA 22301',
     brand: 'Ethicon',
-    priceImponible: 164,
-    imageUrl: gimaMedium('22301.jpg'),
+    priceImponible: 150,
+    gimaSku: '22301',
+    downloadId: '158800',
+    packLabel: '36 pz',
+    imageUrl: '/images/gima/big-22301.jpg',
     subcategory: SUTURE_SUB,
     description:
-      'Sutura ETHILON Ethicon 5/0, ago 19 mm (FS-2). Prezzo unitario imponibile IVA esclusa.',
+      'Sutura ETHILON Ethicon 5/0, ago 19 mm (FS-2). Confezione da 36 pezzi. Codice GIMA 22301. ' +
+      'Prezzo 150,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-22302',
     name: 'SUTURA MONOFILAMENTO ETHICON ETHILON — 4/0 ago 19 mm FS-2 — GIMA 22302',
     brand: 'Ethicon',
-    priceImponible: 157,
-    imageUrl: gimaMedium('22302.jpg'),
+    priceImponible: 140,
+    gimaSku: '22302',
+    downloadId: '158800',
+    imageUrl: '/images/gima/big-22302.jpg',
     subcategory: SUTURE_SUB,
     description:
-      'Sutura ETHILON Ethicon 4/0, ago 19 mm FS-2. Prezzo unitario imponibile IVA esclusa.',
+      'Sutura ETHILON Ethicon 4/0, ago 19 mm FS-2. Codice GIMA 22302. Prezzo 140,00 €, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-22303',
     name: 'SUTURA MONOFILAMENTO ETHICON ETHILON — 3/0 ago 19 mm FS-2 — GIMA 22303',
     brand: 'Ethicon',
-    priceImponible: 355,
-    imageUrl: gimaMedium('22303.jpg'),
+    priceImponible: 140,
+    gimaSku: '22303',
+    downloadId: '158800',
+    packLabel: '36 pz',
+    imageUrl: '/images/gima/big-22303.jpg',
     subcategory: SUTURE_SUB,
     description:
-      'Sutura ETHILON Ethicon 3/0, ago 19 mm FS-2. Prezzo unitario imponibile IVA esclusa.',
-  },
-  {
-    slug: 'gima-22304',
-    name: 'SUTURA MONOFILAMENTO ETHICON ETHILON — 3/0 ago 24 mm FS-1 — GIMA 22304',
-    brand: 'Ethicon',
-    priceImponible: 370,
-    imageUrl: gimaMedium('22304.jpg'),
-    subcategory: SUTURE_SUB,
-    description:
-      'Sutura ETHILON Ethicon 3/0, ago 24 mm FS-1, filo 75 cm. Prezzo unitario imponibile IVA esclusa.',
-  },
-  {
-    slug: 'gima-22305',
-    name: 'SUTURA MONOFILAMENTO ETHICON ETHILON — 5/0 ago 19 mm FS-2 — GIMA 22305',
-    brand: 'Ethicon',
-    priceImponible: 164,
-    imageUrl: gimaMedium('22305.jpg'),
-    subcategory: SUTURE_SUB,
-    description:
-      'Sutura ETHILON Ethicon 5/0, ago 19 mm FS-2. Prezzo unitario imponibile IVA esclusa.',
+      'Sutura ETHILON Ethicon 3/0, ago 19 mm FS-2. Confezione da 36 pezzi. Codice GIMA 22303. ' +
+      'Prezzo 140,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-22306',
@@ -161,11 +147,20 @@ const ETHICON_CATALOG: readonly SutureRow[] = [
     slug: 'gima-22307',
     name: 'SUTURA MONOFILAMENTO ETHICON ETHILON — 5/0 ago 19 mm P-3 — GIMA 22307',
     brand: 'Ethicon',
-    priceImponible: 164,
-    imageUrl: gimaMedium('22307.jpg'),
+    priceImponible: 270,
+    gimaSku: '22307',
+    downloadId: '158800',
+    packLabel: '36 pz',
+    imageUrl: '/images/gima/big-22307.jpg',
+    galleryUrls: [
+      '/images/gima/big-22307_a.jpg',
+      '/images/gima/big-22307_b.jpg',
+      '/images/gima/big-22307_c.jpg',
+    ],
     subcategory: SUTURE_SUB,
     description:
-      'Sutura ETHILON Ethicon 5/0, ago 19 mm P-3. Prezzo unitario imponibile IVA esclusa.',
+      'Sutura ETHILON Ethicon 5/0, ago 19 mm P-3. Confezione da 36 pezzi. Codice GIMA 22307. ' +
+      'Prezzo 270,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-22308',
@@ -283,11 +278,15 @@ const ETHICON_CATALOG: readonly SutureRow[] = [
     slug: 'gima-22320',
     name: 'SUTURA MONOFILAMENTO ETHICON PROLENE BLUE — 4/0 ago 19 mm FS-2 — GIMA 22320',
     brand: 'Ethicon',
-    priceImponible: 203,
-    imageUrl: gimaMedium('22320.jpg'),
+    priceImponible: 190,
+    gimaSku: '22320',
+    downloadId: '158800',
+    packLabel: '36 pz',
+    imageUrl: '/images/gima/big-22320.jpg',
     subcategory: SUTURE_SUB,
     description:
-      'Sutura monofilamento PROLENE blu Ethicon, 4/0, ago 19 mm FS-2; polipropilene non assorbibile. Prezzo unitario imponibile IVA esclusa.',
+      'Sutura monofilamento PROLENE blu Ethicon, 4/0, ago 19 mm FS-2, polipropilene non assorbibile. ' +
+      'Confezione da 36 pezzi. Codice GIMA 22320. Prezzo 190,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-22321',
@@ -384,41 +383,57 @@ const ETHICON_CATALOG: readonly SutureRow[] = [
     slug: 'gima-22360',
     name: 'SUTURA ASSORBIBILE ETHICON VICRYL PLUS — 4/0 ago 19 mm — intrecciata — GIMA 22360',
     brand: 'Ethicon',
-    priceImponible: 298,
-    imageUrl: gimaMedium('22360.jpg'),
+    priceImponible: 255,
+    gimaSku: '22360',
+    downloadId: '158800',
+    packLabel: '36 pz',
+    imageUrl: '/images/gima/big-22360.jpg',
     subcategory: SUTURE_SUB,
     description:
-      'Sutura assorbibile VICRYL PLUS intrecciata Ethicon, 4/0, ago 19 mm FS-2; rivestimento antibatterico. Prezzo unitario imponibile IVA esclusa.',
+      'Sutura assorbibile VICRYL PLUS intrecciata Ethicon, 4/0, ago 19 mm FS-2, rivestimento antibatterico. ' +
+      'Confezione da 36 pezzi. Codice GIMA 22360. Prezzo 255,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-22361',
     name: 'SUTURA ASSORBIBILE ETHICON VICRYL PLUS — 3/0 ago 17 mm RB-1 Plus — intrecciata — GIMA 22361',
     brand: 'Ethicon',
     priceImponible: 305,
-    imageUrl: gimaMedium('22361.jpg'),
+    gimaSku: '22361',
+    downloadId: '158800',
+    packLabel: '36 pz',
+    imageUrl: '/images/gima/big-22361.jpg',
     subcategory: SUTURE_SUB,
     description:
-      'Sutura VICRYL PLUS Ethicon 3/0, ago 17 mm RB-1 Plus. Prezzo unitario imponibile IVA esclusa.',
+      'Sutura VICRYL PLUS Ethicon 3/0, ago 17 mm RB-1 Plus, intrecciata. Confezione da 36 pezzi. Codice GIMA 22361. ' +
+      'Prezzo 305,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-22362',
     name: 'SUTURA ASSORBIBILE ETHICON VICRYL PLUS — 3/0 ago 24 mm FS-1 — intrecciata — GIMA 22362',
     brand: 'Ethicon',
-    priceImponible: 308,
-    imageUrl: gimaMedium('22362.jpg'),
+    priceImponible: 240,
+    gimaSku: '22362',
+    downloadId: '158800',
+    packLabel: '36 pz',
+    imageUrl: '/images/gima/big-22362.jpg',
     subcategory: SUTURE_SUB,
     description:
-      'Sutura VICRYL PLUS Ethicon 3/0, ago 24 mm FS-1. Prezzo unitario imponibile IVA esclusa.',
+      'Sutura VICRYL PLUS Ethicon 3/0, ago 24 mm FS-1, intrecciata. Confezione da 36 pezzi. Codice GIMA 22362. ' +
+      'Prezzo 240,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-22363',
     name: 'SUTURA ASSORBIBILE ETHICON VICRYL PLUS — 2/0 ago 24 mm — intrecciata — GIMA 22363',
     brand: 'Ethicon',
-    priceImponible: 315,
-    imageUrl: gimaMedium('22363.jpg'),
+    priceImponible: 240,
+    gimaSku: '22363',
+    downloadId: '158800',
+    packLabel: '36 pz',
+    imageUrl: '/images/gima/big-22363.jpg',
     subcategory: SUTURE_SUB,
     description:
-      'Sutura VICRYL PLUS Ethicon 2/0, ago 24 mm FS-1, intrecciata. Prezzo unitario imponibile IVA esclusa.',
+      'Sutura VICRYL PLUS Ethicon 2/0, ago 24 mm FS-1, intrecciata. Confezione da 36 pezzi. Codice GIMA 22363. ' +
+      'Prezzo 240,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-22364',
@@ -483,6 +498,7 @@ function sutureRowForSlug(slug: string): SutureRow {
 
 function sutureGimaIdForSlug(slug: string): string {
   const row = sutureRowForSlug(slug)
+  if (row.slug.startsWith('gima-')) return row.slug
   return gimaOfficeProductIdFromImageUrl(row.imageUrl) ?? `${P}${slug}`
 }
 
@@ -498,15 +514,11 @@ export function ethiconSuturesCanonicalProductId(productId: string): string {
 const ETHILON_IDS = [
   'gima-22294',
   'gima-22296',
-  'gima-22297',
   'gima-22298',
-  'gima-22299',
   'gima-22300',
   'gima-22301',
   'gima-22302',
   'gima-22303',
-  'gima-22304',
-  'gima-22305',
   'gima-22306',
   'gima-22307',
   'gima-22308',
@@ -609,7 +621,12 @@ export function ethiconSuturesRelatedIdsForProductId(productId: string): string[
 
 export function buildEthiconSuturesAstroMedicalOfficeProducts(): OfficeProduct[] {
   return ETHICON_CATALOG.filter((row) => isEthiconCatalogRowVisible(row.slug)).map((row) => {
-    const id = gimaOfficeProductIdFromImageUrl(row.imageUrl) ?? `${P}${row.slug}`
+    const id = row.slug.startsWith('gima-')
+      ? row.slug
+      : gimaOfficeProductIdFromImageUrl(row.imageUrl) ?? `${P}${row.slug}`
+    const gallery = (row.galleryUrls ?? [])
+      .map((url) => url.trim())
+      .filter((url) => url && url !== row.imageUrl)
     return {
       id,
       name: row.name,
@@ -617,10 +634,26 @@ export function buildEthiconSuturesAstroMedicalOfficeProducts(): OfficeProduct[]
       producerCode: id,
       category: LINEA_ASTRO_MEDICAL_CATEGORY,
       subcategory: row.subcategory,
-      mainFeatures: {},
+      mainFeatures: {
+        ...(row.gimaSku ? { 'Codice GIMA': row.gimaSku } : {}),
+        ...(row.packLabel ? { Confezione: row.packLabel } : {}),
+      },
       imageUrl: row.imageUrl,
+      imageGalleryUrls: gallery.length ? [...gallery] : undefined,
       price: row.priceImponible,
       description: row.description,
+      ...(row.gimaSku
+        ? {
+            brochureUrl: `https://www.gimaitaly.com/Catalogo/PrintDataSheet?sku=${row.gimaSku}`,
+            brochureLinkLabel: 'Scheda Tecnica',
+          }
+        : {}),
+      ...(row.gimaSku && row.downloadId
+        ? {
+            catalogPagePdfUrl: `https://www.gimaitaly.com/Download/${row.downloadId}/${row.gimaSku}`,
+            catalogPagePdfLabel: 'Manuale / Documento PDF',
+          }
+        : {}),
     }
   })
 }

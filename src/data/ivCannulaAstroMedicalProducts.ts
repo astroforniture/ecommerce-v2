@@ -23,14 +23,12 @@ type IvRow = {
   description: string
   subcategory?: string
   galleryUrls?: readonly string[]
+  packLabel?: string
+  gimaSku?: string
+  downloadId?: string
 }
 
 const P = IV_CANNULA_OFFICE_ID_PREFIX
-
-function gimaMedium(file: string): string {
-  const tail = file.replace(/^\/+/, '').trim()
-  return `https://www.gimaitaly.com/images/prodotti/medium/${tail}`
-}
 
 const IV_CANNULA_CATALOG: readonly IvRow[] = [
   {
@@ -48,23 +46,29 @@ const IV_CANNULA_CATALOG: readonly IvRow[] = [
     slug: 'gima-23663',
     name: 'CATETERE IV INTROCAN SAFETY B-BRAUN 20G 32 mm — sterile — GIMA 23663',
     brand: 'B.Braun',
-    priceImponible: 193,
-    imageUrl: gimaMedium('23663.jpg'),
+    priceImponible: 170,
+    gimaSku: '23663',
+    downloadId: '158863',
+    packLabel: '50 pz',
+    imageUrl: '/images/gima/big-23663.jpg',
     subcategory: 'Aghi, cateteri e cannule',
     description:
       'Catetere venoso periferico INTROCAN SAFETY B-Braun 20G (1,1×32 mm), sterile, con dispositivo di sicurezza. ' +
-      'Prezzo unitario imponibile IVA esclusa.',
+      'Confezione da 50 pezzi. Codice GIMA 23663. Prezzo 170,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-23664',
     name: 'CATETERE IV INTROCAN SAFETY B-BRAUN 22G 25 mm — sterile — GIMA 23664',
     brand: 'B.Braun',
-    priceImponible: 193,
-    imageUrl: gimaMedium('23664.jpg'),
+    priceImponible: 170,
+    gimaSku: '23664',
+    downloadId: '158863',
+    packLabel: '50 pz',
+    imageUrl: '/images/gima/big-23664.jpg',
     subcategory: 'Aghi, cateteri e cannule',
     description:
       'Catetere venoso periferico INTROCAN SAFETY B-Braun 22G (0,9×25 mm), sterile, con dispositivo di sicurezza. ' +
-      'Prezzo unitario imponibile IVA esclusa.',
+      'Confezione da 50 pezzi. Codice GIMA 23664. Prezzo 170,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-23705',
@@ -161,22 +165,29 @@ const IV_CANNULA_CATALOG: readonly IvRow[] = [
     slug: 'gima-23733',
     name: 'CATETERE IV VASOFIX SAFETY PUR B-BRAUN 18G 45 mm — sterile — GIMA 23733',
     brand: 'B.Braun',
-    priceImponible: 90,
-    imageUrl: gimaMedium('23733.jpg'),
+    priceImponible: 80,
+    gimaSku: '23733',
+    downloadId: '158863',
+    packLabel: '50 pz',
+    imageUrl: '/images/gima/big-23733.jpg',
     subcategory: 'Aghi, cateteri e cannule',
     description:
       'Catetere VASOFIX Safety PUR B-Braun 18G (1,3×45 mm), sterile, poliuretano radiopaco con dispositivo di sicurezza. ' +
-      'Prezzo unitario imponibile IVA esclusa.',
+      'Confezione da 50 pezzi. Codice GIMA 23733. Prezzo 80,00 € a confezione, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-23734',
     name: 'CATETERE IV VASOFIX SAFETY PUR B-BRAUN 20G 33 mm — sterile — GIMA 23734',
     brand: 'B.Braun',
-    priceImponible: 90,
-    imageUrl: gimaMedium('23734.jpg'),
+    priceImponible: 80,
+    gimaSku: '23734',
+    downloadId: '158863',
+    packLabel: '50 pz',
+    imageUrl: '/images/gima/big-23734.jpg',
     subcategory: 'Aghi, cateteri e cannule',
     description:
-      'Catetere VASOFIX Safety PUR B-Braun 20G (1,1×33 mm), sterile. Prezzo unitario imponibile IVA esclusa.',
+      'Catetere VASOFIX Safety PUR B-Braun 20G (1,1×33 mm), sterile, poliuretano radiopaco con dispositivo di sicurezza. ' +
+      'Confezione da 50 pezzi. Codice GIMA 23734. Prezzo 80,00 € a confezione, imponibile IVA esclusa.',
   },
 ] as const
 
@@ -272,11 +283,26 @@ export function buildIvCannulaAstroMedicalOfficeProducts(): OfficeProduct[] {
       producerCode: id,
       category: LINEA_ASTRO_MEDICAL_CATEGORY,
       subcategory: row.subcategory ?? 'Aghi, cateteri e cannule',
-      mainFeatures: {},
+      mainFeatures: {
+        ...(row.gimaSku ? { 'Codice GIMA': row.gimaSku } : {}),
+        ...(row.packLabel ? { Confezione: row.packLabel } : {}),
+      },
       imageUrl: row.imageUrl,
       imageGalleryUrls: gallery.length ? [...gallery] : undefined,
       price: row.priceImponible,
       description: row.description,
+      ...(row.gimaSku
+        ? {
+            brochureUrl: `https://www.gimaitaly.com/Catalogo/PrintDataSheet?sku=${row.gimaSku}`,
+            brochureLinkLabel: 'Scheda Tecnica',
+          }
+        : {}),
+      ...(row.gimaSku && row.downloadId
+        ? {
+            catalogPagePdfUrl: `https://www.gimaitaly.com/Download/${row.downloadId}/${row.gimaSku}`,
+            catalogPagePdfLabel: 'Manuale / Documento PDF',
+          }
+        : {}),
     }
   })
 }

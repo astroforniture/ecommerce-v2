@@ -818,19 +818,19 @@ const GIMA_CATALOG_OVERRIDES: readonly GimaCatalogOverride[] = [
   {
     gimaSku: '30586',
     name: 'DISPOSITIVO CRIOCHIRURGICO CRYOMEGA con cartuccia 16 g',
-    price: 290,
+    price: 240,
     features: {
       Modello: 'CRYOMEGA',
       Cartuccia: '16 g',
       Tipo: 'Dispositivo criochirurgico',
     },
-    imageUrl: 'https://www.gimaitaly.com/images/prodotti/medium/30586.jpg',
-    galleryUrls: ['https://www.gimaitaly.com/images/prodotti/medium/30586_b.jpg'],
+    imageUrl: '/images/gima/big-30586.jpg',
+    galleryUrls: ['/images/gima/big-30586_a.jpg', '/images/gima/big-30586_b.jpg'],
     description:
-      'Dispositivo criochirurgico CRYOMEGA con cartuccia 16 g. Codice GIMA 30586. Prezzo unitario imponibile IVA esclusa.\n\n' +
+      'Dispositivo criochirurgico CRYOMEGA con cartuccia 16 g. Codice GIMA 30586. Prezzo 240,00 € al pezzo, imponibile IVA esclusa.\n\n' +
       'Linea: Strumentario e chirurgia › Strumenti.',
     downloadId: '158707',
-    quantityPriceTiers: [{ minQuantity: 1, unitPrice: 290 }],
+    quantityPriceTiers: [{ minQuantity: 1, unitPrice: 240 }],
     showQuantityDiscountTable: true,
   },
   {
@@ -2093,22 +2093,22 @@ const GIMA_CATALOG_OVERRIDES: readonly GimaCatalogOverride[] = [
   {
     gimaSku: '26698',
     name: 'BISTURI RETTO - 13 cm',
-    price: 8.5,
+    price: 2.5,
     features: { Tipo: 'Bisturi retto', Lunghezza: '13 cm' },
-    imageUrl: '/images/gima/26703.jpg',
+    imageUrl: '/images/gima/big-26703.jpg',
     description:
       'Bisturi retto 13 cm. Codice GIMA 26698. ' +
-      'Prezzo 8,50 € al pezzo, imponibile IVA esclusa. ' +
-      'Sconto quantità: 10% da 50 a 99 pezzi (7,65 €), 15% da 100 a 199 pezzi (7,23 €), ' +
-      '20% da 200 a 499 pezzi (6,80 €), 30% da 500 pezzi (5,95 €). ' +
+      'Prezzo 2,50 € al pezzo, imponibile IVA esclusa. ' +
+      'Sconto quantità: 10% da 50 a 99 pezzi (2,25 €), 15% da 100 a 199 pezzi (2,13 €), ' +
+      '20% da 200 a 499 pezzi (2,00 €), 30% da 500 pezzi (1,75 €). ' +
       'GIMA non pubblica un JPEG per lo SKU 26698: in catalogo resta la foto dello strumento (file 26703).',
     downloadId: '158344',
     quantityPriceTiers: [
-      { minQuantity: 1, unitPrice: 8.5 },
-      { minQuantity: 50, unitPrice: 7.65 },
-      { minQuantity: 100, unitPrice: 7.23 },
-      { minQuantity: 200, unitPrice: 6.8 },
-      { minQuantity: 500, unitPrice: 5.95 },
+      { minQuantity: 1, unitPrice: 2.5 },
+      { minQuantity: 50, unitPrice: 2.25 },
+      { minQuantity: 100, unitPrice: 2.13 },
+      { minQuantity: 200, unitPrice: 2 },
+      { minQuantity: 500, unitPrice: 1.75 },
     ],
     showQuantityDiscountTable: true,
   },

@@ -334,14 +334,14 @@ export const ASTRO_MEDICAL_STATIC_CATALOG_SEED: readonly MedicalProduct[] = [
     name: 'BISTURI RETTO - 13 cm',
     fullDescription:
       'Bisturi retto 13 cm. Codice GIMA 26698. ' +
-      'Prezzo 8,50 € al pezzo, imponibile IVA esclusa. ' +
-      'Sconto quantità: 10% da 50 a 99 pezzi (7,65 €), 15% da 100 a 199 pezzi (7,23 €), ' +
-      '20% da 200 a 499 pezzi (6,80 €), 30% da 500 pezzi (5,95 €). ' +
+      'Prezzo 2,50 € al pezzo, imponibile IVA esclusa. ' +
+      'Sconto quantità: 10% da 50 a 99 pezzi (2,25 €), 15% da 100 a 199 pezzi (2,13 €), ' +
+      '20% da 200 a 499 pezzi (2,00 €), 30% da 500 pezzi (1,75 €). ' +
       'GIMA non pubblica un JPEG per lo SKU 26698: in catalogo resta la foto dello strumento (file 26703).',
-    price: 8.5,
+    price: 2.5,
     categoryPath: [macroLabelFromId('strumentario'), 'Strumentario'],
     macroId: 'strumentario',
-    imageUrl: '/images/gima/26703.jpg',
+    imageUrl: '/images/gima/big-26703.jpg',
     gimaSku: '26698',
   },
   {
@@ -979,11 +979,11 @@ export const ASTRO_MEDICAL_STATIC_CATALOG_SEED: readonly MedicalProduct[] = [
     sku: 'AMS-0074',
     name: 'DISPOSITIVO CRIOCHIRURGICO CRYOMEGA con cartuccia 16 g',
     fullDescription:
-      'Dispositivo criochirurgico CRYOMEGA con cartuccia 16 g. Codice GIMA 30586. Prezzo unitario imponibile IVA esclusa.',
-    price: 290,
+      'Dispositivo criochirurgico CRYOMEGA con cartuccia 16 g. Codice GIMA 30586. Prezzo 240,00 € al pezzo, imponibile IVA esclusa.',
+    price: 240,
     categoryPath: [macroLabelFromId('strumentario'), 'Strumenti'],
     macroId: 'strumentario',
-    imageUrl: 'https://www.gimaitaly.com/images/prodotti/medium/30586.jpg',
+    imageUrl: '/images/gima/big-30586.jpg',
     gimaSku: '30586',
   },
   // ── Lenzuolini medici / monouso ────────────────────────────────────────────

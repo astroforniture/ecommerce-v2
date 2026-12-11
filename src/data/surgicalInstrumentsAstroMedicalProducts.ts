@@ -26,6 +26,9 @@ type SurgRow = {
   subcategory?: string
   galleryUrls?: readonly string[]
   quantityPriceTiers?: readonly QuantityPriceTier[]
+  packLabel?: string
+  gimaSku?: string
+  downloadId?: string
   /** Quando più articoli condividono lo stesso JPG GIMA (es. teli 26495-97). */
   officeIdOverride?: string
 }
@@ -235,23 +238,27 @@ const SURG_CATALOG: readonly SurgRow[] = [
     slug: 'gima-39122',
     name: 'FORBICI MAYO AESCULAP BC584R — 16,5 cm — GIMA 39122',
     brand: 'Aesculap',
-    priceImponible: 77,
-    imageUrl: gimaMedium('39122.jpg'),
+    priceImponible: 60,
+    gimaSku: '39122',
+    imageUrl: '/images/gima/big-39122.jpg',
+    galleryUrls: ['/images/gima/big-39122_a.jpg', '/images/gima/big-39122_b.jpg'],
     subcategory: 'Strumentario chirurgico',
     description:
-      'Forbici Mayo Aesculap, rette, punte smusse/smusse, 16,5 cm, codice BC584R. ' +
-      'Prezzo unitario imponibile IVA esclusa.',
+      'Forbici Mayo Aesculap, rette, punte smusse/smusse, 16,5 cm, codice BC584R. Codice GIMA 39122. ' +
+      'Prezzo 60,00 € al pezzo, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-39123',
     name: 'FORBICI MAYO DISSEZIONE AESCULAP BC587R — curve 16,5 cm — GIMA 39123',
     brand: 'Aesculap',
-    priceImponible: 78,
-    imageUrl: gimaMedium('39123.jpg'),
+    priceImponible: 70,
+    gimaSku: '39123',
+    imageUrl: '/images/gima/big-39123.jpg',
+    galleryUrls: ['/images/gima/big-39123_a.jpg', '/images/gima/big-39123_b.jpg'],
     subcategory: 'Strumentario chirurgico',
     description:
-      'Forbici Mayo da dissezione Aesculap, curve, punte smusse/smusse, 16,5 cm, codice BC587R. ' +
-      'Prezzo unitario imponibile IVA esclusa.',
+      'Forbici Mayo da dissezione Aesculap, curve, punte smusse/smusse, 16,5 cm, codice BC587R. Codice GIMA 39123. ' +
+      'Prezzo 70,00 € al pezzo, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-39130',
@@ -400,11 +407,26 @@ export function buildSurgicalInstrumentsAstroMedicalOfficeProducts(): OfficeProd
       producerCode: id,
       category: LINEA_ASTRO_MEDICAL_CATEGORY,
       subcategory: row.subcategory ?? 'Strumentario chirurgico',
-      mainFeatures: {},
+      mainFeatures: {
+        ...(row.gimaSku ? { 'Codice GIMA': row.gimaSku } : {}),
+        ...(row.packLabel ? { Confezione: row.packLabel } : {}),
+      },
       imageUrl: row.imageUrl,
       imageGalleryUrls: gallery.length ? [...gallery] : undefined,
       price: row.priceImponible,
       description: row.description,
+      ...(row.gimaSku
+        ? {
+            brochureUrl: `https://www.gimaitaly.com/Catalogo/PrintDataSheet?sku=${row.gimaSku}`,
+            brochureLinkLabel: 'Scheda Tecnica',
+          }
+        : {}),
+      ...(row.gimaSku && row.downloadId
+        ? {
+            catalogPagePdfUrl: `https://www.gimaitaly.com/Download/${row.downloadId}/${row.gimaSku}`,
+            catalogPagePdfLabel: 'Manuale / Documento PDF',
+          }
+        : {}),
       ...(row.quantityPriceTiers?.length
         ? {
             quantityPriceTiers: row.quantityPriceTiers.map((t) => ({ ...t })),

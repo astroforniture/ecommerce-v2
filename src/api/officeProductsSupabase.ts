@@ -75,6 +75,14 @@ export const OFFICE_CATALOG_DATA_REVISION = 325
 const SUPPRESSED_PRODUCTS_BY_ID = new Set([
   '55acce14-88cd-4b12-807d-cd2753894639', // Starbox dorso 5 cm arancio (rimozione richiesta)
   '5e783362-fb42-4415-9481-c973388aaafb', // Starbox dorso 5 cm lilla (rimozione richiesta)
+  'gima-22297',
+  'gima-22299',
+  'gima-22304',
+  'gima-22305',
+  '22297',
+  '22299',
+  '22304',
+  '22305',
 ])
 
 const SHOP_PRODUCTS_TABLE = 'products' as const
@@ -2094,8 +2102,10 @@ function isRemovedOlivettiCalculator(name: string, sku?: string | null): boolean
 
 function isSuppressedCatalogProduct(p: OfficeProduct): boolean {
   const id = String(p.id ?? '').trim().toLowerCase()
+  const sku = String(p.producerCode ?? '').trim().toLowerCase()
   return (
     SUPPRESSED_PRODUCTS_BY_ID.has(id) ||
+    SUPPRESSED_PRODUCTS_BY_ID.has(sku) ||
     isHiddenFromCustomerCatalog({
       id: p.id,
       sku: p.producerCode,
@@ -2111,9 +2121,11 @@ function isSuppressedCatalogProduct(p: OfficeProduct): boolean {
 
 function isSuppressedShopRow(row: OfficeProductRow): boolean {
   const id = String(row.id ?? '').trim().toLowerCase()
+  const sku = String(row.sku ?? '').trim().toLowerCase()
   const name = String(row.name ?? '')
   return (
     SUPPRESSED_PRODUCTS_BY_ID.has(id) ||
+    SUPPRESSED_PRODUCTS_BY_ID.has(sku) ||
     isHiddenFromCustomerCatalog({
       id: row.id,
       sku: row.sku,
@@ -3984,21 +3996,41 @@ export async function fetchOfficeProductByIdentifier(
   if (syntheticFallback) {
     const dbFeatures = product.mainFeatures ?? {}
     const synthFeatures = syntheticFallback.mainFeatures ?? {}
+    const preferGimaListino =
+      String(syntheticFallback.id ?? '').trim().toLowerCase().startsWith('gima-')
     product = {
       ...syntheticFallback,
       ...product,
-      imageUrl: product.imageUrl || syntheticFallback.imageUrl,
-      imageGalleryUrls: product.imageGalleryUrls?.length
-        ? product.imageGalleryUrls
-        : syntheticFallback.imageGalleryUrls,
-      brochureUrl: product.brochureUrl || syntheticFallback.brochureUrl,
-      catalogPagePdfUrl: product.catalogPagePdfUrl || syntheticFallback.catalogPagePdfUrl,
-      description: product.description || syntheticFallback.description,
+      imageUrl: preferGimaListino ? syntheticFallback.imageUrl || product.imageUrl : product.imageUrl || syntheticFallback.imageUrl,
+      imageGalleryUrls: preferGimaListino && syntheticFallback.imageGalleryUrls?.length
+        ? syntheticFallback.imageGalleryUrls
+        : product.imageGalleryUrls?.length
+          ? product.imageGalleryUrls
+          : syntheticFallback.imageGalleryUrls,
+      brochureUrl: preferGimaListino
+        ? syntheticFallback.brochureUrl || product.brochureUrl
+        : product.brochureUrl || syntheticFallback.brochureUrl,
+      catalogPagePdfUrl: preferGimaListino
+        ? syntheticFallback.catalogPagePdfUrl || product.catalogPagePdfUrl
+        : product.catalogPagePdfUrl || syntheticFallback.catalogPagePdfUrl,
+      description: preferGimaListino
+        ? syntheticFallback.description || product.description
+        : product.description || syntheticFallback.description,
+      price: preferGimaListino ? syntheticFallback.price : product.price,
+      quantityPriceTiers: preferGimaListino && syntheticFallback.quantityPriceTiers?.length
+        ? syntheticFallback.quantityPriceTiers
+        : product.quantityPriceTiers,
+      brochureLinkLabel: preferGimaListino
+        ? syntheticFallback.brochureLinkLabel || product.brochureLinkLabel
+        : product.brochureLinkLabel || syntheticFallback.brochureLinkLabel,
+      catalogPagePdfLabel: preferGimaListino
+        ? syntheticFallback.catalogPagePdfLabel || product.catalogPagePdfLabel
+        : product.catalogPagePdfLabel || syntheticFallback.catalogPagePdfLabel,
       subtitle: product.subtitle || syntheticFallback.subtitle,
       faq: product.faq?.length ? product.faq : syntheticFallback.faq,
-      // Se il DB non ha specifiche, mantieni quelle del catalogo FE (es. plastificatrici).
-      mainFeatures:
-        Object.keys(dbFeatures).length > 0
+      mainFeatures: preferGimaListino
+        ? { ...dbFeatures, ...synthFeatures }
+        : Object.keys(dbFeatures).length > 0
           ? { ...synthFeatures, ...dbFeatures }
           : synthFeatures,
       format: product.format || syntheticFallback.format,
