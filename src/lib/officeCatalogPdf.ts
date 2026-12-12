@@ -135,11 +135,11 @@ const ASSET = {
   logo: '/images/catalog/logo-astro-forniture.png',
 } as const
 
-/** Prodotti da pagina 4: griglia 2×2 ariosa. */
+/** Prodotti da pagina 4: 8 schede, 2 colonne × 4 righe. */
 const COLS = 2
-const ROWS = 2
+const ROWS = 4
 const PRODUCTS_PER_PAGE = COLS * ROWS
-const DESC_MAX_CHARS = 180
+const DESC_MAX_CHARS = 140
 const SITE_URL_DISPLAY = 'www.asforniture.it'
 const SITE_URL_HREF = 'https://www.asforniture.it'
 
@@ -424,12 +424,12 @@ function formatQuantityDiscountsNoPrice(p: OfficeProduct): string {
   const parts = tiers.map((t) => {
     if (base && base > 0 && t.unitPrice < base) {
       const pct = Math.round((1 - t.unitPrice / base) * 100)
-      if (pct > 0) return `da ${t.minQuantity} pz −${pct}%`
+      if (pct > 0) return `da ${t.minQuantity} pz -${pct}%`
     }
     return `da ${t.minQuantity} pz`
   })
 
-  return `Sconti q.tà: ${parts.join('; ')}`
+  return `Sconti q.ta: ${parts.join('; ')}`
 }
 
 function resolveProductImageUrl(p: OfficeProduct): string {
@@ -1006,68 +1006,75 @@ function drawProductCard(
 ) {
   doc.setDrawColor(226, 232, 240)
   doc.setFillColor(255, 255, 255)
-  doc.roundedRect(x, y, w, h, 2, 2, 'FD')
+  doc.roundedRect(x, y, w, h, 1.5, 1.5, 'FD')
 
-  const pad = 3
-  const textX = x + pad
-  const textW = w - pad * 2
-  let ty = y + pad + 4
+  const pad = 2.2
+  let textX = x + pad
+  let textW = w - pad * 2
+  const textTop = y + pad + 3.1
+  const textBottom = y + h - pad - 0.4
 
-  // Solo se l'immagine è caricata: niente riquadro vuoto/rotto
+  // Immagine a sinistra, testo a destra: le schede basse restano leggibili.
   if (imgData) {
-    const imgBox = Math.min(w - pad * 2, 38)
-    const imgX = x + (w - imgBox) / 2
-    const imgY = y + pad
+    const imgBox = Math.min(22, Math.max(16, h - pad * 2))
+    const imgX = x + pad
+    const imgY = y + (h - imgBox) / 2
     try {
       doc.addImage(imgData, 'JPEG', imgX, imgY, imgBox, imgBox)
-      ty = imgY + imgBox + 5
+      textX = imgX + imgBox + 2.1
+      textW = Math.max(20, x + w - pad - textX)
     } catch {
-      // Ignora fallimenti di embedding: layout solo testo
-      ty = y + pad + 4
+      textX = x + pad
+      textW = w - pad * 2
     }
   }
 
   const sku = productSku(p)
-  if (sku) {
-    doc.setFont('helvetica', 'bold')
-    doc.setFontSize(7.5)
-    doc.setTextColor(200, 16, 46)
-    doc.text(`Cod. ${sku}`, textX, ty)
-    ty += 4
-  }
-
-  doc.setFont('helvetica', 'bold')
-  doc.setFontSize(8.5)
-  doc.setTextColor(15, 23, 42)
-  const nameLines = doc.splitTextToSize(p.name.trim(), textW) as string[]
-  const maxName = imgData ? 2 : 3
-  doc.text(nameLines.slice(0, maxName), textX, ty)
-  ty += Math.min(nameLines.length, maxName) * 3.5 + 1
-
   const description = briefDescription(p)
   const qty = formatQuantityDiscountsNoPrice(p)
   const qtyText = qty ? qty.toLocaleUpperCase('it-IT') : ''
+
   doc.setFont('helvetica', 'bold')
   doc.setFontSize(CARD_QTY_PT)
-  const qLines = qtyText
-    ? (doc.splitTextToSize(qtyText, textW) as string[])
-    : []
-  const qtyLineH = 4.6
-  const qtyBlock = qLines.length ? qLines.length * qtyLineH + 1.2 : 0
-  const textBottom = y + h - pad - 1
+  const qtyLineH = 4.15
+  const qLines = qtyText ? (doc.splitTextToSize(qtyText, textW) as string[]) : []
+  const qtyBlock = qLines.length * qtyLineH
 
-  if (description) {
+  let ty = textTop
+
+  if (sku) {
+    doc.setFont('helvetica', 'bold')
+    doc.setFontSize(7)
+    doc.setTextColor(200, 16, 46)
+    const skuLines = doc.splitTextToSize(`Cod. ${sku}`, textW) as string[]
+    const skuShow = skuLines.slice(0, Math.min(2, skuLines.length))
+    doc.text(skuShow, textX, ty)
+    ty += skuShow.length * 3.15 + 0.4
+  }
+
+  doc.setFont('helvetica', 'bold')
+  doc.setFontSize(8)
+  doc.setTextColor(15, 23, 42)
+  const nameLines = doc.splitTextToSize(p.name.trim(), textW) as string[]
+  const nameLineH = 3.2
+  const nameRoom = Math.max(0, textBottom - qtyBlock - 1.4 - ty)
+  const maxName = Math.min(2, nameLines.length, Math.max(0, Math.floor(nameRoom / nameLineH)))
+  if (maxName > 0) {
+    doc.text(nameLines.slice(0, maxName), textX, ty)
+    ty += maxName * nameLineH + 0.7
+  }
+
+  if (description && qtyBlock + 1.4 < textBottom - ty) {
     doc.setFont('helvetica', 'normal')
     doc.setFontSize(CARD_BODY_PT)
     doc.setTextColor(71, 85, 105)
     const descLines = doc.splitTextToSize(description, textW) as string[]
-    const descLineH = 3.1
-    const room = Math.max(0, textBottom - qtyBlock - ty)
-    const maxByRoom = Math.floor(room / descLineH)
-    const maxDesc = Math.min(imgData ? 3 : 5, descLines.length, maxByRoom)
+    const descLineH = 2.85
+    const room = Math.max(0, textBottom - qtyBlock - 1.2 - ty)
+    const maxDesc = Math.min(imgData ? 2 : 3, descLines.length, Math.floor(room / descLineH))
     if (maxDesc > 0) {
       doc.text(descLines.slice(0, maxDesc), textX, ty)
-      ty += maxDesc * descLineH + 1.5
+      ty += maxDesc * descLineH
     }
   }
 
@@ -1075,9 +1082,9 @@ function drawProductCard(
     doc.setFont('helvetica', 'bold')
     doc.setFontSize(CARD_QTY_PT)
     doc.setTextColor(200, 16, 46)
-    const blockH = qLines.length * qtyLineH
-    let qtyY = ty + 0.5
-    if (qtyY + blockH > textBottom) qtyY = Math.max(ty, textBottom - blockH)
+    let qtyY = ty + 1.3
+    const blockBottom = qtyY + (qLines.length - 1) * qtyLineH
+    if (blockBottom > textBottom) qtyY = Math.max(ty + 0.4, textBottom - (qLines.length - 1) * qtyLineH)
     doc.text(qLines, textX, qtyY)
   }
 }
@@ -1187,21 +1194,22 @@ export async function generateOfficeCatalogPdf(
     let contentTop = 22
     if (plan.showSectionHeader) {
       doc.setFillColor(15, 23, 42)
-      doc.roundedRect(m.left, contentTop, contentW, 12, 1.5, 1.5, 'F')
+      doc.roundedRect(m.left, contentTop, contentW, 8, 1.2, 1.2, 'F')
       doc.setFont('helvetica', 'bold')
-      doc.setFontSize(11)
+      doc.setFontSize(9)
       doc.setTextColor(255, 255, 255)
-      const title = plan.subcategory
+      const titleRaw = plan.subcategory
         ? `${plan.category}  ·  ${plan.subcategory}`
         : plan.category
-      doc.text(title, m.left + 3, contentTop + 7.5)
-      contentTop += 16
+      const title = (doc.splitTextToSize(titleRaw, contentW - 6) as string[])[0] ?? titleRaw
+      doc.text(title, m.left + 2.5, contentTop + 5.4)
+      contentTop += 10.5
     }
 
     const gridBottom = pageH - m.bottom - 2
     const gridH = gridBottom - contentTop
-    const gapX = 5
-    const gapY = 5
+    const gapX = 3.5
+    const gapY = 2.6
     const cardW = (contentW - gapX * (COLS - 1)) / COLS
     const cardH = (gridH - gapY * (ROWS - 1)) / ROWS
 
