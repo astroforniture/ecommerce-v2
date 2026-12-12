@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --night: #1a2332;
+  --night-soft: #243044;
+  --bordeaux: #7f2d14;
+  --bordeaux-deep: #5c1f0e;
+  --ink: #1c1917;
+  --muted: #57534e;
+  --paper: #f7f3ee;
+  --paper-deep: #ebe4da;
+  --gold: #b08d57;
+  --cream-line: rgba(127, 45, 20, 0.12);
+  --background: var(--paper);
+  --foreground: var(--ink);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(176, 141, 87, 0.12), transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, rgba(127, 45, 20, 0.08), transparent 50%),
+    linear-gradient(180deg, #faf7f2 0%, var(--paper) 40%, var(--paper-deep) 100%);
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.035;
+  background-image: url("/images/strumenti-artigiano.png");
+  background-size: 420px;
+  mix-blend-mode: multiply;
+}
+
+#__next,
+body > div {
+  position: relative;
+  z-index: 1;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
