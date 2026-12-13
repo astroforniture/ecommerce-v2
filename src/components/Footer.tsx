@@ -75,6 +75,15 @@ const Footer = () => {
       <div className="w-full border-t border-slate-200 px-4 py-8 text-slate-700 md:px-8">
         <div className="mx-auto grid max-w-7xl gap-8 sm:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-1.5 text-sm leading-relaxed md:text-left">
+            <Link to="/" className="mb-3 inline-flex" aria-label="Astro Forniture">
+              <img
+                src="/logo-astro-forniture.png"
+                alt="Astro Forniture"
+                className="h-12 w-auto object-contain sm:h-14"
+                loading="lazy"
+                decoding="async"
+              />
+            </Link>
             <p className="font-semibold text-slate-900">{COMPANY_TRADE_NAME}</p>
             <p>Astro Forniture di Borella Mario</p>
             <p>Sede: {COMPANY_ADDRESS_SHORT}</p>
