@@ -1,4 +1,4 @@
-import type { OfficeProduct } from '../types/officeProduct'
+import type { OfficeProduct, QuantityPriceTier } from '../types/officeProduct'
 import { gimaOfficeProductIdFromImageUrl } from '../lib/gimaImageStem'
 import { LINEA_ASTRO_MEDICAL_CATEGORY } from './iHealthAstroMedicalProducts'
 
@@ -22,6 +22,10 @@ type WellRow = {
   imageUrl: string
   description: string
   subcategory: string
+  galleryUrls?: readonly string[]
+  quantityPriceTiers?: readonly QuantityPriceTier[]
+  gimaSku?: string
+  downloadId?: string
 }
 
 const P = WELLNESS_BAGS_SCALES_OFFICE_ID_PREFIX
@@ -348,12 +352,26 @@ const WELLNESS_CATALOG: readonly WellRow[] = [
     slug: 'gima-27094',
     name: 'BILANCIA BODY FAT GIMAFIT con app Bluetooth — GIMA 27094',
     brand: 'Gima',
-    priceImponible: 42,
-    imageUrl: gimaMedium('27094.jpg'),
+    priceImponible: 30,
+    gimaSku: '27094',
+    downloadId: '158466',
+    imageUrl: '/images/gima/big-27094.jpg',
+    galleryUrls: [
+      '/images/gima/big-27094_a.jpg',
+      '/images/gima/big-27094_b.jpg',
+      '/images/gima/big-27094_c.jpg',
+    ],
+    quantityPriceTiers: [
+      { minQuantity: 1, unitPrice: 30 },
+      { minQuantity: 50, unitPrice: 28.5 },
+      { minQuantity: 100, unitPrice: 27 },
+      { minQuantity: 200, unitPrice: 25.5 },
+    ],
     subcategory: SCALE_SUB,
     description:
-      'Bilancia GIMAFIT con app dedicata via Bluetooth; monitoraggio peso e metriche corporee. ' +
-      'Prezzo unitario imponibile IVA esclusa.',
+      'Bilancia GIMAFIT con app dedicata via Bluetooth, per il monitoraggio di peso e metriche corporee. Codice GIMA 27094. ' +
+      'Prezzo 30,00 € al pezzo, imponibile IVA esclusa. ' +
+      'Sconto quantità: 5% da 50 a 99 pezzi (28,50 €), 10% da 100 a 199 pezzi (27,00 €), 15% da 200 pezzi (25,50 €).',
   },
   {
     slug: 'gima-27089',
@@ -517,7 +535,9 @@ function wellRowForSlug(slug: string): WellRow {
 }
 
 function wellGimaIdForSlug(slug: string): string {
-  return gimaOfficeProductIdFromImageUrl(wellRowForSlug(slug).imageUrl) ?? `${P}${slug}`
+  const row = wellRowForSlug(slug)
+  if (row.slug.startsWith('gima-')) return row.slug
+  return gimaOfficeProductIdFromImageUrl(row.imageUrl) ?? `${P}${slug}`
 }
 
 export function wellnessBagsScalesCanonicalProductId(productId: string): string {
@@ -632,7 +652,14 @@ export function wellnessBagsScalesRelatedIdsForProductId(productId: string): str
 
 export function buildWellnessBagsScalesAstroMedicalOfficeProducts(): OfficeProduct[] {
   return WELLNESS_CATALOG.map((row) => {
-    const id = gimaOfficeProductIdFromImageUrl(row.imageUrl) ?? `${P}${row.slug}`
+    const id = row.slug.startsWith('gima-')
+      ? row.slug
+      : gimaOfficeProductIdFromImageUrl(row.imageUrl) ?? `${P}${row.slug}`
+    const gallery = (row.galleryUrls ?? [])
+      .map((url) => url.trim())
+      .filter((url) => url && url !== row.imageUrl)
+    const mainFeatures: Record<string, string> = {}
+    if (row.gimaSku) mainFeatures['Codice GIMA'] = row.gimaSku
     return {
       id,
       name: row.name,
@@ -640,10 +667,29 @@ export function buildWellnessBagsScalesAstroMedicalOfficeProducts(): OfficeProdu
       producerCode: id,
       category: LINEA_ASTRO_MEDICAL_CATEGORY,
       subcategory: row.subcategory,
-      mainFeatures: {},
+      mainFeatures,
       imageUrl: row.imageUrl,
+      imageGalleryUrls: gallery.length ? [...gallery] : undefined,
       price: row.priceImponible,
       description: row.description,
+      ...(row.gimaSku
+        ? {
+            brochureUrl: `https://www.gimaitaly.com/Catalogo/PrintDataSheet?sku=${row.gimaSku}`,
+            brochureLinkLabel: 'Scheda Tecnica',
+          }
+        : {}),
+      ...(row.gimaSku && row.downloadId
+        ? {
+            catalogPagePdfUrl: `https://www.gimaitaly.com/Download/${row.downloadId}/${row.gimaSku}`,
+            catalogPagePdfLabel: 'Manuale / Documento PDF',
+          }
+        : {}),
+      ...(row.quantityPriceTiers?.length
+        ? {
+            quantityPriceTiers: row.quantityPriceTiers.map((tier) => ({ ...tier })),
+            showQuantityDiscountTable: true,
+          }
+        : {}),
     }
   })
 }

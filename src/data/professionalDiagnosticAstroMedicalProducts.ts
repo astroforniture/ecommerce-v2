@@ -89,16 +89,6 @@ const DIAG_CATALOG: readonly DiagRow[] = [
       'Verificare compatibilità con il proprio analizzatore. Prezzo unitario imponibile IVA esclusa.',
   },
   {
-    slug: 'colesterolo-analizzatore',
-    name: 'Analizzatore colesterolo professionale',
-    brand: 'Gima',
-    priceImponible: 240,
-    imageUrl: gimaMedium('27640.jpg'),
-    description:
-      'Analizzatore per dosaggi lipidici in punto di cura; richiede pannelli o test compatibili indicati dal produttore. ' +
-      'Prezzo unitario imponibile IVA esclusa.',
-  },
-  {
     slug: 'colesterolo-pannello-esteso',
     name: 'Pannello lipidico esteso (analizzatore colesterolo)',
     brand: 'Gima',
@@ -177,16 +167,6 @@ const DIAG_CATALOG: readonly DiagRow[] = [
     officeIdOverride: `${P}emoglobina-sistema`,
     description:
       'Dispositivo per determinazione emoglobina in campo o ambulatorio; modalità campione e accessori secondo scheda tecnica. ' +
-      'Prezzo unitario imponibile IVA esclusa.',
-  },
-  {
-    slug: 'immuno-analizzatore',
-    name: 'Analizzatore immunologico',
-    brand: 'Gima',
-    priceImponible: 1250,
-    imageUrl: gimaMedium('33200.jpg'),
-    description:
-      'Piattaforma immunologica per test in cassetta (marcatori infettivologici, cardiaci, vitamine, ecc.) secondo kit omologati. ' +
       'Prezzo unitario imponibile IVA esclusa.',
   },
   {
@@ -483,11 +463,19 @@ const DIAG_FINAL_CATALOG: readonly DiagRow[] = [
     slug: 'analizzatore-24600',
     name: 'ANALIZZATORE IMMUNOLOGICO DI FLUORESCENZA',
     brand: 'Gima',
-    priceImponible: 1000,
-    imageUrl: gimaMedium('24600.jpg'),
+    priceImponible: 900,
+    gimaSku: '24600',
+    downloadId: '158530',
+    officeIdOverride: 'gima-24600',
+    imageUrl: '/images/gima/big-24600.jpg',
+    galleryUrls: [
+      '/images/gima/big-24600_a.jpg',
+      '/images/gima/big-24600_b.jpg',
+      '/images/gima/big-24600_c.jpg',
+    ],
     description:
       'Analizzatore immunologico di fluorescenza (cod. GIMA 24600) per cassette dedicate (PCR, procalcitonina, D-dimero, Influenza A/B, RSV, vitamina D, ecc.). ' +
-      'Prezzo unitario imponibile IVA esclusa.',
+      'Prezzo 900,00 € al pezzo, imponibile IVA esclusa.',
   },
   {
     slug: 'cassette-24600-pcr',
@@ -1259,7 +1247,6 @@ const MISSION_ANALYZER = diagnosticGimaIdForSlug('mission-pt-inr')
 const MISSION_STR_STD = diagnosticGimaIdForSlug('mission-pt-strisce-standard')
 const MISSION_STR_PRO = diagnosticGimaIdForSlug('mission-pt-strisce-pro')
 const MISSION_PRINT = diagnosticGimaIdForSlug('mission-stampante')
-const CHOL_MAIN = diagnosticGimaIdForSlug('colesterolo-analizzatore')
 const CHOL_EXT = diagnosticGimaIdForSlug('colesterolo-pannello-esteso')
 const CHOL_BASE = diagnosticGimaIdForSlug('colesterolo-pannello-base')
 const CHOL_TOT = diagnosticGimaIdForSlug('colesterolo-test-totale')
@@ -1268,20 +1255,11 @@ const LACTATE_STR = diagnosticGimaIdForSlug('lactate-strisce')
 const HEMO_MAIN = diagnosticGimaIdForSlug('hemo-control')
 const HEMO_MICRO = diagnosticGimaIdForSlug('hemo-microcuvette')
 const HB_SYS = diagnosticGimaIdForSlug('emoglobina-sistema')
-const IMMUNO = diagnosticGimaIdForSlug('immuno-analizzatore')
 const CASSETTE_PCR = diagnosticGimaIdForSlug('cassette-pcr')
 const CASSETTE_TROP = diagnosticGimaIdForSlug('cassette-troponina')
 const CASSETTE_COVID = diagnosticGimaIdForSlug('cassette-covid')
 const CASSETTE_VITD = diagnosticGimaIdForSlug('cassette-vitamina-d')
 const CASSETTE_DD = diagnosticGimaIdForSlug('cassette-d-dimero')
-
-const CASSETTE_IDS = [
-  CASSETTE_PCR,
-  CASSETTE_TROP,
-  CASSETTE_COVID,
-  CASSETTE_VITD,
-  CASSETTE_DD,
-] as const
 
 /** Monitor GimaCare 24128 ↔ strisce dedicate. */
 const GIMACARE_MON = diagnosticGimaIdForSlug('gimacare-monitor-24128')
@@ -1400,21 +1378,19 @@ export function professionalDiagnosticRelatedIdsForProductId(productId: string):
     [MISSION_STR_STD]: [MISSION_ANALYZER, MISSION_STR_PRO, MISSION_PRINT],
     [MISSION_STR_PRO]: [MISSION_ANALYZER, MISSION_STR_STD, MISSION_PRINT],
     [MISSION_PRINT]: [MISSION_ANALYZER, MISSION_STR_STD, MISSION_STR_PRO],
-    [CHOL_MAIN]: [CHOL_EXT, CHOL_BASE, CHOL_TOT],
-    [CHOL_EXT]: [CHOL_MAIN, CHOL_BASE, CHOL_TOT],
-    [CHOL_BASE]: [CHOL_MAIN, CHOL_EXT, CHOL_TOT],
-    [CHOL_TOT]: [CHOL_MAIN, CHOL_EXT, CHOL_BASE],
+    [CHOL_EXT]: [CHOL_BASE, CHOL_TOT],
+    [CHOL_BASE]: [CHOL_EXT, CHOL_TOT],
+    [CHOL_TOT]: [CHOL_EXT, CHOL_BASE],
     [LACTATE_DEV]: [LACTATE_STR],
     [LACTATE_STR]: [LACTATE_DEV],
     [HEMO_MAIN]: [HEMO_MICRO],
     [HEMO_MICRO]: [HEMO_MAIN],
     [HB_SYS]: [HEMO_MAIN, HEMO_MICRO, MISSION_ANALYZER],
-    [IMMUNO]: [...CASSETTE_IDS],
-    [CASSETTE_PCR]: [IMMUNO, CASSETTE_TROP, CASSETTE_COVID],
-    [CASSETTE_TROP]: [IMMUNO, CASSETTE_PCR, CASSETTE_DD],
-    [CASSETTE_COVID]: [IMMUNO, CASSETTE_PCR, CASSETTE_VITD],
-    [CASSETTE_VITD]: [IMMUNO, CASSETTE_COVID, CASSETTE_DD],
-    [CASSETTE_DD]: [IMMUNO, CASSETTE_TROP, CASSETTE_VITD],
+    [CASSETTE_PCR]: [CASSETTE_TROP, CASSETTE_COVID],
+    [CASSETTE_TROP]: [CASSETTE_PCR, CASSETTE_DD],
+    [CASSETTE_COVID]: [CASSETTE_PCR, CASSETTE_VITD],
+    [CASSETTE_VITD]: [CASSETTE_COVID, CASSETTE_DD],
+    [CASSETTE_DD]: [CASSETTE_TROP, CASSETTE_VITD],
   }
 
   const related: Record<string, readonly string[]> = { ...base }

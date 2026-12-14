@@ -1586,11 +1586,17 @@ const GIMA_CATALOG_OVERRIDES: readonly GimaCatalogOverride[] = [
   {
     gimaSku: '24600',
     name: 'ANALIZZATORE IMMUNOLOGICO DI FLUORESCENZA',
-    price: 1000,
+    price: 900,
+    imageUrl: '/images/gima/big-24600.jpg',
+    galleryUrls: [
+      '/images/gima/big-24600_a.jpg',
+      '/images/gima/big-24600_b.jpg',
+      '/images/gima/big-24600_c.jpg',
+    ],
     description:
-      'Analizzatore immunologico di fluorescenza. Codice GIMA 24600. Prezzo 1.000,00 € imponibile IVA esclusa.',
+      'Analizzatore immunologico di fluorescenza. Codice GIMA 24600. Prezzo 900,00 € al pezzo, imponibile IVA esclusa.',
     downloadId: '158530',
-    quantityPriceTiers: [{ minQuantity: 1, unitPrice: 1000 }],
+    quantityPriceTiers: [{ minQuantity: 1, unitPrice: 900 }],
   },
   {
     gimaSku: '24050',

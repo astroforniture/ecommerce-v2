@@ -70,7 +70,7 @@ import { isHiddenFromCustomerCatalog, isSuppressedCatalogSku } from '../lib/supp
  * Aumenta dopo pulizie massicce su `public.products` (es. titoli): nuove `queryKey` in React Query
  * così il client non riusa dati serializzati vecchi con titoli obsoleti.
  */
-export const OFFICE_CATALOG_DATA_REVISION = 325
+export const OFFICE_CATALOG_DATA_REVISION = 326
 
 const SUPPRESSED_PRODUCTS_BY_ID = new Set([
   '55acce14-88cd-4b12-807d-cd2753894639', // Starbox dorso 5 cm arancio (rimozione richiesta)
@@ -83,6 +83,12 @@ const SUPPRESSED_PRODUCTS_BY_ID = new Set([
   '22299',
   '22304',
   '22305',
+  'gima-27640',
+  '27640',
+  'gima-33200',
+  '33200',
+  'af-diag-colesterolo-analizzatore',
+  'af-diag-immuno-analizzatore',
 ])
 
 const SHOP_PRODUCTS_TABLE = 'products' as const
@@ -2100,6 +2106,11 @@ function isRemovedOlivettiCalculator(name: string, sku?: string | null): boolean
   return n.includes('logos 904t') || n.includes('summa 303')
 }
 
+function isRemovedMedicalAnalyzer(name: string | null | undefined): boolean {
+  const n = String(name ?? '').trim().toLowerCase()
+  return n === 'analizzatore colesterolo professionale' || n === 'analizzatore immunologico'
+}
+
 function isSuppressedCatalogProduct(p: OfficeProduct): boolean {
   const id = String(p.id ?? '').trim().toLowerCase()
   const sku = String(p.producerCode ?? '').trim().toLowerCase()
@@ -2115,7 +2126,8 @@ function isSuppressedCatalogProduct(p: OfficeProduct): boolean {
     isRemovedOlivettiCalculator(p.name, p.producerCode ?? p.id) ||
     isRemovedEuroboxSingletonName(p.name) ||
     isRemovedStarboxArancioDorso5(p.name) ||
-    isRemovedStarboxLillaDorso5(p.name)
+    isRemovedStarboxLillaDorso5(p.name) ||
+    isRemovedMedicalAnalyzer(p.name)
   )
 }
 
@@ -2135,7 +2147,8 @@ function isSuppressedShopRow(row: OfficeProductRow): boolean {
     row.is_catalog_visible === false ||
     isRemovedOlivettiCalculator(name, row.sku ?? id) ||
     isRemovedStarboxArancioDorso5(name) ||
-    isRemovedStarboxLillaDorso5(name)
+    isRemovedStarboxLillaDorso5(name) ||
+    isRemovedMedicalAnalyzer(name)
   )
 }
 

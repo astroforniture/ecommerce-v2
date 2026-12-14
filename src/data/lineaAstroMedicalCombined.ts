@@ -59,7 +59,9 @@ export function mergeLineaAstroMedicalCatalog(remoteNormalized: OfficeProduct[])
       nameKey.includes('gima 22297') ||
       nameKey.includes('gima 22299') ||
       nameKey.includes('gima 22304') ||
-      nameKey.includes('gima 22305')
+      nameKey.includes('gima 22305') ||
+      nameKey === 'analizzatore colesterolo professionale' ||
+      nameKey === 'analizzatore immunologico'
     ) {
       continue
     }
@@ -72,7 +74,13 @@ export function mergeLineaAstroMedicalCatalog(remoteNormalized: OfficeProduct[])
       skuKey === '22297' ||
       skuKey === '22299' ||
       skuKey === '22304' ||
-      skuKey === '22305'
+      skuKey === '22305' ||
+      skuKey === 'gima-27640' ||
+      skuKey === '27640' ||
+      skuKey === 'gima-33200' ||
+      skuKey === '33200' ||
+      skuKey === 'af-diag-colesterolo-analizzatore' ||
+      skuKey === 'af-diag-immuno-analizzatore'
     ) {
       continue
     }

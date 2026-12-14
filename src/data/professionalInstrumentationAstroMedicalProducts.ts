@@ -1,4 +1,4 @@
-import type { OfficeProduct } from '../types/officeProduct'
+import type { OfficeProduct, QuantityPriceTier } from '../types/officeProduct'
 import { gimaOfficeProductIdFromImageUrl } from '../lib/gimaImageStem'
 import { LINEA_ASTRO_MEDICAL_CATEGORY } from './iHealthAstroMedicalProducts'
 
@@ -28,6 +28,9 @@ type ProRow = {
   brochureLinkLabel?: string
   catalogPagePdfUrl?: string
   catalogPagePdfLabel?: string
+  galleryUrls?: readonly string[]
+  quantityPriceTiers?: readonly QuantityPriceTier[]
+  gimaSku?: string
 }
 
 const P = PRO_INSTR_OFFICE_ID_PREFIX
@@ -47,11 +50,25 @@ const PRO_INSTR_CATALOG: readonly ProRow[] = [
     slug: 'gima-27240',
     name: 'BILANCIA BIG DIAL GIMA DIGITALE — GIMA 27240',
     brand: 'Gima',
-    priceImponible: 75,
-    imageUrl: gimaMedium('27240.jpg'),
+    priceImponible: 65,
+    gimaSku: '27240',
+    imageUrl: '/images/gima/big-27240.jpg',
+    galleryUrls: ['/images/gima/big-27240_a.jpg'],
+    brochureUrl: 'https://www.gimaitaly.com/Catalogo/PrintDataSheet?sku=27240',
+    brochureLinkLabel: 'Scheda Tecnica',
+    catalogPagePdfUrl: 'https://www.gimaitaly.com/Download/158782/27240',
+    catalogPagePdfLabel: 'Manuale / Documento PDF',
+    quantityPriceTiers: [
+      { minQuantity: 1, unitPrice: 65 },
+      { minQuantity: 10, unitPrice: 58.5 },
+      { minQuantity: 20, unitPrice: 52 },
+      { minQuantity: 100, unitPrice: 48.75 },
+    ],
     subcategory: SCALE_SUB,
     description:
-      'Bilancia Gima digitale ampio display; uso ambulatorio e studio medico. Prezzo unitario imponibile IVA esclusa.',
+      'Bilancia Gima digitale ampio display, per uso ambulatorio e studio medico. Codice GIMA 27240. ' +
+      'Prezzo 65,00 € al pezzo, imponibile IVA esclusa. ' +
+      'Sconto quantità: 10% da 10 a 19 pezzi (58,50 €), 20% da 20 a 99 pezzi (52,00 €), 25% da 100 pezzi (48,75 €).',
   },
   {
     slug: 'gima-27241',
@@ -149,12 +166,23 @@ const PRO_INSTR_CATALOG: readonly ProRow[] = [
     slug: 'gima-25015',
     name: 'ANALIZZATORE DI COMPOSIZIONE CORPOREA WUNDER WBA300 CON STAMPANTE — Classe III — GIMA 25015',
     brand: 'Gima',
-    priceImponible: 2115,
-    imageUrl: gimaMedium('25015.jpg'),
+    priceImponible: 1650,
+    gimaSku: '25015',
+    imageUrl: '/images/gima/big-25015.jpg',
+    galleryUrls: [
+      '/images/gima/big-25015_a.jpg',
+      '/images/gima/big-25015_b.jpg',
+      '/images/gima/big-25015_c.jpg',
+      '/images/gima/big-25015_d.jpg',
+    ],
+    brochureUrl: 'https://www.gimaitaly.com/Catalogo/PrintDataSheet?sku=25015',
+    brochureLinkLabel: 'Scheda Tecnica',
+    catalogPagePdfUrl: 'https://www.gimaitaly.com/Download/180350/25015',
+    catalogPagePdfLabel: 'Manuale / Documento PDF',
     subcategory: DIAG_SUB,
     description:
-      'Analizzatore composizione corporea Wunder WBA300 con stampante integrata, Classe III. ' +
-      'Abbinare elettrodi GIMA 27319. Prezzo unitario imponibile IVA esclusa.',
+      'Analizzatore composizione corporea Wunder WBA300 con stampante integrata, Classe III. Codice GIMA 25015. ' +
+      'Abbinare elettrodi GIMA 27319. Prezzo 1.650,00 € al pezzo, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-25020',
@@ -225,12 +253,17 @@ const PRO_INSTR_CATALOG: readonly ProRow[] = [
     slug: 'gima-27245',
     name: 'BARRE DI SOSTEGNO OBESI (set da 3) + SOSTEGNO INDICATORE — GIMA 27245',
     brand: 'Gima',
-    priceImponible: 1150,
-    imageUrl: gimaMedium('27245.jpg'),
+    priceImponible: 950,
+    gimaSku: '27245',
+    imageUrl: '/images/gima/big-27245.jpg',
+    brochureUrl: 'https://www.gimaitaly.com/Catalogo/PrintDataSheet?sku=27245',
+    brochureLinkLabel: 'Scheda Tecnica',
+    catalogPagePdfUrl: 'https://www.gimaitaly.com/Download/158726/27245',
+    catalogPagePdfLabel: 'Manuale / Documento PDF',
     subcategory: ANTHRO_SUB,
     description:
-      'Set da 3 barre di sostegno per pazienti obesi con supporto indicatore; accessorio bilance multifunzione. ' +
-      'Prezzo unitario imponibile IVA esclusa.',
+      'Set da 3 barre di sostegno per pazienti obesi, con supporto indicatore, accessorio per bilance multifunzione. ' +
+      'Codice GIMA 27245. Prezzo 950,00 € al set, imponibile IVA esclusa.',
   },
   {
     slug: 'gima-27319',
@@ -457,6 +490,7 @@ function proRowForSlug(slug: string): ProRow {
 
 function proGimaIdForSlug(slug: string): string {
   const row = proRowForSlug(slug)
+  if (row.slug.startsWith('gima-')) return row.officeIdOverride ?? row.slug
   return row.officeIdOverride ?? gimaOfficeProductIdFromImageUrl(row.imageUrl) ?? `${P}${slug}`
 }
 
@@ -569,10 +603,16 @@ export function professionalInstrumentationRelatedIdsForProductId(productId: str
 
 export function buildProfessionalInstrumentationAstroMedicalOfficeProducts(): OfficeProduct[] {
   return PRO_INSTR_CATALOG.map((row) => {
-    const id =
-      row.officeIdOverride ??
-      gimaOfficeProductIdFromImageUrl(row.imageUrl) ??
-      `${P}${row.slug}`
+    const id = row.slug.startsWith('gima-')
+      ? (row.officeIdOverride ?? row.slug)
+      : (row.officeIdOverride ??
+        gimaOfficeProductIdFromImageUrl(row.imageUrl) ??
+        `${P}${row.slug}`)
+    const gallery = (row.galleryUrls ?? [])
+      .map((url) => url.trim())
+      .filter((url) => url && url !== row.imageUrl)
+    const mainFeatures: Record<string, string> = {}
+    if (row.gimaSku) mainFeatures['Codice GIMA'] = row.gimaSku
     return {
       id,
       name: row.name,
@@ -580,14 +620,21 @@ export function buildProfessionalInstrumentationAstroMedicalOfficeProducts(): Of
       producerCode: id,
       category: LINEA_ASTRO_MEDICAL_CATEGORY,
       subcategory: row.subcategory,
-      mainFeatures: {},
+      mainFeatures,
       imageUrl: row.imageUrl,
+      imageGalleryUrls: gallery.length ? [...gallery] : undefined,
       price: row.priceImponible,
       description: row.description,
       ...(row.brochureUrl ? { brochureUrl: row.brochureUrl } : {}),
       ...(row.brochureLinkLabel ? { brochureLinkLabel: row.brochureLinkLabel } : {}),
       ...(row.catalogPagePdfUrl ? { catalogPagePdfUrl: row.catalogPagePdfUrl } : {}),
       ...(row.catalogPagePdfLabel ? { catalogPagePdfLabel: row.catalogPagePdfLabel } : {}),
+      ...(row.quantityPriceTiers?.length
+        ? {
+            quantityPriceTiers: row.quantityPriceTiers.map((tier) => ({ ...tier })),
+            showQuantityDiscountTable: true,
+          }
+        : {}),
     }
   })
 }
