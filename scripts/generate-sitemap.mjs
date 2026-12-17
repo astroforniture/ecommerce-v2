@@ -68,6 +68,7 @@ async function generate() {
     '/servizi/shopper-personalizzate',
     '/servizi/biglietti-da-visita',
     '/servizi/vetrofanie',
+    '/servizi/totem',
     '/privacy-policy',
     '/cookie-policy',
     '/termini-condizioni-vendita',

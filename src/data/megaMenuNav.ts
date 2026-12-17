@@ -413,6 +413,15 @@ export const MEGA_MENU_CATEGORIES: MegaMenuCategory[] = [
           'Volantini, pieghevoli e stampa personalizzata per promozioni, eventi e immagine coordinata.',
         preview: { kind: 'none' },
       },
+      {
+        id: 'pers-totem',
+        label: 'Totem',
+        href: '/servizi/totem',
+        coverImageUrl: '/images/totem-esempi-originali-1024x341.webp',
+        previewDescription:
+          'Valorizza prodotti, servizi e promozioni con il totem personalizzato.',
+        preview: { kind: 'none' },
+      },
     ],
   },
 ]

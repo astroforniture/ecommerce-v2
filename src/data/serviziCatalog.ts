@@ -12,6 +12,7 @@ export type ServizioSlug =
   | 'vetrofanie'
   | 'roll-up'
   | 'volantini'
+  | 'totem'
 
 export type ServizioPageContent = {
   slug: ServizioSlug
@@ -254,6 +255,23 @@ export const SERVIZI_PAGES: Record<ServizioSlug, ServizioPageContent> = {
     ctaLabel: 'Richiedi un preventivo personalizzato su WhatsApp',
     ctaHref: companyWhatsappHref(
       'Ciao, vorrei ricevere un preventivo personalizzato per dei Volantini',
+    ),
+    ctaPhoneDisplay: '375 6139937',
+  },
+  totem: {
+    slug: 'totem',
+    navLabel: 'Totem',
+    path: `${SERVIZI_BASE}/totem`,
+    eyebrow: 'Personalizzato',
+    h1: 'Totem',
+    subtitle: 'Valorizza prodotti, servizi e promozioni con il totem personalizzato.',
+    description:
+      'Le superfici stampabili offrono ampio spazio per immagini e informazioni, rendendo il tuo messaggio visibile da più angolazioni. Una soluzione versatile e d’impatto per negozi, fiere, eventi e spazi espositivi.',
+    heroImageUrl: '/images/totem-esempi-originali-1024x341.webp',
+    heroImageAlt: 'Esempi di totem personalizzati',
+    ctaLabel: 'Richiedi un preventivo personalizzato su WhatsApp',
+    ctaHref: companyWhatsappHref(
+      'Ciao, vorrei ricevere un preventivo personalizzato per un Totem',
     ),
     ctaPhoneDisplay: '375 6139937',
   },

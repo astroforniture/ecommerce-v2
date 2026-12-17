@@ -98,6 +98,7 @@ async function parseSitemapRoutes() {
       '/servizi/shopper-personalizzate',
       '/servizi/biglietti-da-visita',
       '/servizi/vetrofanie',
+      '/servizi/totem',
       '/servizi/rilegature',
       '/prodotti/macchine-per-ufficio',
     ]
