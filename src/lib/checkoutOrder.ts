@@ -178,24 +178,25 @@ function buildOrdersInsertPayload(input: CheckoutOrderInput): Record<string, unk
   return sanitizeOrderPayload(payload)
 }
 
+function uuidProductId(value: string | undefined): string | null {
+  const id = (value || '').trim()
+  return /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id) ? id : null
+}
+
 function buildOrderItemsPayload(orderId: string, items: CartItem[]) {
   return items.map((item) => {
     const unit = Number(
       effectiveUnitPrice(item.price, item.quantityPriceTiers, item.quantity).toFixed(2),
     )
-    const total = Number(
-      lineImponible(item.price, item.quantityPriceTiers, item.quantity).toFixed(2),
-    )
     return {
       order_id: orderId,
-      product_id: item.id,
+      product_id: uuidProductId(item.id),
       product_name: item.name,
       name: item.name,
       sku: item.sku,
       variant: item.variantLabel || null,
       quantity: item.quantity,
       price: unit,
-      total,
       unit_imponibile: unit,
       unit_price: unit,
       image_url: item.imageUrl || null,

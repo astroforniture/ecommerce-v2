@@ -9,6 +9,12 @@ function asString(value: unknown): string {
   return typeof value === 'string' ? value.trim() : ''
 }
 
+/** order_items.product_id è uuid con FK verso products: gli id catalogo testuali vanno salvati come null. */
+function uuidProductId(value: string | undefined): string | null {
+  const id = (value || '').trim()
+  return /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id) ? id : null
+}
+
 function asNumber(value: unknown): number {
   if (typeof value === 'number' && Number.isFinite(value)) return value
   if (typeof value === 'string') {
@@ -94,10 +100,9 @@ async function ensureOrderItems(
     variant: item.variant || null,
     quantity: item.quantity,
     price: item.unit_imponibile,
-    total: item.row_imponibile ?? item.unit_imponibile * item.quantity,
     unit_imponibile: item.unit_imponibile,
     unit_price: item.unit_imponibile,
-    product_id: item.id || null,
+    product_id: uuidProductId(item.id),
     image_url: item.imageUrl || null,
   }))
 

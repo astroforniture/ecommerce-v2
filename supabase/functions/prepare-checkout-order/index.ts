@@ -45,6 +45,12 @@ function extractMissingColumn(message: string): string | null {
   return match?.[1] ?? null
 }
 
+/** order_items.product_id è uuid con FK verso products: gli id catalogo testuali vanno salvati come null. */
+function uuidProductId(value: string | undefined): string | null {
+  const id = (value || '').trim()
+  return /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id) ? id : null
+}
+
 function sanitize(payload: Record<string, unknown>): Record<string, unknown> {
   return Object.fromEntries(
     Object.entries(payload).filter(([, v]) => {
@@ -151,10 +157,9 @@ async function ensureOrderItems(
     variant: item.variant || null,
     quantity: item.quantity,
     price: item.unit_imponibile,
-    total: item.row_imponibile,
     unit_imponibile: item.unit_imponibile,
     unit_price: item.unit_imponibile,
-    product_id: item.id || null,
+    product_id: uuidProductId(item.id),
     image_url: item.imageUrl || null,
   }))
 
