@@ -9,7 +9,7 @@ import { SICUREZZA_CATEGORY } from '../lib/officeCategories'
 
 /** Taglie standard abbigliamento da lavoro (default listing). */
 export const SICUREZZA_APPAREL_SIZES = ['S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL'] as const
-export type SicurezzaApparelSize = (typeof SICUREZZA_APPAREL_SIZES)[number] | 'XS'
+export type SicurezzaApparelSize = (typeof SICUREZZA_APPAREL_SIZES)[number] | 'XS' | '5XL'
 
 export type SicurezzaTechnicalDocument = {
   id: string
@@ -649,7 +649,7 @@ const APPAREL_SUBCATEGORIES = new Set([
   SICUREZZA_SUBCATEGORY_GIACCHE.toLowerCase(),
 ])
 
-const SIZE_LABEL_RE = /^(XS|S|M|L|XL|XXL|2XL|3XL|XXXL|4XL)$/i
+const SIZE_LABEL_RE = /^(XS|S|M|L|XL|XXL|2XL|3XL|XXXL|4XL|5XL|[3-7][0-9])$/i
 
 export function isSicurezzaApparelSizeLabel(label: string): boolean {
   return SIZE_LABEL_RE.test(label.trim())
@@ -706,12 +706,12 @@ export function extractApparelSizeFromProduct(
   }
   const fromFormat = String(product.format ?? '')
     .trim()
-    .match(/^(XS|S|M|L|XL|XXL|2XL|3XL|4XL)\b/i)
+    .match(/^(XS|S|M|L|XL|XXL|2XL|3XL|4XL|5XL|[3-7][0-9])\b/i)
   if (fromFormat) {
     return normalizeSize(fromFormat[1])
   }
   const fromName = String(product.name ?? '').match(
-    /\btaglia\s+(XS|S|M|L|XL|XXL|2XL|3XL|XXXL|4XL)\b/i,
+    /\btaglia\s+(XS|S|M|L|XL|XXL|2XL|3XL|XXXL|4XL|5XL|[3-7][0-9])\b/i,
   )
   if (fromName) {
     return normalizeSize(fromName[1])

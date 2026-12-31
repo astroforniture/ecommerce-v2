@@ -26,7 +26,8 @@ const SEO_PARAGRAPHS = [
     <strong>occhiali e visiere protettive</strong>,{' '}
     <strong>dispositivi di protezione per l&apos;udito</strong>,{' '}
     <strong>abbigliamento antinfortunistico</strong> (pantaloni, giacche e giubbotti ad alta
-    visibilità) e <strong>nastri per la segnaletica</strong>.
+    visibilità), <strong>scarpe antinfortunistiche</strong> e{' '}
+    <strong>nastri per la segnaletica</strong>.
   </>,
   <>
     Visita il nostro catalogo online e scegli i prodotti più adatti alla tua realtà aziendale. La

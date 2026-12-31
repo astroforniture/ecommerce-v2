@@ -9,6 +9,8 @@ export const SICUREZZA_SUBCATEGORY_GIUBBOTTI = 'Giubbotti' as const
 export const SICUREZZA_SUBCATEGORY_GIACCHE = 'Giacche' as const
 export const SICUREZZA_SUBCATEGORY_PROTEZIONE_UDITO =
   "Dispositivi di protezione per l'udito" as const
+export const SICUREZZA_SUBCATEGORY_SCARPE = 'Scarpe' as const
+export const SICUREZZA_SUBCATEGORY_CARRELLI_MANUALI = 'Carrelli manuali' as const
 
 export const SICUREZZA_SUBCATEGORIES = [
   SICUREZZA_SUBCATEGORY_NASTRI,
@@ -19,6 +21,8 @@ export const SICUREZZA_SUBCATEGORIES = [
   SICUREZZA_SUBCATEGORY_GIUBBOTTI,
   SICUREZZA_SUBCATEGORY_GIACCHE,
   SICUREZZA_SUBCATEGORY_PROTEZIONE_UDITO,
+  SICUREZZA_SUBCATEGORY_SCARPE,
+  SICUREZZA_SUBCATEGORY_CARRELLI_MANUALI,
 ] as const
 
 export type SicurezzaSubcategory = (typeof SICUREZZA_SUBCATEGORIES)[number]
@@ -38,6 +42,8 @@ export const SICUREZZA_SUBCATEGORY_COVER_IMAGE: Record<SicurezzaSubcategory, str
   [SICUREZZA_SUBCATEGORY_GIACCHE]: 'https://odmultimedia.eu/immagini/LD/104546.jpg?v=246',
   [SICUREZZA_SUBCATEGORY_PROTEZIONE_UDITO]:
     'https://odmultimedia.eu/immagini/LD/79840.jpg?v=246',
+  [SICUREZZA_SUBCATEGORY_SCARPE]: 'https://odmultimedia.eu/immagini/MD/101645.jpg',
+  [SICUREZZA_SUBCATEGORY_CARRELLI_MANUALI]: 'https://odmultimedia.eu/immagini/MD/105525.jpg',
 }
 
 export function sicurezzaCategoryHref(subcategory?: string): string {
