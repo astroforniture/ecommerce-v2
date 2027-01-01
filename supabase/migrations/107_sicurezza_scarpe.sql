@@ -1,4 +1,4 @@
--- Sicurezza ? sottocategoria Scarpe (25 calzature). Prezzi imponibili già maggiorati.
+-- Sicurezza / sottocategoria Scarpe (25 calzature). Prezzi imponibili giÃ  maggiorati.
 
 with parent as (
   select id from public.office_catalog_categories where slug = 'sicurezza'
@@ -31,7 +31,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       23.23::numeric,
       'https://odmultimedia.eu/immagini/MD/103518.jpg',
       null::jsonb,
-      $d$Zoccolo professionale antistatico (ESD), idrorepellente e antibatterico. Leggero e flessibile, è pensato per offrire comfort e sicurezza negli ambienti umidi. Pratico da igienizzare: lavabile in lavatrice a 30°C e sterilizzabile chimicamente o ai raggi UV. Certificazioni: CE, ASTM F2892:2018, EN ISO 20347:2022.$d$
+      $d$Zoccolo professionale antistatico (ESD), idrorepellente e antibatterico. Leggero e flessibile, Ã¨ pensato per offrire comfort e sicurezza negli ambienti umidi. Pratico da igienizzare: lavabile in lavatrice a 30Â°C e sterilizzabile chimicamente o ai raggi UV. Certificazioni: CE, ASTM F2892:2018, EN ISO 20347:2022.$d$
     ),
     (
       '104390',
@@ -40,7 +40,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       44.92::numeric,
       'https://odmultimedia.eu/immagini/MD/104390.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/104390_2.jpg"]}'::jsonb,
-      $d$Zoccolo ortopedico antistatico (ESD) progettato per il massimo comfort e supporto posturale. Dotato di plantare ortopedico estraibile antibatterico (Neskrid) e tomaia traspirante che regola umidità e temperatura mantenendo il piede fresco. Calzatura vegana, ideale per i settori medico, ristorazione e pulizie, con ottima tenuta su superfici asciutte e molto scivolose. Taglie: 35–47. Certificazioni: CE, ESD, ASTM F2892:2018, EN ISO. Prodotto su ordinazione non annullabile.$d$
+      $d$Zoccolo ortopedico antistatico (ESD) progettato per il massimo comfort e supporto posturale. Dotato di plantare ortopedico estraibile antibatterico (Neskrid) e tomaia traspirante che regola umiditÃ  e temperatura mantenendo il piede fresco. Calzatura vegana, ideale per i settori medico, ristorazione e pulizie, con ottima tenuta su superfici asciutte e molto scivolose. Taglie: 35â€“47. Certificazioni: CE, ESD, ASTM F2892:2018, EN ISO. Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '103336',
@@ -49,7 +49,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       45.97::numeric,
       'https://odmultimedia.eu/immagini/MD/103336.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/103336_2.jpg"]}'::jsonb,
-      $d$Sabot antinfortunistico in microfibra pensato per il settore agroalimentare, ho.re.ca. e produzione. Dotato di cinturino regolabile e removibile con chiusura a velcro (senza lacci), suola a doppia densità leggera e ad alta aderenza, puntale in acciaio inox e soletta estraibile lavabile. Superficie liscia per una pulizia quotidiana rapida. Peso: 485 g per scarpa. Taglie: 35–48. Protezione antistatica, urti e scivolamento. Certificazioni: CE, EN ISO 20345 (SB FO A E SR). Prodotto su ordinazione non annullabile.$d$
+      $d$Sabot antinfortunistico in microfibra pensato per il settore agroalimentare, ho.re.ca. e produzione. Dotato di cinturino regolabile e removibile con chiusura a velcro (senza lacci), suola a doppia densitÃ  leggera e ad alta aderenza, puntale in acciaio inox e soletta estraibile lavabile. Superficie liscia per una pulizia quotidiana rapida. Peso: 485 g per scarpa. Taglie: 35â€“48. Protezione antistatica, urti e scivolamento. Certificazioni: CE, EN ISO 20345 (SB FO A E SR). Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '104446',
@@ -58,7 +58,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       49.47::numeric,
       'https://odmultimedia.eu/immagini/MD/104446.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/104446_1.jpg","https://odmultimedia.eu/immagini/MD/104446_2.jpg"]}'::jsonb,
-      $d$Scarpa da lavoro bassa con tomaia traspirante e plantare estraibile, studiata per offrire leggerezza e praticità durante tutto il turno. Ideale per assemblaggio, logistica, settore medicale e ristorazione. Certificazioni: CE, EN ISO 20347:2022+A1:2024. Prodotto su ordinazione non annullabile.$d$
+      $d$Scarpa da lavoro bassa con tomaia traspirante e plantare estraibile, studiata per offrire leggerezza e praticitÃ  durante tutto il turno. Ideale per assemblaggio, logistica, settore medicale e ristorazione. Certificazioni: CE, EN ISO 20347:2022+A1:2024. Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '103736',
@@ -67,7 +67,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       37.38::numeric,
       'https://odmultimedia.eu/immagini/MD/103736.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/103736_2.jpg","https://odmultimedia.eu/immagini/MD/103736_1.jpg","https://odmultimedia.eu/immagini/MD/103736_3.jpg"]}'::jsonb,
-      $d$Sneaker da lavoro leggere e confortevoli, interamente metal free, con suola antiscivolo e plantare estraibile. Tomaia idrorepellente e fodera in mesh 3D traspirante; l’ampia calzata e l’assorbimento di energia nel tallone la rendono ideale per chi resta molte ore in piedi nei settori ristorazione, pulizie e medicale. Taglie: 35–47. Certificazioni: CE, ESD, ASTM F2892:2018, EN ISO 20347:2012. Prodotto su ordinazione non annullabile.$d$
+      $d$Sneaker da lavoro leggere e confortevoli, interamente metal free, con suola antiscivolo e plantare estraibile. Tomaia idrorepellente e fodera in mesh 3D traspirante; lâ€™ampia calzata e lâ€™assorbimento di energia nel tallone la rendono ideale per chi resta molte ore in piedi nei settori ristorazione, pulizie e medicale. Taglie: 35â€“47. Certificazioni: CE, ESD, ASTM F2892:2018, EN ISO 20347:2012. Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '103750',
@@ -76,7 +76,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       37.38::numeric,
       'https://odmultimedia.eu/immagini/MD/103750.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/103750_2.jpg","https://odmultimedia.eu/immagini/MD/103750_1.jpg"]}'::jsonb,
-      $d$Sneaker da lavoro leggere e confortevoli, interamente metal free, con suola antiscivolo e plantare estraibile. Tomaia idrorepellente e fodera in mesh 3D traspirante; l’ampia calzata e l’assorbimento di energia nel tallone la rendono ideale per chi resta molte ore in piedi nei settori ristorazione, pulizie e medicale. Taglie: 35–47. Certificazioni: CE, ESD, ASTM F2892:2018, EN ISO 20347:2012. Prodotto su ordinazione non annullabile.$d$
+      $d$Sneaker da lavoro leggere e confortevoli, interamente metal free, con suola antiscivolo e plantare estraibile. Tomaia idrorepellente e fodera in mesh 3D traspirante; lâ€™ampia calzata e lâ€™assorbimento di energia nel tallone la rendono ideale per chi resta molte ore in piedi nei settori ristorazione, pulizie e medicale. Taglie: 35â€“47. Certificazioni: CE, ESD, ASTM F2892:2018, EN ISO 20347:2012. Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '101695',
@@ -85,7 +85,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       39.73::numeric,
       'https://odmultimedia.eu/immagini/MD/101695.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/101695_1.jpg"]}'::jsonb,
-      $d$Scarpa professionale antistatica (ESD) con tomaia traspirante per regolare umidità e temperatura. Dotata di plantare antistatico rimovibile ad alto assorbimento urti su tallone e avampiede e suola in gomma con tecnologia Oxytraction, certificata antiscivolo SRC (SRA+SRB) anche su superfici bagnate in acciaio e ceramica. Certificazione CE.$d$
+      $d$Scarpa professionale antistatica (ESD) con tomaia traspirante per regolare umiditÃ  e temperatura. Dotata di plantare antistatico rimovibile ad alto assorbimento urti su tallone e avampiede e suola in gomma con tecnologia Oxytraction, certificata antiscivolo SRC (SRA+SRB) anche su superfici bagnate in acciaio e ceramica. Certificazione CE.$d$
     ),
     (
       '104077',
@@ -94,7 +94,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       46.05::numeric,
       'https://odmultimedia.eu/immagini/MD/104077.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/104077_1.jpg"]}'::jsonb,
-      $d$Scarpa da lavoro slip-on ultraleggera e metal free, con lacci elastici, tomaia traspirante e plantare estraibile. La suola esterna resiste al calore (HRO), agli oli e ai carburanti. Ideale per logistica, settore medico e ristorazione. Taglie: 35–48. Certificazioni: CE, ESD, HRO, ASTM F2892:2018, EN ISO 20347:2022+A1:2024. Prodotto su ordinazione non annullabile.$d$
+      $d$Scarpa da lavoro slip-on ultraleggera e metal free, con lacci elastici, tomaia traspirante e plantare estraibile. La suola esterna resiste al calore (HRO), agli oli e ai carburanti. Ideale per logistica, settore medico e ristorazione. Taglie: 35â€“48. Certificazioni: CE, ESD, HRO, ASTM F2892:2018, EN ISO 20347:2022+A1:2024. Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '97716',
@@ -103,7 +103,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       85.67::numeric,
       'https://odmultimedia.eu/immagini/MD/97716.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/97716_1.jpg"]}'::jsonb,
-      $d$Scarpa antinfortunistica estiva ultraleggera (classe S1PS FO SR ESD) con tomaia in nylon traspirante e protezione anti-abrasione in punta. Integra puntale AirToe® Aluminium, soletta antiperforazione leggera, sottopiede anatomico U-Power Original antibatterico, fodera traspirante WingTex e suola in mescola PU di nuova generazione antiscivolo, antiolio e antistatica. Ideale per magazzinieri, logistica, elettricisti, falegnami e artigiani.$d$
+      $d$Scarpa antinfortunistica estiva ultraleggera (classe S1PS FO SR ESD) con tomaia in nylon traspirante e protezione anti-abrasione in punta. Integra puntale AirToeÂ® Aluminium, soletta antiperforazione leggera, sottopiede anatomico U-Power Original antibatterico, fodera traspirante WingTex e suola in mescola PU di nuova generazione antiscivolo, antiolio e antistatica. Ideale per magazzinieri, logistica, elettricisti, falegnami e artigiani.$d$
     ),
     (
       '97705',
@@ -112,7 +112,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       85.67::numeric,
       'https://odmultimedia.eu/immagini/MD/97705.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/97705_1.jpg"]}'::jsonb,
-      $d$Scarpa antinfortunistica da donna ultraleggera (linea RedLeve, S1PS FO SR ESD) con tomaia in nylon ultra-traspirante, dettagli rosa e film anti-abrasione sulla punta. Dotata di puntale AirToe® Aluminium, sottopiede antiforo leggero, suola in PU di nuova generazione, soletta anatomica U-Power Original e fodera WingTex a tunnel d’aria. Ideale in ambienti asciutti per magazzino, logistica, elettricisti, falegnami e artigiani. Prodotto su ordinazione non annullabile.$d$
+      $d$Scarpa antinfortunistica da donna ultraleggera (linea RedLeve, S1PS FO SR ESD) con tomaia in nylon ultra-traspirante, dettagli rosa e film anti-abrasione sulla punta. Dotata di puntale AirToeÂ® Aluminium, sottopiede antiforo leggero, suola in PU di nuova generazione, soletta anatomica U-Power Original e fodera WingTex a tunnel dâ€™aria. Ideale in ambienti asciutti per magazzino, logistica, elettricisti, falegnami e artigiani. Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '89784',
@@ -121,7 +121,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       86.93::numeric,
       'https://odmultimedia.eu/immagini/MD/89784.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/89784_1.jpg"]}'::jsonb,
-      $d$Scarpa antinfortunistica bassa linea RedLion (art. RL20036 Point ESD) leggera e traspirante, con tomaia in nylon e pelle scamosciata. Puntale AirToe® Aluminium, antiperforazione tessile Save & Flex PLUS (no metal), fodera WingTex, coprisottopiede Memory in Elastopan di BASF e intersuola in PU espanso con sistema Infinergy®. Suola in PU compatto antiscivolo, antiolio, antiabrasione e antistatica. Calzata Natural Confort 11 Mondopoint. Taglie: 35–48. Certificazione: EN ISO 20345:2011 (S1P CI SRC). Prodotto su ordinazione non annullabile.$d$
+      $d$Scarpa antinfortunistica bassa linea RedLion (art. RL20036 Point ESD) leggera e traspirante, con tomaia in nylon e pelle scamosciata. Puntale AirToeÂ® Aluminium, antiperforazione tessile Save & Flex PLUS (no metal), fodera WingTex, coprisottopiede Memory in Elastopan di BASF e intersuola in PU espanso con sistema InfinergyÂ®. Suola in PU compatto antiscivolo, antiolio, antiabrasione e antistatica. Calzata Natural Confort 11 Mondopoint. Taglie: 35â€“48. Certificazione: EN ISO 20345:2011 (S1P CI SRC). Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '86447',
@@ -130,7 +130,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       83.33::numeric,
       'https://odmultimedia.eu/immagini/MD/86447.jpg',
       null::jsonb,
-      $d$Scarpa antinfortunistica bassa RedLion (art. RL20346 Summer ESD) super leggera e traspirante, con tomaia in AirNet® e pelle scamosciata morbida. Puntale AirToe® Aluminium, antiperforazione tessile Save & Flex PLUS, fodera WingTex, sottopiede Polysoft® antibatterico e intersuola PU espanso con tecnologia Infinergy®. Suola in PU compatto antiolio, antiscivolo, antiabrasione e antistatica. Calzata Natural Confort 11 Mondopoint. Taglie: 35–48. Certificazione: EN ISO 20345:2011 (S1P SRC).$d$
+      $d$Scarpa antinfortunistica bassa RedLion (art. RL20346 Summer ESD) super leggera e traspirante, con tomaia in AirNetÂ® e pelle scamosciata morbida. Puntale AirToeÂ® Aluminium, antiperforazione tessile Save & Flex PLUS, fodera WingTex, sottopiede PolysoftÂ® antibatterico e intersuola PU espanso con tecnologia InfinergyÂ®. Suola in PU compatto antiolio, antiscivolo, antiabrasione e antistatica. Calzata Natural Confort 11 Mondopoint. Taglie: 35â€“48. Certificazione: EN ISO 20345:2011 (S1P SRC).$d$
     ),
     (
       '86475',
@@ -139,7 +139,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       52.53::numeric,
       'https://odmultimedia.eu/immagini/MD/86475.jpg',
       null::jsonb,
-      $d$Scarpa antinfortunistica bassa totalmente metal free della linea Rock&Roll (art. RR20196 Brezza), con tomaia in morbida pelle scamosciata, aeratore laterale e inserti in mesh traspirante. Dotata di puntale AirToe Composite, soletta antiperforazione Save & Flex PLUS, fodera WingTex, coprisottopiede anatomico Action Dry e suola PU/PU antiabrasione, antiolio, antiscivolo e antistatica. Calzata Natural Confort 11 Mondopoint. Taglie: 35–48. Certificazione: EN ISO 20345:2011 (S1P SRC).$d$
+      $d$Scarpa antinfortunistica bassa totalmente metal free della linea Rock&Roll (art. RR20196 Brezza), con tomaia in morbida pelle scamosciata, aeratore laterale e inserti in mesh traspirante. Dotata di puntale AirToe Composite, soletta antiperforazione Save & Flex PLUS, fodera WingTex, coprisottopiede anatomico Action Dry e suola PU/PU antiabrasione, antiolio, antiscivolo e antistatica. Calzata Natural Confort 11 Mondopoint. Taglie: 35â€“48. Certificazione: EN ISO 20345:2011 (S1P SRC).$d$
     ),
     (
       '101654',
@@ -157,7 +157,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       86.93::numeric,
       'https://odmultimedia.eu/immagini/MD/89797.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/89797_1.jpg"]}'::jsonb,
-      $d$Scarpa antinfortunistica bassa linea RedLion (art. RL20386 Yellow ESD) leggera e traspirante, con tomaia in nylon e pelle scamosciata. Dotata di puntale AirToe® Aluminium, antiperforazione tessile Save & Flex PLUS (no metal), fodera WingTex, coprisottopiede Memory in Elastopan di BASF e intersuola PU espanso con tecnologia Infinergy®. Suola PU/PU antiscivolo, antiolio, antiabrasione e antistatica. Calzata Natural Confort 11 Mondopoint. Taglie: 35–48. Certificazione: EN ISO 20345:2011 (S1P SRC).$d$
+      $d$Scarpa antinfortunistica bassa linea RedLion (art. RL20386 Yellow ESD) leggera e traspirante, con tomaia in nylon e pelle scamosciata. Dotata di puntale AirToeÂ® Aluminium, antiperforazione tessile Save & Flex PLUS (no metal), fodera WingTex, coprisottopiede Memory in Elastopan di BASF e intersuola PU espanso con tecnologia InfinergyÂ®. Suola PU/PU antiscivolo, antiolio, antiabrasione e antistatica. Calzata Natural Confort 11 Mondopoint. Taglie: 35â€“48. Certificazione: EN ISO 20345:2011 (S1P SRC).$d$
     ),
     (
       '101639',
@@ -166,7 +166,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       101.13::numeric,
       'https://odmultimedia.eu/immagini/MD/101639.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/101639_1.jpg"]}'::jsonb,
-      $d$Scarpa antinfortunistica bassa e confortevole con tomaia in nylon traspirante e microfibra scamosciata, copripuntale di rinforzo in PU e fodera interna in morbida pelle di vitello bianca. Completa di puntale AirToe Aluminium, sistema antiperforazione tessile Save & Flex PLUS, suola antiscivolo e tecnologia Infinergy® che restituisce oltre il 55% di energia ad ogni passo. Certificazione: EN ISO 20345:2011. Prodotto su ordinazione non annullabile.$d$
+      $d$Scarpa antinfortunistica bassa e confortevole con tomaia in nylon traspirante e microfibra scamosciata, copripuntale di rinforzo in PU e fodera interna in morbida pelle di vitello bianca. Completa di puntale AirToe Aluminium, sistema antiperforazione tessile Save & Flex PLUS, suola antiscivolo e tecnologia InfinergyÂ® che restituisce oltre il 55% di energia ad ogni passo. Certificazione: EN ISO 20345:2011. Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '101624',
@@ -175,7 +175,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       55.54::numeric,
       'https://odmultimedia.eu/immagini/MD/101624.jpg',
       null::jsonb,
-      $d$Scarpa antinfortunistica unisex traspirante e metal free, con tomaia in pelle scamosciata forata e puntalino di rinforzo in poliuretano. Sistema antiperforazione Save & Flex PLUS, fodera a tunnel d’aria WingTex, sottopiede anatomico lavabile e antibatterico. Antiscivolo, antiabrasione, antiolio e antistatica. Ideale per artigiani, elettricisti, falegnami, logistica e industria meccanica. Certificazione: EN ISO 20345:2022. Prodotto su ordinazione non annullabile.$d$
+      $d$Scarpa antinfortunistica unisex traspirante e metal free, con tomaia in pelle scamosciata forata e puntalino di rinforzo in poliuretano. Sistema antiperforazione Save & Flex PLUS, fodera a tunnel dâ€™aria WingTex, sottopiede anatomico lavabile e antibatterico. Antiscivolo, antiabrasione, antiolio e antistatica. Ideale per artigiani, elettricisti, falegnami, logistica e industria meccanica. Certificazione: EN ISO 20345:2022. Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '104754',
@@ -193,7 +193,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       99.93::numeric,
       'https://odmultimedia.eu/immagini/MD/94182.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/94182_1.jpg"]}'::jsonb,
-      $d$Scarpa antinfortunistica bassa linea Red 360 (S1P SRC ESD) con tomaia in nylon traspirante e pelle scamosciata, collarino in fibra Lycra® e tallonetta anti-shock. Dotata di puntale AirToe Aluminium, antiperforazione Save & Flex PLUS, fodera WingTex, coprisottopiede WOW e intersuola PU/PU con tecnologia Infinergy®. Calzata Natural Confort 11 Mondopoint. Taglie: 35–48. Certificazione: EN ISO 20345:2011. Prodotto su ordinazione non annullabile.$d$
+      $d$Scarpa antinfortunistica bassa linea Red 360 (S1P SRC ESD) con tomaia in nylon traspirante e pelle scamosciata, collarino in fibra LycraÂ® e tallonetta anti-shock. Dotata di puntale AirToe Aluminium, antiperforazione Save & Flex PLUS, fodera WingTex, coprisottopiede WOW e intersuola PU/PU con tecnologia InfinergyÂ®. Calzata Natural Confort 11 Mondopoint. Taglie: 35â€“48. Certificazione: EN ISO 20345:2011. Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '90986',
@@ -202,7 +202,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       24.44::numeric,
       'https://odmultimedia.eu/immagini/MD/90986.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/90986_1.jpg"]}'::jsonb,
-      $d$Scarpa antinfortunistica con tomaia in pelle crosta pigmentata, fodera in poliammide mesh e soletta estraibile preformata in poliestere su EVA. Suola in PU a doppia densità antiscivolo, puntale resistente agli urti e protezione antistatica. Certificazioni: CE, EN ISO 20344:2011, EN ISO 20345:2011. Prodotto su ordinazione non annullabile.$d$
+      $d$Scarpa antinfortunistica con tomaia in pelle crosta pigmentata, fodera in poliammide mesh e soletta estraibile preformata in poliestere su EVA. Suola in PU a doppia densitÃ  antiscivolo, puntale resistente agli urti e protezione antistatica. Certificazioni: CE, EN ISO 20344:2011, EN ISO 20345:2011. Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '91521',
@@ -211,7 +211,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       38.44::numeric,
       'https://odmultimedia.eu/immagini/MD/91521.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/91521_1.jpg"]}'::jsonb,
-      $d$Scarpa antinfortunistica bassa con tomaia in pelle scamosciata perforata, fodera in poliammide assorbente e soletta estraibile (poliammide su EVA). Dotata di puntale di sicurezza in acciaio inox e suola iniettata in PU a doppia densità. Certificazioni: CE, EN ISO 20344:2011, EN ISO 20345:2011.$d$
+      $d$Scarpa antinfortunistica bassa con tomaia in pelle scamosciata perforata, fodera in poliammide assorbente e soletta estraibile (poliammide su EVA). Dotata di puntale di sicurezza in acciaio inox e suola iniettata in PU a doppia densitÃ . Certificazioni: CE, EN ISO 20344:2011, EN ISO 20345:2011.$d$
     ),
     (
       '103324',
@@ -220,7 +220,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       82.80::numeric,
       'https://odmultimedia.eu/immagini/MD/103324.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/103324_2.jpg","https://odmultimedia.eu/immagini/MD/103324_1.jpg","https://odmultimedia.eu/immagini/MD/103324_3.jpg"]}'::jsonb,
-      $d$Scarpa da lavoro robusta e totalmente metal free, ideale per condizioni impegnative. Tomaia in Putek Hexagon idrorepellente, traspirante e resistente all’abrasione. Puntale Fibertoe, sottopiede antiforo ultraleggero e suola in EVA/gomma nera ad elevato grip su superfici scivolose. Taglie: 35–48. Classe di protezione: S3S CI HI HRO FO SR (ESD). Certificazione: EN ISO 20345:2022+A1:2024.$d$
+      $d$Scarpa da lavoro robusta e totalmente metal free, ideale per condizioni impegnative. Tomaia in Putek Hexagon idrorepellente, traspirante e resistente allâ€™abrasione. Puntale Fibertoe, sottopiede antiforo ultraleggero e suola in EVA/gomma nera ad elevato grip su superfici scivolose. Taglie: 35â€“48. Classe di protezione: S3S CI HI HRO FO SR (ESD). Certificazione: EN ISO 20345:2022+A1:2024.$d$
     ),
     (
       '103849',
@@ -229,7 +229,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       82.80::numeric,
       'https://odmultimedia.eu/immagini/MD/103849.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/103849_2.jpg","https://odmultimedia.eu/immagini/MD/103849_1.jpg","https://odmultimedia.eu/immagini/MD/103849_4.jpg"]}'::jsonb,
-      $d$Scarpa da lavoro robusta e interamente metal free con tomaia in Putek Hexagon idrorepellente, traspirante e ad alta resistenza all’abrasione. Dotata di puntale Fibertoe e sottopiede antiforo ultraleggero per protezione e comfort prolungato. Taglie: 35–48. Classe di protezione: S3S CI HI HRO FO SR (ESD).$d$
+      $d$Scarpa da lavoro robusta e interamente metal free con tomaia in Putek Hexagon idrorepellente, traspirante e ad alta resistenza allâ€™abrasione. Dotata di puntale Fibertoe e sottopiede antiforo ultraleggero per protezione e comfort prolungato. Taglie: 35â€“48. Classe di protezione: S3S CI HI HRO FO SR (ESD).$d$
     ),
     (
       '104064',
@@ -238,7 +238,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       82.80::numeric,
       'https://odmultimedia.eu/immagini/MD/104064.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/104064_2.jpg","https://odmultimedia.eu/immagini/MD/104064_1.jpg"]}'::jsonb,
-      $d$Scarpa antinfortunistica totalmente metal free con tomaia in Putek Hexagon resistente all’abrasione e idrorepellente. Completa di puntale Fibertoe, sottopiede antiforo ultraleggero e suola stabile in EVA e gomma gialla. Taglie: 35–48. Classe di protezione: S3S HRO HI FO SR CI (ESD). Certificazione: EN ISO 20345:2022+A1:2024.$d$
+      $d$Scarpa antinfortunistica totalmente metal free con tomaia in Putek Hexagon resistente allâ€™abrasione e idrorepellente. Completa di puntale Fibertoe, sottopiede antiforo ultraleggero e suola stabile in EVA e gomma gialla. Taglie: 35â€“48. Classe di protezione: S3S HRO HI FO SR CI (ESD). Certificazione: EN ISO 20345:2022+A1:2024.$d$
     ),
     (
       '104528',
@@ -247,7 +247,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       81.37::numeric,
       'https://odmultimedia.eu/immagini/MD/104528.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/104528_1.jpg"]}'::jsonb,
-      $d$Scarpa antinfortunistica dal design ergonomico studiata per stabilità e comfort nella camminata. Dotata di assorbimento degli urti nel tallone, linguetta imbottita anti-pressione e suola a doppia densità. Protegge da urti, freddo, scivolamento e rischio antistatico. Certificazioni: CE, EN ISO 20345 (S3S CI WPA FO A E ESD SR — da confermare se S1PS o S3S).$d$
+      $d$Scarpa antinfortunistica dal design ergonomico studiata per stabilitÃ  e comfort nella camminata. Dotata di assorbimento degli urti nel tallone, linguetta imbottita anti-pressione e suola a doppia densitÃ . Protegge da urti, freddo, scivolamento e rischio antistatico. Certificazioni: CE, EN ISO 20345 (S3S CI WPA FO A E ESD SR â€” da confermare se S1PS o S3S).$d$
     )
 )
 insert into public.products (sku, name, price, image_url, brand, category, subcategory, description, variants, stock)

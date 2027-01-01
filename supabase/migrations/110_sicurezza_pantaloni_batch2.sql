@@ -1,4 +1,4 @@
--- Sicurezza / sottocategoria Pantaloni: secondo lotto (6 capi). Prezzi imponibili già maggiorati.
+-- Sicurezza / sottocategoria Pantaloni: secondo lotto (6 capi). Prezzi imponibili giÃ  maggiorati.
 
 with rows(sku, name, brand, price, image_url, color_name, variants, description) as (
   values
@@ -25,7 +25,7 @@ with rows(sku, name, brand, price, image_url, color_name, variants, description)
           {"label": "64", "sku": "105659-64"}
         ]
       }$j$::jsonb,
-      $d$Pantaloni da lavoro invernali foderati, realizzati in resistente tessuto poliestere/cotone con rinforzi in poliestere oxford antiabrasione per unire calore, durata e comfort. Dotati di piping riflettente per una migliore visibilità, mezza vita elasticizzata con elastico interno antiscivolo, tasche porta ginocchiere con apertura superiore, 6 ampie tasche (di cui due laterali, una cargo di facile accesso, due posteriori una aperta e una con pattina), tasca porta metro, tasca porta chiavi e aggancio porta martello. Lunghezza delle gambe estendibile (da 31" a 33"). Lavabili in lavatrice a 60°C. Taglie: 44–64. Prodotto su ordinazione non annullabile.$d$
+      $d$Pantaloni da lavoro invernali foderati, realizzati in resistente tessuto poliestere/cotone con rinforzi in poliestere oxford antiabrasione per unire calore, durata e comfort. Dotati di piping riflettente per una migliore visibilitÃ , mezza vita elasticizzata con elastico interno antiscivolo, tasche porta ginocchiere con apertura superiore, 6 ampie tasche (di cui due laterali, una cargo di facile accesso, due posteriori una aperta e una con pattina), tasca porta metro, tasca porta chiavi e aggancio porta martello. Lunghezza delle gambe estendibile (da 31" a 33"). Lavabili in lavatrice a 60Â°C. Taglie: 44â€“64. Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '94208',
@@ -47,7 +47,7 @@ with rows(sku, name, brand, price, image_url, color_name, variants, description)
           {"label": "5XL", "sku": "94208-5XL"}
         ]
       }$j$::jsonb,
-      $d$Pantalone da lavoro Slim-Fit in tessuto tecnico U-4 (U-Power 4-way stretch), idrorepellente, traspirante, morbido sulla pelle e ad asciugatura rapida. Dotato di elastico in vita con regolazione a scomparsa, carré posteriore accentuato per proteggere la zona lombare e nastro reflex sul passante tubolare posteriore. Dispone di due ampie tasche anteriori, tasca laterale multifunzionale porta utensili con porta badge a scomparsa, due tasche con zip (sul tascone laterale e sulla tasca frontale destra), due tasche posteriori (una con pattina e una con velcro) e battitacco rinforzato in Polyoxford 600D. Triple cuciture, bottone antigraffio e zip YKK. Composizione: 86% nylon, 14% spandex (140 g/mq). Taglie: XS–5XL. Prodotto su ordinazione non annullabile.$d$
+      $d$Pantalone da lavoro Slim-Fit in tessuto tecnico U-4 (U-Power 4-way stretch), idrorepellente, traspirante, morbido sulla pelle e ad asciugatura rapida. Dotato di elastico in vita con regolazione a scomparsa, carrÃ© posteriore accentuato per proteggere la zona lombare e nastro reflex sul passante tubolare posteriore. Dispone di due ampie tasche anteriori, tasca laterale multifunzionale porta utensili con porta badge a scomparsa, due tasche con zip (sul tascone laterale e sulla tasca frontale destra), due tasche posteriori (una con pattina e una con velcro) e battitacco rinforzato in Polyoxford 600D. Triple cuciture, bottone antigraffio e zip YKK. Composizione: 86% nylon, 14% spandex (140 g/mq). Taglie: XSâ€“5XL. Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '105593',
@@ -68,7 +68,7 @@ with rows(sku, name, brand, price, image_url, color_name, variants, description)
           {"label": "5XL", "sku": "105593-5XL"}
         ]
       }$j$::jsonb,
-      $d$Pantalone da lavoro Slim-Fit in cotone elasticizzato, pensato per offrire comfort e libertà di movimento. Dotato di ginocchia preformate, elastico in vita con carré posteriore accentuato per una migliore protezione lombare, battitacco rinforzato anti-usura, fettuccia porta martello, triple cuciture e chiusura centrale con zip e bottone antigraffio. Include due tasche anteriori, due ampie tasche laterali multifunzionali e una tasca posteriore. Su ordinazione, taglie da S a 5XL.$d$
+      $d$Pantalone da lavoro Slim-Fit in cotone elasticizzato, pensato per offrire comfort e libertÃ  di movimento. Dotato di ginocchia preformate, elastico in vita con carrÃ© posteriore accentuato per una migliore protezione lombare, battitacco rinforzato anti-usura, fettuccia porta martello, triple cuciture e chiusura centrale con zip e bottone antigraffio. Include due tasche anteriori, due ampie tasche laterali multifunzionali e una tasca posteriore. Su ordinazione, taglie da S a 5XL.$d$
     ),
     (
       '101211',
@@ -87,7 +87,7 @@ with rows(sku, name, brand, price, image_url, color_name, variants, description)
           {"label": "3XL", "sku": "101211-3XL"}
         ]
       }$j$::jsonb,
-      $d$Pantaloni cargo Slim-Fit in tessuto TC stretch con rinforzi in poly-oxford sulle tasche laterali, ginocchia preformate, elastico in vita e carré posteriore accentuato per proteggere la zona lombare. Completi di due tasche anteriori, due ampie tasche laterali multifunzionali, due tasche posteriori (una con pattina e una con velcro), nastro rosso/reflex sul passante tubolare posteriore, triple cuciture e chiusura centrale con zip e bottone antigraffio. Ideali per agricoltori, installatori, magazzinieri e muratori. Prodotto su ordinazione non annullabile, taglie da S a 3XL.$d$
+      $d$Pantaloni cargo Slim-Fit in tessuto TC stretch con rinforzi in poly-oxford sulle tasche laterali, ginocchia preformate, elastico in vita e carrÃ© posteriore accentuato per proteggere la zona lombare. Completi di due tasche anteriori, due ampie tasche laterali multifunzionali, due tasche posteriori (una con pattina e una con velcro), nastro rosso/reflex sul passante tubolare posteriore, triple cuciture e chiusura centrale con zip e bottone antigraffio. Ideali per agricoltori, installatori, magazzinieri e muratori. Prodotto su ordinazione non annullabile, taglie da S a 3XL.$d$
     ),
     (
       '101216',
@@ -106,7 +106,7 @@ with rows(sku, name, brand, price, image_url, color_name, variants, description)
           {"label": "3XL", "sku": "101216-3XL"}
         ]
       }$j$::jsonb,
-      $d$Pantaloni cargo Slim-Fit in tessuto TC stretch con rinforzi in poly-oxford sulle tasche laterali, ginocchia preformate, elastico in vita e carré posteriore accentuato per proteggere la zona lombare. Completi di due tasche anteriori, due ampie tasche laterali multifunzionali, due tasche posteriori (una con pattina e una con velcro), nastro rosso/reflex sul passante tubolare posteriore, triple cuciture e chiusura centrale con zip e bottone antigraffio. Ideali per agricoltori, installatori, magazzinieri e muratori. Su ordinazione, taglie da S a 3XL.$d$
+      $d$Pantaloni cargo Slim-Fit in tessuto TC stretch con rinforzi in poly-oxford sulle tasche laterali, ginocchia preformate, elastico in vita e carrÃ© posteriore accentuato per proteggere la zona lombare. Completi di due tasche anteriori, due ampie tasche laterali multifunzionali, due tasche posteriori (una con pattina e una con velcro), nastro rosso/reflex sul passante tubolare posteriore, triple cuciture e chiusura centrale con zip e bottone antigraffio. Ideali per agricoltori, installatori, magazzinieri e muratori. Su ordinazione, taglie da S a 3XL.$d$
     ),
     (
       '101201',

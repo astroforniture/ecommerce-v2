@@ -1,4 +1,4 @@
--- Sicurezza / sottocategoria Giacche: secondo lotto (5 capispalla). Prezzi imponibili già maggiorati.
+-- Sicurezza / sottocategoria Giacche: secondo lotto (5 capispalla). Prezzi imponibili giÃ  maggiorati.
 
 with rows(sku, name, brand, price, image_url, color_name, variants, description) as (
   values
@@ -10,7 +10,7 @@ with rows(sku, name, brand, price, image_url, color_name, variants, description)
       'https://odmultimedia.eu/immagini/MD/94220.jpg',
       'nero/giallo',
       null::jsonb,
-      $d$Giacca ibrida idrorepellente, traspirante e antivento, pensata per chi lavora in modo dinamico in ambienti freddi o temperati senza rinunciare alla libertà di movimento. Dotata di chiusura centrale con zip impermeabile, cappuccio fisso regolabile, polsini elasticizzati e piumino trapuntato con tecnologia seamless. Fodera interna in nylon e micropile con stampa serigrafica. Completa di due ampie tasche frontali con zip fluo, tasca sul petto con zip impermeabile, due ampie tasche interne, fondo sagomato, piping fluo sulla schiena e logo U-Power tono su tono. Composizione: busto e maniche in 96% poliestere / 4% spandex con membrana TPU (320 g/mq); petto, spalle e cappuccio in 100% nylon 20D. Taglie: S–4XL. Prodotto su ordinazione non annullabile.$d$
+      $d$Giacca ibrida idrorepellente, traspirante e antivento, pensata per chi lavora in modo dinamico in ambienti freddi o temperati senza rinunciare alla libertÃ  di movimento. Dotata di chiusura centrale con zip impermeabile, cappuccio fisso regolabile, polsini elasticizzati e piumino trapuntato con tecnologia seamless. Fodera interna in nylon e micropile con stampa serigrafica. Completa di due ampie tasche frontali con zip fluo, tasca sul petto con zip impermeabile, due ampie tasche interne, fondo sagomato, piping fluo sulla schiena e logo U-Power tono su tono. Composizione: busto e maniche in 96% poliestere / 4% spandex con membrana TPU (320 g/mq); petto, spalle e cappuccio in 100% nylon 20D. Taglie: Sâ€“4XL. Prodotto su ordinazione non annullabile.$d$
     ),
     (
       '104529',
@@ -20,7 +20,7 @@ with rows(sku, name, brand, price, image_url, color_name, variants, description)
       'https://odmultimedia.eu/immagini/MD/104529.jpg',
       'nero',
       null::jsonb,
-      $d$Giacca da lavoro in softshell mechanical stretch, traspirante, antivento e idrorepellente. Dispone di due pratiche tasche frontali con zip, cappuccio staccabile con cerniera per adattarsi al meteo, maniche preformate con inserti reflex sul gomito per migliorare la visibilità in condizioni di scarsa luce, coulisse e polsini regolabili. Certificazione: CE EN ISO 13688. Su ordinazione, taglie da S a 5XL.$d$
+      $d$Giacca da lavoro in softshell mechanical stretch, traspirante, antivento e idrorepellente. Dispone di due pratiche tasche frontali con zip, cappuccio staccabile con cerniera per adattarsi al meteo, maniche preformate con inserti reflex sul gomito per migliorare la visibilitÃ  in condizioni di scarsa luce, coulisse e polsini regolabili. Certificazione: CE EN ISO 13688. Su ordinazione, taglie da S a 5XL.$d$
     ),
     (
       '98079',
@@ -50,7 +50,7 @@ with rows(sku, name, brand, price, image_url, color_name, variants, description)
       'https://odmultimedia.eu/immagini/MD/88813.jpg',
       'blu',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/88813_1.jpg"]}'::jsonb,
-      $d$Parka in poliestere rivestito in PVC studiato per freddo estremo (fino a -20°C), con cuciture impermeabili, chiusura zip anti-freddo sotto patta con bottoni a pressione e vita regolabile con elastico. Dotato di 4 tasche, fodera in taffetà di poliestere, cappuccio imbottito staccabile, polsini interni antivento a costine, strisce retroriflettenti decorative davanti e dietro e porta badge mobile incluso. Categoria DPI: 2. Certificazioni: CE, EN 342:2017 (0,273 m²·K/W (B) Icler, classe permeabilità aria 2, classe penetrazione acqua X) e EN ISO 13688:2013. Prodotto su ordinazione non annullabile.$d$
+      $d$Parka in poliestere rivestito in PVC studiato per freddo estremo (fino a -20Â°C), con cuciture impermeabili, chiusura zip anti-freddo sotto patta con bottoni a pressione e vita regolabile con elastico. Dotato di 4 tasche, fodera in taffetÃ  di poliestere, cappuccio imbottito staccabile, polsini interni antivento a costine, strisce retroriflettenti decorative davanti e dietro e porta badge mobile incluso. Categoria DPI: 2. Certificazioni: CE, EN 342:2017 (0,273 mÂ²Â·K/W (B) Icler, classe permeabilitÃ  aria 2, classe penetrazione acqua X) e EN ISO 13688:2013. Prodotto su ordinazione non annullabile.$d$
     )
 )
 insert into public.products (sku, name, price, image_url, brand, category, subcategory, description, color_name, variants, stock)

@@ -1,4 +1,4 @@
--- Sicurezza / sottocategoria Carrelli manuali (10 carrelli). Prezzi imponibili già maggiorati.
+-- Sicurezza / sottocategoria Carrelli manuali (10 carrelli). Prezzi imponibili giÃ  maggiorati.
 
 with parent as (
   select id from public.office_catalog_categories where slug = 'sicurezza'
@@ -31,7 +31,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       40.73::numeric,
       'https://odmultimedia.eu/immagini/MD/91879.jpg',
       null::jsonb,
-      $d$Carrello da trasporto leggero X-Robust Robustus, con telaio in acciaio rinforzato e verniciatura gialla. Le manopole hanno paracolpi e le ruote sono rigide, per spostamenti fino a 200 kg. Misure: 110 × 46 × 56 cm. La ruota di ricambio è il codice 91880. Uso previsto: esclusivamente domestico, non idoneo all’uso pubblico.$d$
+      $d$Carrello da trasporto leggero X-Robust Robustus, con telaio in acciaio rinforzato e verniciatura gialla. Le manopole hanno paracolpi e le ruote sono rigide, per spostamenti fino a 200 kg. Misure: 110 Ã— 46 Ã— 56 cm. La ruota di ricambio Ã¨ il codice 91880. Uso previsto: esclusivamente domestico, non idoneo allâ€™uso pubblico.$d$
     ),
     (
       '91881',
@@ -40,7 +40,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       62.31::numeric,
       'https://odmultimedia.eu/immagini/MD/91881.jpg',
       null::jsonb,
-      $d$Carrello universale X-Robust Robustus in acciaio rinforzato verniciato giallo. Manopole con paracolpi e ruote pneumatiche per uno scorrimento più agevole. Portata massima 300 kg. Misure: 120 × 48 × 61 cm. Ruota di ricambio codice 91882. Destinato solo a uso domestico, non adatto all’uso pubblico.$d$
+      $d$Carrello universale X-Robust Robustus in acciaio rinforzato verniciato giallo. Manopole con paracolpi e ruote pneumatiche per uno scorrimento piÃ¹ agevole. Portata massima 300 kg. Misure: 120 Ã— 48 Ã— 61 cm. Ruota di ricambio codice 91882. Destinato solo a uso domestico, non adatto allâ€™uso pubblico.$d$
     ),
     (
       '91883',
@@ -49,7 +49,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       95.33::numeric,
       'https://odmultimedia.eu/immagini/MD/91883.jpg',
       null::jsonb,
-      $d$Carrello X-Robust Robustus per carichi voluminosi, in acciaio rinforzato verniciato giallo. Manopole con paracolpi e ruote pneumatiche. Portata fino a 300 kg. Ingombro: L 56 × P 17 × H 110 cm, con pala da 50 cm. Ruota di ricambio codice 91872. Solo uso domestico, non adatto all’uso pubblico.$d$
+      $d$Carrello X-Robust Robustus per carichi voluminosi, in acciaio rinforzato verniciato giallo. Manopole con paracolpi e ruote pneumatiche. Portata fino a 300 kg. Ingombro: L 56 Ã— P 17 Ã— H 110 cm, con pala da 50 cm. Ruota di ricambio codice 91872. Solo uso domestico, non adatto allâ€™uso pubblico.$d$
     ),
     (
       '91885',
@@ -58,7 +58,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       97.92::numeric,
       'https://odmultimedia.eu/immagini/MD/91885.jpg',
       null::jsonb,
-      $d$Carrello saliscale X-Robust Robustus in acciaio rinforzato verniciato giallo, con supporto rotante a 6 ruote per salire e scendere i gradini. Portata massima 250 kg. Misure: 123 × 68 × 53 cm. Ruota di ricambio codice 92136. Solo uso domestico, non adatto all’uso pubblico.$d$
+      $d$Carrello saliscale X-Robust Robustus in acciaio rinforzato verniciato giallo, con supporto rotante a 6 ruote per salire e scendere i gradini. Portata massima 250 kg. Misure: 123 Ã— 68 Ã— 53 cm. Ruota di ricambio codice 92136. Solo uso domestico, non adatto allâ€™uso pubblico.$d$
     ),
     (
       '91869',
@@ -67,7 +67,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       27.34::numeric,
       'https://odmultimedia.eu/immagini/MD/91869.jpg',
       null::jsonb,
-      $d$Carrello leggero X-Robust in acciaio verniciato blu, con ruote rigide. Pensato per piccoli trasporti domestici fino a 80 kg. Misure: 100 × 38 × 48 cm. Ruota di ricambio codice 91870. Solo uso domestico, non adatto all’uso pubblico.$d$
+      $d$Carrello leggero X-Robust in acciaio verniciato blu, con ruote rigide. Pensato per piccoli trasporti domestici fino a 80 kg. Misure: 100 Ã— 38 Ã— 48 cm. Ruota di ricambio codice 91870. Solo uso domestico, non adatto allâ€™uso pubblico.$d$
     ),
     (
       '91873',
@@ -76,7 +76,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       48.53::numeric,
       'https://odmultimedia.eu/immagini/MD/91873.jpg',
       null::jsonb,
-      $d$Carrello X-Robust per grandi volumi in acciaio verniciato blu, con pedana ribaltabile, manopole con paracolpi e ruote pneumatiche. Portata massima 250 kg. Misure: 116 × 55 × 68 cm. Ruota di ricambio codice 91874. Solo uso domestico, non adatto all’uso pubblico.$d$
+      $d$Carrello X-Robust per grandi volumi in acciaio verniciato blu, con pedana ribaltabile, manopole con paracolpi e ruote pneumatiche. Portata massima 250 kg. Misure: 116 Ã— 55 Ã— 68 cm. Ruota di ricambio codice 91874. Solo uso domestico, non adatto allâ€™uso pubblico.$d$
     ),
     (
       '91871',
@@ -85,7 +85,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       44.89::numeric,
       'https://odmultimedia.eu/immagini/MD/91871.jpg',
       null::jsonb,
-      $d$Carrello universale X-Robust in acciaio verniciato blu, con manopole dotate di paracolpi e ruote pneumatiche. Adatto a carichi fino a 200 kg. Misure: 110 × 47 × 48 cm. Ruota di ricambio codice 91872. Solo uso domestico, non adatto all’uso pubblico.$d$
+      $d$Carrello universale X-Robust in acciaio verniciato blu, con manopole dotate di paracolpi e ruote pneumatiche. Adatto a carichi fino a 200 kg. Misure: 110 Ã— 47 Ã— 48 cm. Ruota di ricambio codice 91872. Solo uso domestico, non adatto allâ€™uso pubblico.$d$
     ),
     (
       '91875',
@@ -94,7 +94,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       63.27::numeric,
       'https://odmultimedia.eu/immagini/MD/91875.jpg',
       null::jsonb,
-      $d$Carrello saliscale X-Robust in acciaio verniciato blu, con sistema rotante a 6 ruote (tris) per superare i gradini. Portata massima 120 kg. Misure: 130 × 50 × 57 cm. Ruota di ricambio codice 91876. Solo uso domestico, non adatto all’uso pubblico.$d$
+      $d$Carrello saliscale X-Robust in acciaio verniciato blu, con sistema rotante a 6 ruote (tris) per superare i gradini. Portata massima 120 kg. Misure: 130 Ã— 50 Ã— 57 cm. Ruota di ricambio codice 91876. Solo uso domestico, non adatto allâ€™uso pubblico.$d$
     ),
     (
       '71784',
@@ -103,7 +103,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       51.87::numeric,
       'https://odmultimedia.eu/immagini/MD/71784.jpg',
       '{"gallery":["https://odmultimedia.eu/immagini/MD/71784_1.jpg"]}'::jsonb,
-      $d$Carrello portatutto Serena Group HT2101 in alluminio, pieghevole, con manico telescopico e pala richiudibile. Da chiuso è molto compatto; arriva già montato e pronto all’uso. Aperto misura 41 × 39 × H 110 cm; da chiuso 71,5 × 46 × 14,5 cm. Portata massima 90 kg. Certificazione TÜV-GS.$d$
+      $d$Carrello portatutto Serena Group HT2101 in alluminio, pieghevole, con manico telescopico e pala richiudibile. Da chiuso Ã¨ molto compatto; arriva giÃ  montato e pronto allâ€™uso. Aperto misura 41 Ã— 39 Ã— H 110 cm; da chiuso 71,5 Ã— 46 Ã— 14,5 cm. Portata massima 90 kg. Certificazione TÃœV-GS.$d$
     ),
     (
       '71782',
@@ -112,7 +112,7 @@ with rows(sku, name, brand, price, image_url, variants, description) as (
       64.04::numeric,
       'https://odmultimedia.eu/immagini/MD/71782.jpg',
       null::jsonb,
-      $d$Carrello portatutto Serena Group HT200 per scatole pesanti, casse e bagagli, utile in furgone o garage. Ha 2 ruote pneumatiche da Ø 26 cm. Misure: 47 × 47 × H 120 cm. Portata massima 200 kg. Certificazione TÜV-GS.$d$
+      $d$Carrello portatutto Serena Group HT200 per scatole pesanti, casse e bagagli, utile in furgone o garage. Ha 2 ruote pneumatiche da Ã˜ 26 cm. Misure: 47 Ã— 47 Ã— H 120 cm. Portata massima 200 kg. Certificazione TÃœV-GS.$d$
     )
 )
 insert into public.products (sku, name, price, image_url, brand, category, subcategory, description, variants, stock)

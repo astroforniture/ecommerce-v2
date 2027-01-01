@@ -247,5 +247,5 @@ export function renderTrovaprezziCsv(offers: readonly TrovaprezziOffer[]): strin
       .map(csvEscape)
       .join(';'),
   )
-  return `\uFEFF${[headers.join(';'), ...rows].join('\n')}`
+  return [headers.join(';'), ...rows].join('\n')
 }
