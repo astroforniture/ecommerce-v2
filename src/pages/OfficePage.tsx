@@ -1612,7 +1612,7 @@ export function OfficePage() {
                 Scegli la sottocategoria
               </h2>
               <p className="mt-1.5 text-sm text-slate-600 sm:text-base">
-                Nastri, elmetti, guanti, occhiali, abbigliamento, scarpe, carrelli manuali e protezione udito.
+                Nastri, elmetti, guanti, occhiali, abbigliamento, scarpe, carrelli manuali, scaffali per magazzino e protezione udito.
               </p>
             </div>
             <div className={OFFICE_SUBCATEGORY_TILE_GRID_CLASS}>

@@ -26,7 +26,8 @@ const SEO_PARAGRAPHS = [
     <strong>occhiali e visiere protettive</strong>,{' '}
     <strong>dispositivi di protezione per l&apos;udito</strong>,{' '}
     <strong>abbigliamento antinfortunistico</strong> (pantaloni, giacche e giubbotti ad alta
-    visibilità), <strong>scarpe antinfortunistiche</strong> e{' '}
+    visibilità), <strong>scarpe antinfortunistiche</strong>,{' '}
+    <strong>scaffali per magazzino</strong> e{' '}
     <strong>nastri per la segnaletica</strong>.
   </>,
   <>
